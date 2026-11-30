@@ -87,7 +87,7 @@ PowerShell 7、UTF-8 无 BOM。构建器、目录合同、网页模块独立维�
 python tools/build.py --config examples/resource-source.json --output dist/resources
 ```
 
-目录使用 `schemaVersion: 2`、`kind: RESOURCES`，包项用 `resourceType` 指定快捷文本、照片集、滤镜、语音包、相框或贴纸包。它们添加到各自资料库，支持重复导入，不进入插件卸载管理。
+目录使用 `schemaVersion: 2`、`kind: RESOURCES`，包项可指定快捷文本、照片集、滤镜、语音包、相框、贴纸包、面部贴纸或字体等类型。官方资源页通过 `additionalSources` 同时展示面部贴纸与字体库。每个条目的图片和打开链接对应各自原始目录，`index.json` 仍提供当前页面的主目录。
 
 在 `source.json` 设置 `"themeColor": "#038387"` 可自定义主题色；不指定时使用与安卓默认一致的 `#00696e`。网页使用 Material 官方 Color Utilities 的 Tonal Spot、2025 phone 规范和默认对比度生成亮暗色板，颜色角色与安卓保持一致。资源全部自托管。重建颜色库：`npm ci --prefix tools/theme` 后运行 `npm run --prefix tools/theme build`，并更新 `web/vendor/manifest.json` 的构建产物哈希。
 

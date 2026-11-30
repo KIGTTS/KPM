@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "kind": "RESOURCES",
+  "id": "kigtts.expressions",
+  "name": "KIGTTS 面部贴纸",
+  "description": "给人脸与娃脸添加跟踪特效。",
+  "homepage": "https://github.com/KIGTTS/KPM",
+  "updatedAt": "2026-11-24T19:18:36+00:00",
+  "linkPolicy": {
+    "recommendAfterInstall": true
+  },
+  "icon": {
+    "symbol": "collections_bookmark"
+  },
+  "packages": [
+    {
+      "id": "resources.star-expressions",
+      "name": "星光表情",
+      "summary": "抬眼时星星跟着走，适用于真人与娃脸。",
+      "resourceType": "EXPRESSION",
+      "category": "外观",
+      "icon": {
+        "symbol": "face_retouching_natural"
+      },
+      "license": "CC0-1.0",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 36,
+          "minSdk": 26,
+          "sha256": "61b714ebb53f569a4cb496832d091c1d0d102fce85f93b5b7f66e0b9fdd7643c",
+          "bytes": 2151,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Resources/resolve/master/resources.star-expressions-1.0.0.kigresource?view=false"
+            }
+          ],
+          "notes": "首次发布。",
+          "permissions": [],
+          "permissionPurposes": {}
+        }
+      ],
+      "localizations": {
+        "en": {
+          "name": "Starry Face",
+          "summary": "Starry eyes and a little smile that follow faces and doll heads"
+        },
+        "ja": {
+          "name": "星あかりの表情",
+          "summary": "顔やドールの顔に、きらめく瞳と小さな笑顔を"
+        },
+        "ko": {
+          "name": "별빛 표정",
+          "summary": "사람과 인형의 얼굴을 따라 움직이는 별빛 눈과 작은 미소"
+        }
+      },
+      "thumbnails": [
+        "star-expressions"
+      ],
+      "categoryId": "resource.expression"
+    }
+  ],
+  "assets": {
+    "star-expressions": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Resources/resolve/9867d91e8f5e91604f5ab135b245c6f755c16257/artwork/star-expressions-c2a22a12e583.svg",
+      "sha256": "c2a22a12e5833511c36a10816d27e704dd1c6525307f1a8e42d4c629ef5f670c",
+      "bytes": 1436,
+      "width": 480,
+      "height": 900,
+      "alt": "星光表情预览"
+    }
+  },
+  "localizations": {
+    "en": {
+      "name": "KIGTTS Face Stickers",
+      "description": "Stickers that follow faces and doll heads"
+    },
+    "ja": {
+      "name": "KIGTTS 顔ステッカー",
+      "description": "顔やドールの顔を追尾するステッカー"
+    },
+    "ko": {
+      "name": "KIGTTS 얼굴 스티커",
+      "description": "사람과 인형의 얼굴을 따라 움직이는 스티커"
+    }
+  },
+  "categories": [
+    {
+      "id": "resource.expression",
+      "name": "面部贴纸",
+      "kind": "RESOURCES",
+      "localizations": {
+        "en": "Face stickers",
+        "ja": "顔ステッカー",
+        "ko": "얼굴 스티커",
+        "zh-CN-x-casual": "面部贴纸",
+        "zh-CN": "面部贴纸"
+      },
+      "symbol": "face_retouching_natural"
+    }
+  ]
+}

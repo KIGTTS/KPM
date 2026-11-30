@@ -110,7 +110,8 @@ const categoryNames = {
   '名片边框':['Profile frames','프로필 프레임','名刺フレーム','名片邊框'], '字体':['Fonts','글꼴','フォント','字型'], '贴纸包':['Stickers','스티커','ステッカー','貼紙套件'],
   '字幕':['Captions','자막','字幕','字幕'], '兼容':['Compatibility','호환성','互換性','相容性'], '开发':['Development','개발','開発','開發'],
   '备份':['Backups','백업','バックアップ','備份'], '辅助':['Accessibility','접근성','アクセシビリティ','輔助'],
-  '语音合成':['Speech synthesis','음성 합성','音声合成','語音合成'], '语音识别':['Speech recognition','음성 인식','音声認識','語音辨識']
+  '语音合成':['Speech synthesis','음성 합성','音声合成','語音合成'], '语音识别':['Speech recognition','음성 인식','音声認識','語音辨識'],
+  '面部贴纸':['Face stickers','얼굴 스티커','フェイスステッカー','臉部貼紙']
 };
 
 function normalize(raw) {
@@ -147,24 +148,72 @@ export function localized(record) {
 }
 
 export function setupLanguage(onChange = () => {}) {
-  const select = document.getElementById('language');
+  const trigger = document.getElementById('language');
+  const menu = document.getElementById('language-menu');
+  const value = document.getElementById('language-value');
+  const options = [...menu.querySelectorAll('[data-language]')];
+  const current = () => options.find(option => option.dataset.language === locale);
   function update() {
+    const selected = current();
     document.documentElement.lang = locale;
-    select.value = locale;
+    value.textContent = selected.textContent;
+    value.lang = locale;
+    for (const option of options) option.setAttribute('aria-checked', option === selected);
     document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
     for (const attr of ['aria-label', 'title', 'alt', 'placeholder']) {
       const key = 'data-i18n-' + attr;
       document.querySelectorAll('[' + key + ']').forEach(el => el.setAttribute(attr,t(el.getAttribute(key))));
     }
   }
-  update();
-  select.addEventListener('change', () => {
-    locale = normalize(select.value) || 'zh-CN';
+  function close(restoreFocus = false) {
+    menu.hidden = true;
+    trigger.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) trigger.focus();
+  }
+  function open(option = current()) {
+    menu.hidden = false;
+    trigger.setAttribute('aria-expanded', 'true');
+    option.focus();
+  }
+  function choose(option) {
+    close(true);
+    if (option.dataset.language === locale) return;
+    locale = option.dataset.language;
     try { localStorage.setItem('kpm-language', locale); } catch {}
     const url = new URL(location.href);
     url.searchParams.set('lang', locale);
     history.replaceState(null, '', url);
     update();
     onChange();
+  }
+  update();
+  trigger.addEventListener('click', () => menu.hidden ? open() : close());
+  trigger.addEventListener('keydown', event => {
+    if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+    event.preventDefault();
+    open(event.key === 'ArrowDown' ? options[0] : options.at(-1));
+  });
+  for (const option of options) option.addEventListener('click', () => choose(option));
+  menu.addEventListener('keydown', event => {
+    if (event.key === 'Tab') {
+      close(true);
+      return;
+    }
+    if (event.key === 'Escape') {
+      event.preventDefault();
+      close(true);
+      return;
+    }
+    const index = options.indexOf(document.activeElement);
+    const keys = {Home: 0, End: options.length - 1, ArrowUp: index - 1, ArrowDown: index + 1};
+    if (!Object.hasOwn(keys, event.key)) return;
+    event.preventDefault();
+    options[(keys[event.key] + options.length) % options.length].focus();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!menu.hidden && !trigger.parentElement.contains(event.target)) close();
+  });
+  document.addEventListener('focusin', event => {
+    if (!menu.hidden && !trigger.parentElement.contains(event.target)) close();
   });
 }

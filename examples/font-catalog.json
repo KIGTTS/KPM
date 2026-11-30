@@ -1,0 +1,1764 @@
+{
+  "schemaVersion": 2,
+  "kind": "RESOURCES",
+  "id": "kigtts.fonts",
+  "name": "KIGTTS 字体库",
+  "description": "给文字换一种表情。",
+  "homepage": "https://github.com/KIGTTS/KPM",
+  "icon": {
+    "symbol": "font_download"
+  },
+  "assets": {
+    "noto-sans-sc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/noto-sans-sc.svg",
+      "sha256": "6c0e50241faecf1c842354e5414fdf5cc7e6b2307f5e8a2f4d3fdb33ff4d19dd",
+      "bytes": 14026,
+      "width": 880,
+      "height": 160,
+      "alt": "Noto Sans 简体中文字形预览"
+    },
+    "noto-sans-sc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/noto-sans-sc.svg",
+      "sha256": "8fc169d07aa58dd15d670bc74d4fe0c198e132ddaa17e2a8a7a5445a6cd21a38",
+      "bytes": 3731,
+      "width": 128,
+      "height": 128,
+      "alt": "Noto Sans 简体中文 · 永"
+    },
+    "ma-shan-zheng": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/ma-shan-zheng.svg",
+      "sha256": "13e362c80b85787310fd7403ae77363ce8424b379d9a23283a3890515fbfd7b1",
+      "bytes": 18084,
+      "width": 880,
+      "height": 160,
+      "alt": "马善政毛笔楷书字形预览"
+    },
+    "ma-shan-zheng-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/ma-shan-zheng.svg",
+      "sha256": "c6251af207619df1602fed0d0bbc9b65d24af8c55e4ac43e8c77d131cd498e69",
+      "bytes": 2568,
+      "width": 128,
+      "height": 128,
+      "alt": "马善政毛笔楷书 · 永"
+    },
+    "noto-serif-sc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/noto-serif-sc.svg",
+      "sha256": "9f9f8110ba5d924c67cefc58fb044e35a79e6d98a20e200413f9e8b64ca489f4",
+      "bytes": 20912,
+      "width": 880,
+      "height": 160,
+      "alt": "Noto Serif 简体中文字形预览"
+    },
+    "noto-serif-sc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/noto-serif-sc.svg",
+      "sha256": "e2c38743e0757e706cfe4aea192d5414f81e4afc10563d7380ccc1412cb0f3cc",
+      "bytes": 4506,
+      "width": 128,
+      "height": 128,
+      "alt": "Noto Serif 简体中文 · 永"
+    },
+    "zcool-xiaowei": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/zcool-xiaowei.svg",
+      "sha256": "eb31401badfd9746d2458cd53abe82e4ea4baf4a7523d934b77f5a3b96dc55fe",
+      "bytes": 11456,
+      "width": 880,
+      "height": 160,
+      "alt": "站酷小薇体字形预览"
+    },
+    "zcool-xiaowei-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/zcool-xiaowei.svg",
+      "sha256": "1c8da70ad7adb9c0ed752509450d0bad3b0eeffc49598b11560ac46904125a13",
+      "bytes": 1798,
+      "width": 128,
+      "height": 128,
+      "alt": "站酷小薇体 · 永"
+    },
+    "zcool-kuaile": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/zcool-kuaile.svg",
+      "sha256": "5104ae6412019b950243f9d41110dde48cc47e5fa5a15568b8399d88dd7ef563",
+      "bytes": 2827,
+      "width": 880,
+      "height": 160,
+      "alt": "站酷快乐体字形预览"
+    },
+    "zcool-kuaile-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/zcool-kuaile.svg",
+      "sha256": "3dace0b30ce9d68ba20abddfb288d79964f81280ddfa3b3b3e7af7f544bf64e8",
+      "bytes": 403,
+      "width": 128,
+      "height": 128,
+      "alt": "站酷快乐体 · 永"
+    },
+    "zcool-qingke-huangyou": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/zcool-qingke-huangyou.svg",
+      "sha256": "20676756e9ae3c78fb7a02b70ce66e1bf0d23d2f5a60992e82bb514a81035197",
+      "bytes": 12682,
+      "width": 880,
+      "height": 160,
+      "alt": "站酷庆科黄油体字形预览"
+    },
+    "zcool-qingke-huangyou-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/zcool-qingke-huangyou.svg",
+      "sha256": "8e3124b17c608aec8932d04326bdc47540b95d189b2523884dec5ae40e33c368",
+      "bytes": 1622,
+      "width": 128,
+      "height": 128,
+      "alt": "站酷庆科黄油体 · 永"
+    },
+    "long-cang": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/long-cang.svg",
+      "sha256": "f906505e0296bb02ff558755996e8a03e573013d0e627a5da27d75c0fb4b8125",
+      "bytes": 16102,
+      "width": 880,
+      "height": 160,
+      "alt": "龙藏手书字形预览"
+    },
+    "long-cang-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/long-cang.svg",
+      "sha256": "b334990d0bf80b86011e8e4973656570363ef31db78165c4b8e1ead218f22d5b",
+      "bytes": 1990,
+      "width": 128,
+      "height": 128,
+      "alt": "龙藏手书 · 永"
+    },
+    "nunito": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/nunito.svg",
+      "sha256": "88ebe3266f8a002f5b43b44a032dad7616a9c3a205aeaec8c6eb1c53d133a422",
+      "bytes": 22574,
+      "width": 880,
+      "height": 160,
+      "alt": "Nunito 圆体（西文）字形预览"
+    },
+    "nunito-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/nunito.svg",
+      "sha256": "8932bf6a3880f173b6a4ae7800b8ccfe2831c467ec00f5efdf0403cd3690bda4",
+      "bytes": 4133,
+      "width": 128,
+      "height": 128,
+      "alt": "Nunito 圆体（西文） · Aa"
+    },
+    "roboto": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/roboto.svg",
+      "sha256": "93d9a3f0ce0831e336ae71aa2c22c8b3597de7e79ff30547fd5738a1900f1562",
+      "bytes": 13057,
+      "width": 880,
+      "height": 160,
+      "alt": "Roboto（西文）字形预览"
+    },
+    "roboto-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/roboto.svg",
+      "sha256": "e5aac370079f304f81ef58ff0433f2157bb2e3c4d4078bb19be026b9427226a7",
+      "bytes": 1252,
+      "width": 128,
+      "height": 128,
+      "alt": "Roboto（西文） · Aa"
+    },
+    "jetbrains-mono": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/jetbrains-mono.svg",
+      "sha256": "56cd702fe23f6c2e9262a25f833329c662aaeedec24880dca224451f8c647ce2",
+      "bytes": 5068,
+      "width": 992,
+      "height": 160,
+      "alt": "JetBrains Mono 等宽（西文）字形预览"
+    },
+    "jetbrains-mono-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/jetbrains-mono.svg",
+      "sha256": "4fc1e449c12a8c88afd26cf83c1229f0cb68cd99b57c51dd2b1c117ea74d1365",
+      "bytes": 834,
+      "width": 128,
+      "height": 128,
+      "alt": "JetBrains Mono 等宽（西文） · Aa"
+    },
+    "noto-sans-jp": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/noto-sans-jp.svg",
+      "sha256": "8552587b656fee33140fbd9cadf04fc66a2e3102307e683296cf97749924039d",
+      "bytes": 23479,
+      "width": 974,
+      "height": 160,
+      "alt": "Noto Sans 日本語字形预览"
+    },
+    "noto-sans-jp-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/noto-sans-jp.svg",
+      "sha256": "6765fccb95b20934ca0938e0a6a6388e2e9dbcf24ea776319f243a191a836d2e",
+      "bytes": 5507,
+      "width": 128,
+      "height": 128,
+      "alt": "Noto Sans 日本語 · あ"
+    },
+    "source-han-sans-cn-regular": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/source-han-sans-cn-regular.svg",
+      "sha256": "38ac92d84fdb42d2c1762520f388ddcad19ad122b6ee4a48cb28379e3a9103d2",
+      "bytes": 14179,
+      "width": 880,
+      "height": 160,
+      "alt": "思源黑体 CN字形预览"
+    },
+    "source-han-sans-cn-regular-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/source-han-sans-cn-regular.svg",
+      "sha256": "ce803321b5af13bf491ddb3ac85a750181fe1e8e92f0e12c941aa050f9a12a4f",
+      "bytes": 3893,
+      "width": 128,
+      "height": 128,
+      "alt": "思源黑体 CN · 永"
+    },
+    "source-han-serif-cn-regular": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/source-han-serif-cn-regular.svg",
+      "sha256": "7469c70c637b95af6d26c08ac28407cb41809f44280e4e895f870638ee21526e",
+      "bytes": 20942,
+      "width": 880,
+      "height": 160,
+      "alt": "思源宋体 CN字形预览"
+    },
+    "source-han-serif-cn-regular-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/source-han-serif-cn-regular.svg",
+      "sha256": "869e61c0d8223d89cdf04ee51927d82bf7a8acbddac62ae5630dfb3dffec315f",
+      "bytes": 4518,
+      "width": 128,
+      "height": 128,
+      "alt": "思源宋体 CN · 永"
+    },
+    "smiley-sans-oblique": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/smiley-sans-oblique.svg",
+      "sha256": "9c6f2148110ffc5c4decc8994058250eb04e94ae23db3e85aa9455cec232dc31",
+      "bytes": 5248,
+      "width": 880,
+      "height": 160,
+      "alt": "得意黑字形预览"
+    },
+    "smiley-sans-oblique-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/smiley-sans-oblique.svg",
+      "sha256": "da26b76b6f4543d82a6e3f25e095e341c17ac6a9883d9b57086af976985b6dd5",
+      "bytes": 792,
+      "width": 128,
+      "height": 128,
+      "alt": "得意黑 · 永"
+    },
+    "lxgw-wenkai-gb-screen": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/lxgw-wenkai-gb-screen.svg",
+      "sha256": "53f0cd9b9f88570e116a598fe9241a99e31e891ea7d4c163e7686b0c363142f5",
+      "bytes": 17423,
+      "width": 880,
+      "height": 160,
+      "alt": "霞鹜文楷 GB 屏幕阅读版字形预览"
+    },
+    "lxgw-wenkai-gb-screen-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/lxgw-wenkai-gb-screen.svg",
+      "sha256": "f874c837dce272efdafda018a64d52b23f9715722f2b2f1bf0be19868ca43263",
+      "bytes": 1342,
+      "width": 128,
+      "height": 128,
+      "alt": "霞鹜文楷 GB 屏幕阅读版 · 永"
+    },
+    "fusion-pixel-12px-proportional-sc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/fusion-pixel-12px-proportional-sc.svg",
+      "sha256": "c8385631be598d5f50cb3eb05c88718fb5d8603f1d50fbdba6c52bc8ac718cbc",
+      "bytes": 4887,
+      "width": 880,
+      "height": 160,
+      "alt": "缝合像素字体 12px 简体字形预览"
+    },
+    "fusion-pixel-12px-proportional-sc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/fusion-pixel-12px-proportional-sc.svg",
+      "sha256": "3a826f59c27c84867bf31fc509287b23e12ca8bfbb4bf0c182c944486c75f68b",
+      "bytes": 516,
+      "width": 128,
+      "height": 128,
+      "alt": "缝合像素字体 12px 简体 · 永"
+    },
+    "xiaolai-regular": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/xiaolai-regular.svg",
+      "sha256": "4d56de316b2007fe018e3d7c120bd5c0c942c4859ff0415321fde5e730ccda88",
+      "bytes": 10133,
+      "width": 880,
+      "height": 160,
+      "alt": "小赖字体（简体）字形预览"
+    },
+    "xiaolai-regular-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/xiaolai-regular.svg",
+      "sha256": "32cf2a5515c0df93741291044e1a7b04e10d93508c115916df0ab5cf3f6c51fb",
+      "bytes": 1082,
+      "width": 128,
+      "height": 128,
+      "alt": "小赖字体（简体） · 永"
+    },
+    "kn-yuanmo": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/kn-yuanmo.svg",
+      "sha256": "c45d6fbb4c4cd34e149ee13613cbaedac24c11b38618b34e696b1d335280e0b3",
+      "bytes": 5521,
+      "width": 880,
+      "height": 160,
+      "alt": "荆南缘默体字形预览"
+    },
+    "kn-yuanmo-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/kn-yuanmo.svg",
+      "sha256": "a04fc255de4ef4c8d3ebc4fb565c7ee9d92eccccc5f8d543ad3e3e430f88f4f2",
+      "bytes": 767,
+      "width": 128,
+      "height": 128,
+      "alt": "荆南缘默体 · 永"
+    },
+    "kn-maiyuan": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/kn-maiyuan.svg",
+      "sha256": "06cd2033a55687dd9384324138b891620c7a88de32ebabc94449ffb086d541fc",
+      "bytes": 7407,
+      "width": 880,
+      "height": 160,
+      "alt": "荆南麦圆体字形预览"
+    },
+    "kn-maiyuan-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/kn-maiyuan.svg",
+      "sha256": "4e35688d6928470d7a0577a19e8a237fe2646956b6b5adb38dea4198f8f86a91",
+      "bytes": 1022,
+      "width": 128,
+      "height": 128,
+      "alt": "荆南麦圆体 · 永"
+    },
+    "lxgw-marker-gothic": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/lxgw-marker-gothic.svg",
+      "sha256": "44eed79fec7ba68e627898c9511782a9b15a29b6da9bb59edddf10aed6520221",
+      "bytes": 4090,
+      "width": 880,
+      "height": 160,
+      "alt": "霞鹜漫黑字形预览"
+    },
+    "lxgw-marker-gothic-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/lxgw-marker-gothic.svg",
+      "sha256": "8fbff23ab596d683192a2abb954737575f192f191de87b45bd1b4ae8d0bb5a0f",
+      "bytes": 370,
+      "width": 128,
+      "height": 128,
+      "alt": "霞鹜漫黑 · 永"
+    },
+    "lxgw-zhenkai-gb": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/lxgw-zhenkai-gb.svg",
+      "sha256": "e452bef31b2d06a66261edbc3c7682ae433d96e2c654b31036d57e96ae3a3e84",
+      "bytes": 11751,
+      "width": 880,
+      "height": 160,
+      "alt": "霞鹜臻楷 GB字形预览"
+    },
+    "lxgw-zhenkai-gb-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/lxgw-zhenkai-gb.svg",
+      "sha256": "b35122e1632edc004064696578cb2d2f4ab6c9b3a783149613e84f1e8e377c0f",
+      "bytes": 1281,
+      "width": 128,
+      "height": 128,
+      "alt": "霞鹜臻楷 GB · 永"
+    },
+    "yozai": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/yozai.svg",
+      "sha256": "fd501d78bb00893251677b9152dc33d5b9ab6e1af9d175b4decc9dc178c3459d",
+      "bytes": 11845,
+      "width": 880,
+      "height": 160,
+      "alt": "悠哉字体字形预览"
+    },
+    "yozai-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/yozai.svg",
+      "sha256": "a5c43d4fa65351e60ebab1e645b9da67f58218d4e49d7eaa43ea0d380c8d4b15",
+      "bytes": 1345,
+      "width": 128,
+      "height": 128,
+      "alt": "悠哉字体 · 永"
+    },
+    "tiejili-sc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/tiejili-sc.svg",
+      "sha256": "50267d6a1b976d618475931af5a35cf0027dda16dd10eaef29a56c38223ead40",
+      "bytes": 3663,
+      "width": 880,
+      "height": 160,
+      "alt": "铁蒺藜体字形预览"
+    },
+    "tiejili-sc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/tiejili-sc.svg",
+      "sha256": "0bb8cc35fc84caa2f305074b47a05d70dce578c33b98b9571d47a61621d461f2",
+      "bytes": 387,
+      "width": 128,
+      "height": 128,
+      "alt": "铁蒺藜体 · 永"
+    },
+    "liujianmaocao": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/liujianmaocao.svg",
+      "sha256": "d08e06be550d919e9f58f786eeb86cd8d2eb17aa32ccb23ea1faabfddfc8701c",
+      "bytes": 18763,
+      "width": 880,
+      "height": 160,
+      "alt": "刘建毛草字形预览"
+    },
+    "liujianmaocao-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/liujianmaocao.svg",
+      "sha256": "178042963ca3db6c1818011d5442ba414961bebb4c6714113614d5cf9d996e60",
+      "bytes": 1922,
+      "width": 128,
+      "height": 128,
+      "alt": "刘建毛草 · 永"
+    },
+    "zhimangxing": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/zhimangxing.svg",
+      "sha256": "3d4e1d2c5becb8a3f7bfa681429de23508134bd46511dc75c89d87e83913d63c",
+      "bytes": 16070,
+      "width": 880,
+      "height": 160,
+      "alt": "志莽行书字形预览"
+    },
+    "zhimangxing-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/zhimangxing.svg",
+      "sha256": "e8fe2ce7e5165120b3e732bd8d9aa4522a441c51b2ac423e4338a996dad22c0c",
+      "bytes": 2124,
+      "width": 128,
+      "height": 128,
+      "alt": "志莽行书 · 永"
+    },
+    "iansui": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/iansui.svg",
+      "sha256": "b5b169b440c4f4f47eb0e7637d55e80c817237b24b4881a9c3a8261910bc3aa9",
+      "bytes": 17185,
+      "width": 880,
+      "height": 160,
+      "alt": "芫荽字形预览"
+    },
+    "iansui-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/iansui.svg",
+      "sha256": "17df7494894cfe5d8f3da8c66f5bd364f793640957bb152f3a9e98f89ef099cc",
+      "bytes": 1816,
+      "width": 128,
+      "height": 128,
+      "alt": "芫荽 · 永"
+    },
+    "huninn": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/huninn.svg",
+      "sha256": "72a010adf13e0e0d8bc56fa07ddd4080405aa45f5ac10a462f5373956c72e1f3",
+      "bytes": 9879,
+      "width": 880,
+      "height": 160,
+      "alt": "jf open 粉圆字形预览"
+    },
+    "huninn-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/huninn.svg",
+      "sha256": "1bfc42fd8e471e0e72ebee9424625d3b7a5b9f8eee46b9392effcd30d2b55eea",
+      "bytes": 946,
+      "width": 128,
+      "height": 128,
+      "alt": "jf open 粉圆 · 永"
+    },
+    "chironheihk": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/chironheihk.svg",
+      "sha256": "364a1223e5d9919086c5045a80b43fa842943ee8a23b6803a94d570c290c5dfe",
+      "bytes": 22362,
+      "width": 880,
+      "height": 160,
+      "alt": "昭源黑体 HK字形预览"
+    },
+    "chironheihk-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/chironheihk.svg",
+      "sha256": "11586799707920c607be6cd030df98383194b911cc645485bc04c3f751a087b2",
+      "bytes": 3885,
+      "width": 128,
+      "height": 128,
+      "alt": "昭源黑体 HK · 永"
+    },
+    "chocolateclassicalsans": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/chocolateclassicalsans.svg",
+      "sha256": "50799ee1357e0ebaa2bdbb547ec8808125367b52d80604bcd5ea5be52f95e1e8",
+      "bytes": 6323,
+      "width": 880,
+      "height": 160,
+      "alt": "Chocolate Classical Sans字形预览"
+    },
+    "chocolateclassicalsans-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/chocolateclassicalsans.svg",
+      "sha256": "9fb82dc655f8377e35d275386d34158a66231ea06086a8a7eeb933763bd27699",
+      "bytes": 913,
+      "width": 128,
+      "height": 128,
+      "alt": "Chocolate Classical Sans · 永"
+    },
+    "wdxllubrifontsc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/wdxllubrifontsc.svg",
+      "sha256": "a0d61c89faff9f2a7a58bf0fb7df1ccc5afe021bc88cf86fe050a7bbb829d5af",
+      "bytes": 12363,
+      "width": 880,
+      "height": 160,
+      "alt": "WDXL Lubrifont 简体字形预览"
+    },
+    "wdxllubrifontsc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/wdxllubrifontsc.svg",
+      "sha256": "a5beffaf59fd2b30ab9b29f47c28bd86d9579d37067691bd238d9a0a05a3c232",
+      "bytes": 1587,
+      "width": 128,
+      "height": 128,
+      "alt": "WDXL Lubrifont 简体 · 永"
+    },
+    "lxgwwenkaitc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/lxgwwenkaitc.svg",
+      "sha256": "3c590a3b6b5c267fd715ef314458fddb697f44c22d2acd501ff26f081c2b4305",
+      "bytes": 14062,
+      "width": 880,
+      "height": 160,
+      "alt": "霞鹜文楷 TC字形预览"
+    },
+    "lxgwwenkaitc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/lxgwwenkaitc.svg",
+      "sha256": "f96608cd96547206b84c0ace2cca735a1bd804c8a4b740bb70cb73fecc9ea592",
+      "bytes": 1832,
+      "width": 128,
+      "height": 128,
+      "alt": "霞鹜文楷 TC · 永"
+    },
+    "chill-round-gothic": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/chill-round-gothic.svg",
+      "sha256": "de6e6cef9148673d14e0a33a78efc95186e29a2ad2e29471db3024bad783eae3",
+      "bytes": 9827,
+      "width": 880,
+      "height": 160,
+      "alt": "寒蝉全圆体字形预览"
+    },
+    "chill-round-gothic-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/chill-round-gothic.svg",
+      "sha256": "907bbf9538c2c6bb488c04fd5905284afd47a7c2373a464d0542fbe83fe56cf7",
+      "bytes": 1143,
+      "width": 128,
+      "height": 128,
+      "alt": "寒蝉全圆体 · 永"
+    },
+    "cubic-11": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/cubic-11.svg",
+      "sha256": "cf06edb503460c2747133f8b49adc8013262262e32050c9f89ad4543ac4801b3",
+      "bytes": 5479,
+      "width": 880,
+      "height": 160,
+      "alt": "俐方体 11 号字形预览"
+    },
+    "cubic-11-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/cubic-11.svg",
+      "sha256": "f0acbf9d8bdd2e027950aa44b4f0c19a2b903648cda1663eb1bf5f8958b4c35a",
+      "bytes": 613,
+      "width": 128,
+      "height": 128,
+      "alt": "俐方体 11 号 · 永"
+    }
+  },
+  "packages": [
+    {
+      "id": "fonts.noto-sans-sc",
+      "name": "Noto Sans 简体中文",
+      "summary": "你好，KIGTTS · 可变字重 100–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "noto-sans-sc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "noto-sans-sc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "92ea5d7eea6ced48c2b90b2bc4a794a0699665ed0cc4d53be8d3eebac6c3dd0b",
+          "bytes": 11300526,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.noto-sans-sc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.ma-shan-zheng",
+      "name": "马善政毛笔楷书",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "ma-shan-zheng-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "ma-shan-zheng"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "76295c97fe38bffcc916a660205b66f2fb41817fa938888b71474c33daeae6f6",
+          "bytes": 3826646,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.ma-shan-zheng-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.noto-serif-sc",
+      "name": "Noto Serif 简体中文",
+      "summary": "你好，KIGTTS · 可变字重 200–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "noto-serif-sc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "noto-serif-sc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "13a9505c9edc0c78890ba100f5fd65d919d56777523e6d314eaa031cf280bb85",
+          "bytes": 15481335,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.noto-serif-sc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.zcool-xiaowei",
+      "name": "站酷小薇体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "zcool-xiaowei-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "zcool-xiaowei"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "2687dc3c71c5c07beec119380e478d6025cb09a46232f3c74c1c6b2d1b7137d4",
+          "bytes": 3428918,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.zcool-xiaowei-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.zcool-kuaile",
+      "name": "站酷快乐体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "zcool-kuaile-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "zcool-kuaile"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "29c7e4cdd42cf04f6e2af95b15a0ac06d44436ffcf8c05f641cb76d2300cdacf",
+          "bytes": 1114724,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.zcool-kuaile-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.zcool-qingke-huangyou",
+      "name": "站酷庆科黄油体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "zcool-qingke-huangyou-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "zcool-qingke-huangyou"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "c7f1f00d636837e6b5b42ae3ae818b5a2ddfdcf8bcde16babaa47dcd4ad517dd",
+          "bytes": 3531619,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.zcool-qingke-huangyou-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.long-cang",
+      "name": "龙藏手书",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "long-cang-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "long-cang"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "f6093f225ee3b50e51186b0e2b1d9a6cee25186716649a9ffb5bf577cc2f9c8f",
+          "bytes": 3480870,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.long-cang-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.nunito",
+      "name": "Nunito 圆体（西文）",
+      "summary": "KIGTTS · Aa 0123 · 可变字重 200–1000",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "nunito-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "nunito"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "cafc21fa6dd76bd9781e65d51f4f9eac3ce7dd218ad9beb27e3f166a13f0121d",
+          "bytes": 131446,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.nunito-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.roboto",
+      "name": "Roboto（西文）",
+      "summary": "KIGTTS · Aa 0123 · 可变字重 100–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "roboto-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "roboto"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "ce4571c10ba4d0c6b71c0f0e8248832e6f24bcd3757f9b510dd699773327d12e",
+          "bytes": 284722,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.roboto-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.jetbrains-mono",
+      "name": "JetBrains Mono 等宽（西文）",
+      "summary": "KIGTTS · Aa 0123 · 可变字重 100–800",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "jetbrains-mono-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "jetbrains-mono"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "7c8ed2b8d19a4ead7cc34574d80bea0659129ba56edf81cd81bdb98ddc8fd575",
+          "bytes": 94631,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.jetbrains-mono-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.noto-sans-jp",
+      "name": "Noto Sans 日本語",
+      "summary": "こんにちは、KIGTTS · 可变字重 100–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "noto-sans-jp-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "noto-sans-jp"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "80f9a4589d2b2a35cd786cf6770dcd3f2a4a38344edcb40b5cb3a934969d97d9",
+          "bytes": 5867262,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.noto-sans-jp-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.source-han-sans-cn-regular",
+      "name": "思源黑体 CN",
+      "summary": "你好，KIGTTS · 可变字重 250–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "source-han-sans-cn-regular-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "source-han-sans-cn-regular"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "2a2f59c1f1cba4a4246cc06439f75173ded14001e7daa4e519e608822d50d9b8",
+          "bytes": 11291377,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.source-han-sans-cn-regular-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.source-han-serif-cn-regular",
+      "name": "思源宋体 CN",
+      "summary": "你好，KIGTTS · 可变字重 250–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "source-han-serif-cn-regular-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "source-han-serif-cn-regular"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "b41bd66fad71676198bf7a9e4ac8ad84ee7198ea626dabf90bb1d8296615b99b",
+          "bytes": 15481371,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.source-han-serif-cn-regular-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.smiley-sans-oblique",
+      "name": "得意黑",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "smiley-sans-oblique-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "smiley-sans-oblique"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "85e89ab87ce42860838ce6153b8154afac2f3c51f8c7f40a89f78ee0fc3866bf",
+          "bytes": 1634408,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.smiley-sans-oblique-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.lxgw-wenkai-gb-screen",
+      "name": "霞鹜文楷 GB 屏幕阅读版",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "lxgw-wenkai-gb-screen-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "lxgw-wenkai-gb-screen"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "0147479afada8fced91ae70d588940d9b43fd6f88d8c0201dcf7f5e6bed76780",
+          "bytes": 14370985,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.lxgw-wenkai-gb-screen-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.fusion-pixel-12px-proportional-sc",
+      "name": "缝合像素字体 12px 简体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "fusion-pixel-12px-proportional-sc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "fusion-pixel-12px-proportional-sc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "fa87e6e24f09be9b35eb145454ef9951aa637222c63b850b740c289ccae16f39",
+          "bytes": 1652693,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.fusion-pixel-12px-proportional-sc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.xiaolai-regular",
+      "name": "小赖字体（简体）",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "xiaolai-regular-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "xiaolai-regular"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "1529045282a64db082f8c81bb567415eccb9b1386bcc78b9288ffd663d21d24f",
+          "bytes": 14743348,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.xiaolai-regular-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.kn-yuanmo",
+      "name": "荆南缘默体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "kn-yuanmo-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "kn-yuanmo"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "7bdcb99fcfb74c58b5a39b889690c31dc89b26a66744b4cb2be677473a277e0f",
+          "bytes": 1654120,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.kn-yuanmo-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.kn-maiyuan",
+      "name": "荆南麦圆体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "kn-maiyuan-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "kn-maiyuan"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "d5d8607a319b80818d30e325af41c1ff69e4cb68a8b1e1f3f52a12c44b87a7f2",
+          "bytes": 4459203,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.kn-maiyuan-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.lxgw-marker-gothic",
+      "name": "霞鹜漫黑",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "lxgw-marker-gothic-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "lxgw-marker-gothic"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "c6114c095f401438fd4bd0c08d2bc54308f0ad5c53b8a12e0dfa84dc8fafc5ec",
+          "bytes": 1848849,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.lxgw-marker-gothic-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.lxgw-zhenkai-gb",
+      "name": "霞鹜臻楷 GB",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "lxgw-zhenkai-gb-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "lxgw-zhenkai-gb"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "85e5fe8a477c87c228f021239b20bf7756cc8a8b69009c77c70b6c5d88a57ab4",
+          "bytes": 11694594,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.lxgw-zhenkai-gb-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.yozai",
+      "name": "悠哉字体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "yozai-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "yozai"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "0d5b53377c20258c3f1b28a540db97ae70a60dfe2deb4a3f26df7db7f5e647a4",
+          "bytes": 9896868,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.yozai-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.tiejili-sc",
+      "name": "铁蒺藜体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "tiejili-sc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "tiejili-sc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "dfe4dc0a03780c4e5ce89c44ef4d7c83578b501e2292be8d3c531a664112e03d",
+          "bytes": 3172264,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.tiejili-sc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.liujianmaocao",
+      "name": "刘建毛草",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "liujianmaocao-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "liujianmaocao"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "e8a22b450beaa2d0c0bef7f9760e9945e3eb4a59e4d929a08fb960f3a64d270f",
+          "bytes": 2725716,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.liujianmaocao-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.zhimangxing",
+      "name": "志莽行书",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "zhimangxing-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "zhimangxing"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "0155244e457b105aea9052198a2d957ba48eab2c8dd615c30603bdd3cd87573e",
+          "bytes": 2736202,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.zhimangxing-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.iansui",
+      "name": "芫荽",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "iansui-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "iansui"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "5196d237421b61f812a061a3c712ae83520e01e4ec3e8045d64f5a03858552a6",
+          "bytes": 4951681,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.iansui-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.huninn",
+      "name": "jf open 粉圆",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "huninn-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "huninn"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "86d0f54982bad6de3fe1570ad4a0da5edd1431bdf121df88b6cddf89d357d51b",
+          "bytes": 2806321,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.huninn-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.chironheihk",
+      "name": "昭源黑体 HK",
+      "summary": "你好，KIGTTS · 可变字重 200–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "chironheihk-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "chironheihk"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "8e7da481bed27993c19502a0a75ffd5035dc47e0a6d14a92ffb567002501ea19",
+          "bytes": 17822060,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.chironheihk-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.chocolateclassicalsans",
+      "name": "Chocolate Classical Sans",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "chocolateclassicalsans-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "chocolateclassicalsans"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "6b0fea1d8dfbac1f1e9f023905b5b4d4e286d140a4e16aa78aae5c6c3252acc7",
+          "bytes": 7565481,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.chocolateclassicalsans-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.wdxllubrifontsc",
+      "name": "WDXL Lubrifont 简体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "wdxllubrifontsc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "wdxllubrifontsc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "f7680ea4f7f307506ca2522bdc6358fe70b8defaa48b1d10dff22e47f123c967",
+          "bytes": 3726376,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.wdxllubrifontsc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.lxgwwenkaitc",
+      "name": "霞鹜文楷 TC",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "lxgwwenkaitc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "lxgwwenkaitc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "e3fd02b90944b50936825282c997ef826daeae8b11106ee3f702a99871182bca",
+          "bytes": 7541323,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.lxgwwenkaitc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.chill-round-gothic",
+      "name": "寒蝉全圆体",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "chill-round-gothic-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "chill-round-gothic"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "8bf139ef1c20501f792fcd0bc9562e04413c3f6e8f014a061861d47ae98ece94",
+          "bytes": 6458923,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.chill-round-gothic-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    },
+    {
+      "id": "fonts.cubic-11",
+      "name": "俐方体 11 号",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "cubic-11-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "cubic-11"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 1,
+          "format": "RESOURCE",
+          "apiVersion": 32,
+          "minSdk": 26,
+          "sha256": "95e3561de247f8e73295f2afc8d443265627b4f54bf3f837be973bce171580c7",
+          "bytes": 666334,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "dependencies": {},
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.cubic-11-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ]
+    }
+  ]
+}

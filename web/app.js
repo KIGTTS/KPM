@@ -41,6 +41,15 @@ try {
   const response = await fetch('site.json', { cache: 'no-cache' });
   if (!response.ok) throw new Error('Catalog response unavailable');
   const site = await response.json(), catalog = site.catalog;
+  const sites = [site, ...(site.additionalSources || [])];
+  const latestUpdate = sites.map(({catalog: source}) => source.updatedAt || '').sort().at(-1);
+  const otherCatalog = catalog.id === 'kigtts.official' ? ['resources/', 'resourceCatalog'] :
+    catalog.id === 'kigtts.resources' && sites.length > 1 ? ['../', 'catalog'] : null;
+  const catalogLink = otherCatalog ? node('a', 'text-button') : null;
+  if (catalogLink) {
+    [catalogLink.href, catalogLink.dataset.i18n] = otherCatalog;
+    document.querySelector('.topbar nav').prepend(catalogLink);
+  }
   configureTheme(site.themeColor || DEFAULT_SEED);
   function renderSource() {
     if (catalog.kind === 'RESOURCES') {
@@ -59,7 +68,8 @@ try {
     $('source-icon').replaceChildren(icon(source.icon || { symbol: 'inventory_2' }, site));
     $('source-description').replaceChildren(markdown(source.description, site));
     $('source-readme').replaceChildren(...(source.readme ? [markdown(source.readme, site)] : []));
-    const updated = new Date(source.updatedAt);
+    const updated = new Date(latestUpdate);
+    if (catalogLink) catalogLink.textContent = t(catalogLink.dataset.i18n);
     $('publisher').textContent = site.publisher || source.name;
     if (!Number.isNaN(updated.getTime())) $('publisher').textContent += ' · ' + t('updated', {date:updated.toLocaleDateString(locale)});
   }
@@ -76,12 +86,24 @@ try {
     try { await navigator.clipboard.writeText(sourceURL); toast(t('copied')); }
     catch { $('guide').showModal(); const selection = getSelection(); const range = document.createRange(); range.selectNodeContents($('manual-url')); selection.removeAllRanges(); selection.addRange(range); toast(t('copyManual')); }
   });
-  const resourceLabels = { QUICK_TEXT: '快捷文本', PHOTOS: '照片集', FILTER: '滤镜', VOICE: '语音包', FRAME: '照片边框', CARD_FRAME: '名片边框', FONT: '字体', STICKERS: '贴纸包' };
+  const resourceLabels = { QUICK_TEXT: '快捷文本', PHOTOS: '照片集', FILTER: '滤镜', VOICE: '语音包', FRAME: '照片边框', CARD_FRAME: '名片边框', FONT: '字体', STICKERS: '贴纸包', EXPRESSION: '面部贴纸' };
+  const speechGroups = [
+    {id: 'plugin.speech-synthesis', name: '语音合成'},
+    {id: 'plugin.speech-recognition', name: '语音识别'},
+  ];
   const hidden = new Set(site.builtInPackages);
-  const declared = new Map((catalog.categories || []).map(group => [group.id, group]));
-  const entries = catalog.packages.filter(item => !hidden.has(item.id)).map(item => {
-    const name = resourceLabels[item.resourceType] || item.category || '扩展';
-    return {item, group: declared.get(item.categoryId) || {id: 'legacy:' + name, name}};
+  const entries = sites.flatMap(source => {
+    const declared = new Map((source.catalog.categories || []).map(group => [group.id, group]));
+    return source.catalog.packages.filter(item => !hidden.has(item.id)).map(item => {
+      const name = resourceLabels[item.resourceType] || item.category || '扩展';
+      let group = declared.get(item.categoryId) || {id: 'legacy:' + name, name};
+      if (source.catalog.id === 'kigtts.official' && (item.categoryId === 'plugin.audio' || !item.categoryId && name === '音频')) {
+        const matches = speechGroups.filter(({id}) =>
+          item.releases.some(({dependencies}) => Object.hasOwn(dependencies || {}, 'service.' + id.split('.')[1])));
+        if (matches.length === 1) group = declared.get(matches[0].id) || matches[0];
+      }
+      return {item, group, source};
+    });
   });
   const groups = [...new Map(entries.map(({group}) => [group.id, group])).values()];
   let category = '', query = '', visibleLimit = 24;
@@ -93,13 +115,13 @@ try {
         .join(' ').toLowerCase().includes(query))
       .sort((a, b) => categoryName(a.group).localeCompare(categoryName(b.group), locale) ||
         a.shown.name.localeCompare(b.shown.name, locale) || a.item.id.localeCompare(b.item.id));
-    const cards = matching.slice(append ? visibleLimit - 24 : 0, visibleLimit).map(({item, group, shown}) => {
+    const cards = matching.slice(append ? visibleLimit - 24 : 0, visibleLimit).map(({item, group, shown, source}) => {
       const card = node('button', 'package-card'); card.type = 'button'; card.setAttribute('aria-label', t('view', {name:shown.name}));
-      const top = node('div', 'package-top'), avatar = node('span', 'package-icon'); avatar.append(icon(item.icon, site));
+      const top = node('div', 'package-top'), avatar = node('span', 'package-icon'); avatar.append(icon(item.icon, source));
       top.append(avatar, node('span', 'version', `v${latest(item)?.version || '—'}`));
       const bottom = node('div', 'package-bottom'); bottom.append(node('span', '', categoryName(group)), symbol('arrow_forward'));
       card.append(top, node('h3', '', shown.name), node('p', 'package-summary', shown.summary || ''), bottom);
-      card.addEventListener('click', () => { activeDetail = {item, group}; showDetail(shown, site, sourceURL, categoryName(group)); });
+      card.addEventListener('click', () => { activeDetail = {item, group, source}; showDetail(shown, source, source.sourceUrl, categoryName(group)); });
       return card;
     });
     if (loadObserver) loadObserver.disconnect();
@@ -137,7 +159,10 @@ try {
   $('search').addEventListener('input', event => { query = event.target.value.trim().toLowerCase(); visibleLimit = 24; render(); });
   redrawLanguage = () => {
     renderSource(); renderCategories(); render();
-    if ($('detail').open && activeDetail) showDetail(localized(activeDetail.item), site, sourceURL, categoryName(activeDetail.group));
+    if ($('detail').open && activeDetail) {
+      const {item, source, group} = activeDetail;
+      showDetail(localized(item), source, source.sourceUrl, categoryName(group));
+    }
   };
   redrawLanguage();
 } catch (error) {

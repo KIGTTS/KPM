@@ -6,5 +6,19 @@
   "repository": "https://github.com/KIGTTS/KPM",
   "downloadURL": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/android/KIGTTS.apk?view=false",
   "expectedSourceId": "kigtts.resources",
+  "additionalSources": [
+    {
+      "upstream": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Resources/resolve/master/expressions.json?view=false",
+      "catalogPath": "examples/expression-catalog.json",
+      "sourceUrl": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Resources/resolve/master/expressions.json?view=false",
+      "expectedSourceId": "kigtts.expressions"
+    },
+    {
+      "upstream": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/index.json?view=false",
+      "catalogPath": "examples/font-catalog.json",
+      "sourceUrl": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/index.json?view=false",
+      "expectedSourceId": "kigtts.fonts"
+    }
+  ],
   "themeColor": "#038387"
 }

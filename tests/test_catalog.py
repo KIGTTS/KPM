@@ -1,4 +1,5 @@
 import copy
+import hashlib
 import json
 from pathlib import Path
 import sys
@@ -23,7 +24,6 @@ class CatalogTest(unittest.TestCase):
             with self.assertRaises(Exception): validate(value)
 
     def test_registered_monochrome_svg_is_themed_even_when_paths_are_black(self):
-        import hashlib
         config = json.loads((ROOT / "source.json").read_text(encoding="utf-8"))
         with cached_source(ROOT) as root, TemporaryDirectory() as folder:
             path = root / config["catalogPath"]
@@ -200,6 +200,30 @@ class CatalogTest(unittest.TestCase):
             self.assertEqual(config["builtInPackages"], site["builtInPackages"])
             catalog = json.loads((Path(folder) / "index.json").read_text(encoding="utf-8"))
             self.assertEqual(site["catalog"], catalog)
+
+    def test_resource_page_indexes_additional_catalogs_with_their_own_source_and_artwork(self):
+        config = json.loads((ROOT / "examples/resource-source.json").read_text(encoding="utf-8"))
+        with cached_source(ROOT) as fixture, TemporaryDirectory() as folder:
+            for source in [config, *config["additionalSources"]]:
+                catalog_path = fixture / source["catalogPath"]
+                catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+                art = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"><title>{catalog["id"]}</title></svg>'.encode()
+                digest = hashlib.sha256(art).hexdigest()
+                (fixture / ".cache" / digest).write_bytes(art)
+                for asset in catalog.get("assets", {}).values():
+                    asset.update(bytes=len(art), sha256=digest)
+                catalog_path.write_text(json.dumps(catalog), encoding="utf-8")
+            with patch("build.fetch", side_effect=AssertionError("network used")):
+                build(config, Path(folder), offline=True)
+            site = json.loads((Path(folder) / "site.json").read_text(encoding="utf-8"))
+            raw = json.loads((Path(folder) / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual(site["catalog"], raw)
+            for source, record in zip(config["additionalSources"], site["additionalSources"], strict=True):
+                self.assertEqual(source["expectedSourceId"], record["catalog"]["id"])
+                self.assertEqual(source["sourceUrl"], record["sourceUrl"])
+                self.assertTrue(record["catalog"]["packages"])
+                for path in set(record["art"].values()):
+                    self.assertIn(record["catalog"]["id"], (Path(folder) / path).read_text(encoding="utf-8"))
             self.assertTrue((Path(folder) / "fonts/google.woff2").is_file())
             self.assertTrue((Path(folder) / "fonts/SourceHanSans-LICENSE.txt").is_file())
             self.assertTrue((Path(folder) / "LICENSE").is_file())

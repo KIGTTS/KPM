@@ -112,11 +112,7 @@ def bitmap_suffix(data):
     raise ValueError("Only PNG, JPEG, WebP and static SVG artwork is supported")
 
 
-def build(config, output, offline=False):
-    theme_color = config.get("themeColor", "#00696e")
-    if not re.fullmatch(r"#[0-9a-fA-F]{6}", theme_color):
-        raise ValueError("themeColor must be #RRGGBB")
-    source_url = https(config["sourceUrl"])
+def load_catalog(config, offline):
     saved = False
     path = (ROOT / config["catalogPath"]).resolve()
     if not path.is_relative_to(ROOT):
@@ -146,21 +142,13 @@ def build(config, output, offline=False):
             saved = True
     if config.get("expectedSourceId") and config["expectedSourceId"] != catalog["id"]:
         raise ValueError("Catalog source ID differs from the configured source")
-    output.mkdir(parents=True, exist_ok=True)
-    shutil.copytree(ROOT / "web", output, dirs_exist_ok=True)
-    # Keep static hosting caches useful without mixing controls from two releases.
-    from web_assets import version_assets
-    version_assets(output)
-    shutil.copytree(ROOT / "schema", output / "schema", dirs_exist_ok=True)
-    for name in ("LICENSE", "DEPLOY.md"):
-        shutil.copyfile(ROOT / name, output / name)
-    (output / ".nojekyll").write_text("", encoding="utf-8")
-    (output / "index.json").write_bytes(raw)
+    return raw, catalog, saved
+
+
+def build_artwork(catalog, output, cache, offline):
     art = {}; monochrome_art = []
     themed_icons = {value["icon"]["image"] for value in [catalog, *catalog["packages"]]
                     if value.get("icon", {}).get("monochrome") is True and value["icon"].get("image")}
-    cache = ROOT / ".cache"
-    cache.mkdir(exist_ok=True)
     for asset_id, image in catalog.get("assets", {}).items():
         target = cache / image["sha256"]
         data = target.read_bytes() if target.is_file() else b""
@@ -178,10 +166,45 @@ def build(config, output, offline=False):
         (output / "art").mkdir(exist_ok=True)
         (output / path).write_bytes(data)
         art[asset_id] = path
+    return art, monochrome_art
+
+
+def build(config, output, offline=False):
+    theme_color = config.get("themeColor", "#00696e")
+    if not re.fullmatch(r"#[0-9a-fA-F]{6}", theme_color):
+        raise ValueError("themeColor must be #RRGGBB")
+    source_url = https(config["sourceUrl"])
+    raw, catalog, saved = load_catalog(config, offline)
+    sources = [(source_url, catalog, saved)]
+    source_ids = {catalog["id"]}
+    for extra in config.get("additionalSources", []):
+        _, resource, saved_resource = load_catalog(extra, offline)
+        if catalog.get("kind") != "RESOURCES" or resource.get("kind") != "RESOURCES":
+            raise ValueError("Additional catalogs must be resource sources")
+        if resource["id"] in source_ids:
+            raise ValueError("Duplicate resource source ID: " + resource["id"])
+        source_ids.add(resource["id"])
+        sources.append((https(extra["sourceUrl"]), resource, saved_resource))
+    output.mkdir(parents=True, exist_ok=True)
+    shutil.copytree(ROOT / "web", output, dirs_exist_ok=True)
+    # Keep static hosting caches useful without mixing controls from two releases.
+    from web_assets import version_assets
+    version_assets(output)
+    shutil.copytree(ROOT / "schema", output / "schema", dirs_exist_ok=True)
+    for name in ("LICENSE", "DEPLOY.md"):
+        shutil.copyfile(ROOT / name, output / name)
+    (output / ".nojekyll").write_text("", encoding="utf-8")
+    (output / "index.json").write_bytes(raw)
+    cache = ROOT / ".cache"
+    cache.mkdir(exist_ok=True)
     symbols = {"extension", "inventory_2", "contrast", "add_link", "arrow_outward", "content_copy", "search", "close", "arrow_forward"}
-    for value in [catalog, *catalog["packages"]]:
-        if value.get("icon", {}).get("symbol"):
-            symbols.add(value["icon"]["symbol"])
+    site_sources = []
+    for url, source, saved_source in sources:
+        art, monochrome_art = build_artwork(source, output, cache, offline)
+        site_sources.append(dict(catalog=source, sourceUrl=url, savedCatalog=saved_source, art=art, monochromeArt=monochrome_art))
+        for value in [source, *source["packages"]]:
+            if value.get("icon", {}).get("symbol"):
+                symbols.add(value["icon"]["symbol"])
     (output / "symbols").mkdir(exist_ok=True)
     for name in symbols:
         if not re.fullmatch(r"[a-z0-9_]{1,80}", name):
@@ -212,8 +235,10 @@ def build(config, output, offline=False):
         if not re.fullmatch(r"android/[a-zA-Z0-9._-]+\.apk", path):
             raise ValueError("Unexpected Android artifact path")
         download = https(urljoin(base, path)) + "?view=false"
-    site = dict(catalog=catalog, art=art, monochromeArt=monochrome_art, themeColor=theme_color, sourceUrl=source_url, publisher=config.get("publisher", ""), savedCatalog=saved,
+    site = dict(site_sources[0], themeColor=theme_color, publisher=config.get("publisher", ""),
                 repository=https(config["repository"]), downloadURL=download)
+    if len(site_sources) > 1:
+        site["additionalSources"] = site_sources[1:]
     if config.get("builtInPackages"):
         site["builtInPackages"] = config["builtInPackages"]
     (output / "site.json").write_text(json.dumps(site, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
@@ -221,7 +246,9 @@ def build(config, output, offline=False):
     qr.add_data("kigtts://source/add?url=" + quote(source_url, safe=""))
     qr.make(fit=True)
     qr.make_image(fill_color="#123d40", back_color="white").save(output / "add-source.png")
-    print(f"Built {len(catalog['packages'])} packages, {len(art)} images -> {output}")
+    package_count = sum(len(source["catalog"]["packages"]) for source in site_sources)
+    artwork_count = sum(len(source["art"]) for source in site_sources)
+    print(f"Built {package_count} packages, {artwork_count} images -> {output}")
 
 
 if __name__ == "__main__":

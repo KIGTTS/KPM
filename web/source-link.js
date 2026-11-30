@@ -9,7 +9,7 @@ export function sourceLink(sourceURL, packageId, policy = {}) {
   if (!android || /EdgA\//.test(navigator.userAgent)) return `kigtts://source/${path}?${query}${mode}`;
   const fallback = new URL(location.href);
   fallback.hash = 'add-guide';
-  return `intent://source/${path}?${query}${mode}#Intent;scheme=kigtts;package=com.kigtts.next;S.browser_fallback_url=${encodeURIComponent(fallback.href)};end`;
+  return `intent://source/${path}?${query}${mode}#Intent;scheme=kigtts;package=com.lhtstudio.kigtts.app;S.browser_fallback_url=${encodeURIComponent(fallback.href)};end`;
 }
 
 // A launch is always user initiated; never retry or auto-download in a timer.
