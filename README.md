@@ -8,7 +8,7 @@ KPM（KIGTTS Package Manager）的独立包源网页与 GitHub Pages 模板。�
 
 ## 创建自己的包源
 
-1. 点击 **Use this template** 创建仓库。修改 `source.json`：`upstream` 留空，`catalogPath` 指向自己的目录，`sourceUrl` 填 `https://你的帐号.github.io/仓库名/index.json`，同时修改发布者及仓库地址，`expectedSourceId` 设为自己的源 ID。没有安卓下载元数据时将 `downloadMetadata` 与 `downloadMetadataPath` 留空。
+1. 点击 **Use this template** 创建仓库。修改 `source.json`：`upstream` 留空，`catalogPath` 指向自己的目录，`sourceUrl` 填 `https://你的帐号.github.io/仓库名/index.json`，同时修改发布者及仓库地址，`expectedSourceId` 设为自己的源 ID。安装包使用固定下载地址时填写 `downloadURL`。需要从版本元数据推导地址时可改用 `downloadMetadata` 和 `downloadMetadataPath`。官方源的 `builtInPackages` 仅用于网页隐藏已内置的旧条目，自建源可以删除这项配置。
 2. 以 `examples/empty-catalog.json` 为起点，按 `schema/catalog.schema.json` 填写真实包。空示例故意不放虚假的下载或签名。用 KIGTTS 构建工具生成签名包，填写最终 ZIP 的 SHA-256、字节数、清单中的 API/版本，以及公钥 DER 的 SHA-256。所有镜像必须提供相同字节。
 3. 在仓库 Settings → Pages 将 Source 设为 **GitHub Actions**。推送到 main 或手动运行工作流。工作流每6小时同步一次上游目录；自托管目录修改则随提交构建。
 4. 手机点击网页的“添加到 KPM”，电脑可扫码或复制地址。软件会要求确认来源，网页不会自动信任或安装包。
@@ -35,6 +35,8 @@ KPM（KIGTTS Package Manager）的独立包源网页与 GitHub Pages 模板。�
 ```
 
 这段是字段说明，发布前必须替换真实地址、哈希和字节数。包使用 `description` 放完整 Markdown，`summary` 放简短介绍，`thumbnails` 放素材 ID 数组。Markdown 图片写成 `![说明](asset:app-icon)`。`icon.image` 优先，`icon.symbol` 回退，符号名称使用 Material Symbols 的 `snake_case`。无图标也允许。
+
+目录可以用 `categories` 声明分类 ID 和各语言名称，并让包的 `categoryId` 引用同类分类。旧目录仍使用 `category` 或 `resourceType` 分组。
 
 最多128张注册图，每张8MiB、合计64MiB，支持PNG/JPEG/WebP和静态SVG（SVG上限512KiB，不含脚本、外部资源或实体）；每包最多8张预览图。构建时校验哈希，网页加载本地构建产物。图标可以选择Material Symbol、注册图片或留空。未注册的外部Markdown图片显示为链接。
 
@@ -115,4 +117,4 @@ kigtts://source/open?url=<编码后的HTTPS目录地址>&package=<包ID>&addSour
 源和包均可注册 `"icon": {"image": "glyph", "monochrome": true}`，其中 `glyph` 为 assets 中已校验的受限 SVG。该 SVG 的透明度决定形状，前景由当前主题提供；请将留白写进 viewBox，不绘制底板。省略 monochrome 时保留原图颜色，透明白色旧 SVG 仍兼容自动染色。位图和详情预览图保持原色。宿主接口对应 API33 的 PluginResource.monochrome。
 # 本地化
 
-页面默认按浏览器语言选择简体中文、English 或 한국어，可在页首切换。源和插件可以在目录填写可选的 `localizations`，按 BCP 47 标签覆盖名称、介绍和预览图。各预览图都须登记在 `assets`，没有对应语言的内容则使用默认文本或图片。
+页面默认按浏览器语言选择简体中文、繁體中文、English、日本語或 한국어，可在页首切换。源和插件可以在目录填写可选的 `localizations`，按 BCP 47 标签覆盖名称、介绍和预览图。各预览图都须登记在 `assets`，没有对应语言的内容则使用默认文本或图片。

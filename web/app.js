@@ -63,7 +63,6 @@ try {
     $('publisher').textContent = site.publisher || source.name;
     if (!Number.isNaN(updated.getTime())) $('publisher').textContent += ' · ' + t('updated', {date:updated.toLocaleDateString(locale)});
   }
-  $('count').textContent = catalog.packages.length;
   const sourceURL = safeURL(site.sourceUrl);
   if (!sourceURL.startsWith('https://')) throw new Error('Source address must use HTTPS');
   const addURL = sourceLink(sourceURL);
@@ -78,22 +77,29 @@ try {
     catch { $('guide').showModal(); const selection = getSelection(); const range = document.createRange(); range.selectNodeContents($('manual-url')); selection.removeAllRanges(); selection.addRange(range); toast(t('copyManual')); }
   });
   const resourceLabels = { QUICK_TEXT: '快捷文本', PHOTOS: '照片集', FILTER: '滤镜', VOICE: '语音包', FRAME: '照片边框', CARD_FRAME: '名片边框', FONT: '字体', STICKERS: '贴纸包' };
-  catalog.packages.forEach(item => { if (item.resourceType) item.category = resourceLabels[item.resourceType]; });
+  const hidden = new Set(site.builtInPackages);
+  const declared = new Map((catalog.categories || []).map(group => [group.id, group]));
+  const entries = catalog.packages.filter(item => !hidden.has(item.id)).map(item => {
+    const name = resourceLabels[item.resourceType] || item.category || '扩展';
+    return {item, group: declared.get(item.categoryId) || {id: 'legacy:' + name, name}};
+  });
+  const groups = [...new Map(entries.map(({group}) => [group.id, group])).values()];
   let category = '', query = '', visibleLimit = 24;
   let loadObserver, activeDetail;
   function render(append = false) {
-    const entries = catalog.packages.filter(item => !category || (item.category || '扩展') === category)
-      .map(item => ({item, shown: localized(item)}))
-      .filter(({item, shown}) => `${item.name} ${shown.name} ${item.summary} ${shown.summary} ${(item.tags || []).join(' ')}`.toLowerCase().includes(query))
-      .sort((a, b) => categoryName(a.item.category).localeCompare(categoryName(b.item.category), locale) ||
+    const matching = entries.filter(({group}) => !category || group.id === category)
+      .map(entry => ({...entry, shown: localized(entry.item)}))
+      .filter(({item, shown}) => [item.name, shown.name, item.summary, shown.summary, ...(item.tags || []), ...(shown.tags || [])]
+        .join(' ').toLowerCase().includes(query))
+      .sort((a, b) => categoryName(a.group).localeCompare(categoryName(b.group), locale) ||
         a.shown.name.localeCompare(b.shown.name, locale) || a.item.id.localeCompare(b.item.id));
-    const cards = entries.slice(append ? visibleLimit - 24 : 0, visibleLimit).map(({item, shown}) => {
+    const cards = matching.slice(append ? visibleLimit - 24 : 0, visibleLimit).map(({item, group, shown}) => {
       const card = node('button', 'package-card'); card.type = 'button'; card.setAttribute('aria-label', t('view', {name:shown.name}));
       const top = node('div', 'package-top'), avatar = node('span', 'package-icon'); avatar.append(icon(item.icon, site));
       top.append(avatar, node('span', 'version', `v${latest(item)?.version || '—'}`));
-      const bottom = node('div', 'package-bottom'); bottom.append(node('span', '', categoryName(item.category)), symbol('arrow_forward'));
+      const bottom = node('div', 'package-bottom'); bottom.append(node('span', '', categoryName(group)), symbol('arrow_forward'));
       card.append(top, node('h3', '', shown.name), node('p', 'package-summary', shown.summary || ''), bottom);
-      card.addEventListener('click', () => { activeDetail = item; showDetail(shown, site, sourceURL); });
+      card.addEventListener('click', () => { activeDetail = {item, group}; showDetail(shown, site, sourceURL, categoryName(group)); });
       return card;
     });
     if (loadObserver) loadObserver.disconnect();
@@ -102,35 +108,36 @@ try {
     $('packages').querySelector('.catalog-load-sentinel')?.remove();
     if (cards.length) {
       if (append) listMotion.append(cards); else listMotion.replace(cards);
-      if (visibleLimit < entries.length) $('packages').append(sentinel);
+      if (visibleLimit < matching.length) $('packages').append(sentinel);
       loadObserver = new IntersectionObserver(changes => {
-        if (changes.some(change => change.isIntersecting) && visibleLimit < entries.length) {
+        if (changes.some(change => change.isIntersecting) && visibleLimit < matching.length) {
           visibleLimit += 24;
           render(true);
         }
       }, { rootMargin: '360px' });
-      if (visibleLimit < entries.length) loadObserver.observe(sentinel);
+      if (visibleLimit < matching.length) loadObserver.observe(sentinel);
     } else {
       listMotion.clear();
-      $('packages').replaceChildren(node('p', 'empty', t(catalog.packages.length ? 'noMatches' : 'noContent')));
+      $('packages').replaceChildren(node('p', 'empty', t(entries.length ? 'noMatches' : 'noContent')));
     }
     $('packages').setAttribute('aria-busy', 'false');
-    $('count').textContent = query || category ? `${entries.length} / ${catalog.packages.length}` : catalog.packages.length;
+    $('count').textContent = query || category ? `${matching.length} / ${entries.length}` : entries.length;
   }
   function renderCategories() {
-    const values = [...new Set(catalog.packages.map(x => x.category || '扩展'))]
+    const values = [...groups]
       .sort((a,b) => categoryName(a).localeCompare(categoryName(b), locale));
-    $('categories').replaceChildren(...['', ...values].map(value => {
-      const button = node('button', 'category', value ? categoryName(value) : t('all'));
-      button.setAttribute('aria-pressed', value === category);
-      button.addEventListener('click', () => { category = value; visibleLimit = 24; $('categories').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === button)); render(); });
+    $('categories').replaceChildren(...[null, ...values].map(group => {
+      const id = group?.id || '';
+      const button = node('button', 'category', group ? categoryName(group) : t('all'));
+      button.setAttribute('aria-pressed', id === category);
+      button.addEventListener('click', () => { category = id; visibleLimit = 24; $('categories').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === button)); render(); });
       return button;
     }));
   }
   $('search').addEventListener('input', event => { query = event.target.value.trim().toLowerCase(); visibleLimit = 24; render(); });
   redrawLanguage = () => {
     renderSource(); renderCategories(); render();
-    if ($('detail').open && activeDetail) showDetail(localized(activeDetail), site, sourceURL);
+    if ($('detail').open && activeDetail) showDetail(localized(activeDetail.item), site, sourceURL, categoryName(activeDetail.group));
   };
   redrawLanguage();
 } catch (error) {

@@ -62,9 +62,28 @@ class CatalogTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate(value)
 
+    def test_navigation_categories_match_the_runtime_contract(self):
+        value = self.catalog()
+        item = copy.deepcopy(json.loads((ROOT / "examples/official-catalog.json").read_text(encoding="utf-8"))["packages"][0])
+        value["assets"] = json.loads((ROOT / "examples/official-catalog.json").read_text(encoding="utf-8")).get("assets", {})
+        value["packages"] = [item]
+        item["categoryId"] = "plugin.demo"
+        item["localizations"]["en"].update(tags=["Tools"], releaseNotes={item["releases"][0]["version"]: "A change"})
+        category = dict(id="plugin.demo", name="示例", localizations={"en": "Example", "zh-TW": "範例"})
+        value["categories"] = [category]
+        validate(value)
+        value["categories"] = [category, dict(category)]
+        with self.assertRaisesRegex(ValueError, "duplicate category"):
+            validate(value)
+        value["categories"] = [dict(category, id="resource.demo", kind="RESOURCES")]
+        item["categoryId"] = "resource.demo"
+        with self.assertRaisesRegex(ValueError, "incompatible category"):
+            validate(value)
+
     def test_resource_source_requires_data_format_and_explicit_kind(self):
         catalog = json.loads((ROOT / "examples/official-catalog.json").read_text(encoding="utf-8"))
         item = copy.deepcopy(catalog["packages"][0]); item["resourceType"] = "FRAME"
+        item.pop("categoryId", None)
         release = item["releases"][-1]; release.update(format="RESOURCE", apiVersion=29, abis=[], permissions=[], permissionPurposes={})
         item["releases"] = [release]
         source = dict(schemaVersion=2, id="test.resources", name="资源", kind="RESOURCES", packages=[item])
@@ -84,6 +103,7 @@ class CatalogTest(unittest.TestCase):
         with self.assertRaises(Exception): validate(value)
         catalog = json.loads((ROOT / "examples/official-catalog.json").read_text(encoding="utf-8"))
         item = copy.deepcopy(catalog["packages"][0]); item["resourceType"] = "CARD_FRAME"
+        item.pop("categoryId", None)
         release = item["releases"][-1]; release.update(format="RESOURCE", apiVersion=30, abis=[], permissions=[], permissionPurposes={})
         item["releases"] = [release]
         validate(dict(schemaVersion=2, id="test.frames", name="名片边框", kind="RESOURCES", packages=[item], assets=catalog.get("assets", {})))
@@ -91,6 +111,7 @@ class CatalogTest(unittest.TestCase):
     def test_font_resources_use_signed_data_releases(self):
         catalog = json.loads((ROOT / "examples/official-catalog.json").read_text(encoding="utf-8"))
         item = copy.deepcopy(catalog["packages"][0]); item["resourceType"] = "FONT"
+        item.pop("categoryId", None)
         release = item["releases"][-1]; release.update(format="RESOURCE", apiVersion=32, abis=[], permissions=[], permissionPurposes={})
         item["releases"] = [release]
         source = dict(schemaVersion=2, id="test.fonts", name="字体", kind="RESOURCES", packages=[item], assets=catalog.get("assets", {}))
@@ -132,8 +153,7 @@ class CatalogTest(unittest.TestCase):
             site = json.loads((Path(folder) / "site.json").read_text(encoding="utf-8"))
             self.assertTrue(site["savedCatalog"])
             self.assertEqual("kigtts.official", site["catalog"]["id"])
-            metadata = json.loads((ROOT / config["downloadMetadataPath"]).read_text(encoding="utf-8"))
-            self.assertIn(metadata["path"], site["downloadURL"])
+            self.assertEqual(config["downloadURL"], site["downloadURL"])
             with self.assertRaises(ValueError): build(dict(config, expectedSourceId="different.source"), Path(folder))
 
     def test_stale_branch_response_does_not_replace_a_newer_matching_catalog(self):
@@ -158,6 +178,9 @@ class CatalogTest(unittest.TestCase):
 
     def test_html_download_metadata_uses_configured_metadata(self):
         config = json.loads((ROOT / "source.json").read_text(encoding="utf-8"))
+        config.pop("downloadURL")
+        config.update(downloadMetadata="https://example.com/android/release.json",
+                      downloadMetadataPath="examples/official-android.json")
         def response(url, maximum):
             return b"<html>Temporary error</html>" if "android/release.json" in url else raw
         with cached_source(ROOT) as fixture, TemporaryDirectory() as folder, patch("build.fetch", side_effect=response):
@@ -173,8 +196,10 @@ class CatalogTest(unittest.TestCase):
         with cached_source(ROOT), TemporaryDirectory() as folder, patch("build.fetch", side_effect=AssertionError("network used")):
             build(config, Path(folder), offline=True)
             site = json.loads((Path(folder) / "site.json").read_text(encoding="utf-8"))
-            metadata = json.loads((ROOT / config["downloadMetadataPath"]).read_text(encoding="utf-8"))
-            self.assertIn(metadata["path"], site["downloadURL"])
+            self.assertEqual(config["downloadURL"], site["downloadURL"])
+            self.assertEqual(config["builtInPackages"], site["builtInPackages"])
+            catalog = json.loads((Path(folder) / "index.json").read_text(encoding="utf-8"))
+            self.assertEqual(site["catalog"], catalog)
             self.assertTrue((Path(folder) / "fonts/google.woff2").is_file())
             self.assertTrue((Path(folder) / "fonts/SourceHanSans-LICENSE.txt").is_file())
             self.assertTrue((Path(folder) / "LICENSE").is_file())

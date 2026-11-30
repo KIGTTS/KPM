@@ -4,8 +4,7 @@
   "sourceUrl": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Resources/resolve/master/index.json?view=false",
   "publisher": "LHTSTUDIO",
   "repository": "https://github.com/KIGTTS/KPM",
-  "downloadMetadata": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/android/release.json?view=false",
+  "downloadURL": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/android/KIGTTS.apk?view=false",
   "expectedSourceId": "kigtts.resources",
-  "downloadMetadataPath": "examples/official-android.json",
-  "themeColor": "#00696e"
+  "themeColor": "#038387"
 }

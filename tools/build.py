@@ -55,9 +55,23 @@ def validate(catalog):
         if value.get("image") and value["image"] not in assets:
             raise ValueError("Icon references an unregistered asset")
     icon(catalog.get("icon", {}))
+    categories = {}
+    for category in catalog.get("categories", []):
+        identifier = category["id"]
+        kind = category.get("kind", "PLUGINS")
+        prefix = "resource." if kind == "RESOURCES" else "plugin."
+        tags = category.get("localizations", {})
+        if identifier in categories or not identifier.startswith(prefix) or len(identifier) == len(prefix):
+            raise ValueError("Invalid or duplicate category ID: " + identifier)
+        if len(tags) != len({tag.lower() for tag in tags}):
+            raise ValueError("Duplicate category locale: " + identifier)
+        categories[identifier] = kind
     ids = set()
     for item in catalog["packages"]:
         resource = item.get("resourceType") is not None
+        category_id = item.get("categoryId")
+        if category_id is not None and categories.get(category_id) != ("RESOURCES" if resource else "PLUGINS"):
+            raise ValueError("Package references an undeclared or incompatible category: " + category_id)
         if catalog.get("kind") == "RESOURCES" and not resource:
             raise ValueError("Resource sources only contain resources")
         if item["id"] in ids:
@@ -179,8 +193,8 @@ def build(config, output, offline=False):
             if offline: raise FileNotFoundError("Symbol is not cached; run an online build first")
             target.write_bytes(fetch(f"https://cdn.jsdelivr.net/gh/google/material-design-icons@{SYMBOL_COMMIT}/symbols/web/{name}/materialsymbolsrounded/{name}_24px.svg", 65536))
         shutil.copyfile(target, output / "symbols" / (name + ".svg"))
-    download = ""
-    if config.get("downloadMetadata"):
+    download = https(config["downloadURL"]) if config.get("downloadURL") else ""
+    if not download and config.get("downloadMetadata"):
         try:
             if (saved or offline) and config.get("downloadMetadataPath"):
                 raise requests.ConnectionError("Use the matching saved download metadata")
@@ -200,6 +214,8 @@ def build(config, output, offline=False):
         download = https(urljoin(base, path)) + "?view=false"
     site = dict(catalog=catalog, art=art, monochromeArt=monochrome_art, themeColor=theme_color, sourceUrl=source_url, publisher=config.get("publisher", ""), savedCatalog=saved,
                 repository=https(config["repository"]), downloadURL=download)
+    if config.get("builtInPackages"):
+        site["builtInPackages"] = config["builtInPackages"]
     (output / "site.json").write_text(json.dumps(site, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=5, border=2)
     qr.add_data("kigtts://source/add?url=" + quote(source_url, safe=""))

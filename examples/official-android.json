@@ -1,9 +1,9 @@
 {
-  "path": "android/KIGTTSNEXT-api35-20261116-51dc0ae555dc.apk",
-  "sha256": "51dc0ae555dcdab336787da1af93885f21453d4e3af773afbdea4fc8e5cda08a",
-  "bytes": 9156087,
-  "apiVersion": 35,
-  "version": "0.1.0",
-  "developmentSigning": true,
-  "sourceCommit": "add8bce8850b5e8fe55cdbdb2c96d8c0c5bee1c3"
+  "path": "android/KIGTTS.apk",
+  "sha256": "3e01a1e37210bb519e06ec6babcccb0e73d4504774a950be3c40022d0e364628",
+  "bytes": 17949403,
+  "apiVersion": 1,
+  "version": "1.0.0",
+  "developmentSigning": false,
+  "sourceCommit": "e249945f7a041dedfa5688f2fe700bc4f8f8f0b6"
 }

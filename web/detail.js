@@ -1,10 +1,10 @@
 import { node, markdown, compareVersions, safeURL, symbol, icon } from './data.js';
 import { sourceLink } from './source-link.js';
 import { createPreviewGallery } from './preview-gallery.js';
-import { categoryName, localized, t } from './i18n.js';
+import { localized, t } from './i18n.js';
 
-export function showDetail(item, site, sourceURL) {
-  document.getElementById('detail-category').textContent = categoryName(item.category);
+export function showDetail(item, site, sourceURL, category) {
+  document.getElementById('detail-category').textContent = category;
   document.getElementById('detail-name').textContent = item.name;
   document.getElementById('detail-icon').replaceChildren(icon(item.icon || {symbol:'extension'}, site));
   document.getElementById('detail-summary').textContent = item.summary || '';
@@ -32,7 +32,7 @@ export function showDetail(item, site, sourceURL) {
     for (const value of [`KIGTTS API ${release.apiVersion || 9}+`, android, format].filter(Boolean)) info.append(node('span', '', value));
     const compatibility = node('details');
     compatibility.append(node('summary', '', t('compatibility')), info);
-    details.append(summary, markdown(release.notes || t('noNotes'), site), compatibility);
+    details.append(summary, markdown(item.releaseNotes?.[release.version] || release.notes || t('noNotes'), site), compatibility);
     if (Object.keys(release.dependencies || {}).length) {
       const list = node('ul');
       for (const [id, range] of Object.entries(release.dependencies)) {

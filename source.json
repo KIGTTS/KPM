@@ -4,8 +4,16 @@
   "sourceUrl": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/index.json?view=false",
   "publisher": "LHTSTUDIO",
   "repository": "https://github.com/KIGTTS/KPM",
-  "downloadMetadata": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/android/release.json?view=false",
+  "downloadURL": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/android/KIGTTS.apk?view=false",
   "expectedSourceId": "kigtts.official",
-  "downloadMetadataPath": "examples/official-android.json",
-  "themeColor": "#00696e"
+  "builtInPackages": [
+    "input.quick-gestures",
+    "runtime.lua",
+    "service.speech-recognition",
+    "service.speech-synthesis",
+    "tools.cloud-agent",
+    "tools.native-builder",
+    "tools.package-store"
+  ],
+  "themeColor": "#038387"
 }

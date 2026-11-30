@@ -47,7 +47,8 @@
       ],
       "thumbnails": [
         "classic-frames"
-      ]
+      ],
+      "categoryId": "resource.frame"
     },
     {
       "id": "resources.soft-colors",
@@ -83,7 +84,8 @@
       ],
       "thumbnails": [
         "soft-colors"
-      ]
+      ],
+      "categoryId": "resource.filter"
     },
     {
       "id": "resources.card-borders",
@@ -119,7 +121,8 @@
       ],
       "thumbnails": [
         "card-borders"
-      ]
+      ],
+      "categoryId": "resource.card-frame"
     },
     {
       "id": "resources.word-stickers",
@@ -155,7 +158,8 @@
       ],
       "thumbnails": [
         "word-stickers"
-      ]
+      ],
+      "categoryId": "resource.stickers"
     },
     {
       "id": "resources.info-stickers",
@@ -192,7 +196,8 @@
       "description": "添加贴纸时默认使用相片的拍摄日期、时间、地点与天气；缺失的信息显示未知。选中后点齿轮，可修改文字和颜色。\n\n包含 14 种原创透明矢量版式。嵌入的常用字字体子集按 SIL OFL 1.1 提供，布局与图形按 CC0 1.0 提供。",
       "thumbnails": [
         "info-stickers"
-      ]
+      ],
+      "categoryId": "resource.stickers"
     },
     {
       "id": "resources.remi-stickers",
@@ -229,7 +234,8 @@
       "description": "来自[Remi 表情包](https://jafq11jkbyg.feishu.cn/docx/DPIxd0bRRoLxrixSuDccNvUYnbd)，文档署名“开源人形”。\n\n收录 22 张 1024×1024 PNG，保留原图像素与透明度；原本有背景的款式保留背景。\n\n角色与图像权利归原作者，使用范围以原作者说明为准。本包不额外授予商用或改作授权，其他资源的 CC0 与字体 OFL 不适用于本包。",
       "thumbnails": [
         "remi-stickers"
-      ]
+      ],
+      "categoryId": "resource.stickers"
     }
   ],
   "assets": {
@@ -289,5 +295,55 @@
       "height": 1000,
       "alt": "偶域 Remi预览"
     }
-  }
+  },
+  "categories": [
+    {
+      "id": "resource.frame",
+      "name": "照片边框",
+      "kind": "RESOURCES",
+      "localizations": {
+        "en": "Photo Frames",
+        "ja": "写真フレーム",
+        "ko": "사진 프레임",
+        "zh-CN": "照片边框"
+      },
+      "symbol": "crop_square"
+    },
+    {
+      "id": "resource.filter",
+      "name": "滤镜",
+      "kind": "RESOURCES",
+      "localizations": {
+        "en": "Filters",
+        "ja": "フィルター",
+        "ko": "필터",
+        "zh-CN": "滤镜"
+      },
+      "symbol": "filter"
+    },
+    {
+      "id": "resource.card-frame",
+      "name": "名片边框",
+      "kind": "RESOURCES",
+      "localizations": {
+        "en": "Profile Card Frames",
+        "ja": "プロフィールカードのフレーム",
+        "ko": "프로필 카드 프레임",
+        "zh-CN": "名片边框"
+      },
+      "symbol": "id_card"
+    },
+    {
+      "id": "resource.stickers",
+      "name": "贴纸包",
+      "kind": "RESOURCES",
+      "localizations": {
+        "en": "Sticker Packs",
+        "ja": "ステッカーパック",
+        "ko": "스티커 팩",
+        "zh-CN": "贴纸包"
+      },
+      "symbol": "text_fields"
+    }
+  ]
 }
