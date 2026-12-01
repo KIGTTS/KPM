@@ -136,6 +136,7 @@ class CatalogTest(unittest.TestCase):
         release = catalog["packages"][0]["releases"][0]
         release.pop("permissions", None)
         release.pop("permissionPurposes", None)
+        release.pop("permissionPurposeLocalizations", None)
         validate(catalog)
         release.update(permissions=["network"], permissionPurposes={"network": "更新插件目录"})
         validate(catalog)

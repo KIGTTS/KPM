@@ -648,7 +648,7 @@
     }
   },
   "readme": "## KPM 官方插件源\n\n在这里浏览语音、AI与创作工具，按自己的需要丰富KIGTTS。\n\n- 找到适合日常交流的朗读和聆听工具。\n- 让AI协助整理内容与动手创作。\n- 使用插件编辑器制作并分享自己的小工具。",
-  "updatedAt": "2026-11-18T13:27:47Z",
+  "updatedAt": "2026-12-01T09:59:45.966819+00:00",
   "packages": [
     {
       "id": "backup.kigusay",
@@ -666,6 +666,55 @@
         "格式兼容"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "39cb0ba2088b69d681a0d61f381e2cd85eebabebce093055a0144cce44e2cca7",
+          "bytes": 83642,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/backup.kigusay-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-kigusay-backup/releases/download/v1.0.0/backup.kigusay-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [],
+          "notes": "补齐繁体中文界面及多语权限说明。",
+          "dependencies": {},
+          "permissions": [
+            "quick-text-read",
+            "quick-text-write"
+          ],
+          "permissionPurposes": {
+            "quick-text-read": "导入时查看现有分组以新增内容；导出时读取快捷文本、分组及图片、音频和视频附件。",
+            "quick-text-write": "将所选娃语配置中的短语、分组、卡片颜色及图片、音频和视频新增为快捷文本，保存前显示导入预览。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "quick-text-read": "Check your existing groups before adding imported content. When exporting, read your Quick Text entries, groups, and image, audio, and video attachments.",
+              "quick-text-write": "Add phrases, groups, card colors, images, audio, and videos from your selected Kigusay backup to Quick Text. Show a preview before saving."
+            },
+            "ja": {
+              "quick-text-read": "インポート内容を追加する前に既存のグループを確認します。エクスポート時はクイックテキスト、グループ、添付画像、音声、動画を読み取ります。",
+              "quick-text-write": "選んだ Kigusay の設定からフレーズ、グループ、カードの色、画像、音声、動画をクイックテキストに追加します。保存前にプレビューを表示します。"
+            },
+            "ko": {
+              "quick-text-read": "가져온 내용을 추가하기 전에 기존 그룹을 확인합니다. 내보낼 때는 빠른 문구, 그룹과 첨부된 이미지, 오디오, 동영상을 읽습니다.",
+              "quick-text-write": "선택한 Kigusay 설정에서 문구, 그룹, 카드 색, 이미지, 오디오, 동영상을 빠른 문구에 추가합니다. 저장하기 전에 미리 보여 줍니다."
+            },
+            "zh-TW": {
+              "quick-text-read": "匯入內容前先查看現有群組。匯出時讀取快速文字、群組及附加的圖片、音訊和影片。",
+              "quick-text-write": "把所選娃語設定中的短語、群組、卡片顏色、圖片、音訊和影片加入快速文字，並在儲存前顯示匯入預覽。"
+            }
+          }
+        },
         {
           "version": "0.1.3",
           "versionCode": 4,
@@ -770,7 +819,8 @@
           "releaseNotes": {
             "0.1.3": "Localized backup previews, import confirmations, attachment checks and errors in four languages.",
             "0.1.1": "See instructions before importing and transfer images, audio and video together.",
-            "0.1.0": "No release notes are available."
+            "0.1.0": "No release notes are available.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -789,7 +839,8 @@
           "releaseNotes": {
             "0.1.3": "백업 미리보기, 가져오기 확인, 첨부 파일 검사 및 오류 안내를 네 가지 언어로 지원합니다.",
             "0.1.1": "가져오기 전에 안내를 확인하고 이미지, 오디오, 동영상을 함께 옮길 수 있습니다.",
-            "0.1.0": "업데이트 안내가 없습니다."
+            "0.1.0": "업데이트 안내가 없습니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -803,7 +854,20 @@
           "releaseNotes": {
             "0.1.3": "バックアップのプレビュー、インポート確認、添付ファイルの検証、エラー案内を4言語に対応しました。",
             "0.1.1": "インポート前に手順を確認し、画像、音声、動画をまとめて移行できます。",
-            "0.1.0": "更新情報はありません。"
+            "0.1.0": "更新情報はありません。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "娃語預設相容",
+          "summary": "在娃語與 KIGTTS 之間移轉常用短語、群組和媒體。",
+          "description": "## 娃語預設相容\n\n把娃語的預設內容匯入 KIGTTS，也能把快速文字匯出到娃語繼續使用。\n\n在「備份與還原」選擇匯入或匯出，即可查看兩款應用程式的操作步驟。儲存前也可以預覽轉換結果。",
+          "tags": [
+            "備份",
+            "格式相容"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面與多語系權限說明。"
           }
         }
       },
@@ -824,6 +888,31 @@
         "开发工具"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "edc7cdf01dd31e74f7f51a08a3963d71989dc46952d2e4cd1d30d623e90a1bc3",
+          "bytes": 19883,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/debug.ui-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-ui-debug/releases/download/v1.0.0/debug.ui-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [],
+          "notes": "补齐繁体中文界面及多语权限说明。",
+          "dependencies": {},
+          "permissions": [],
+          "permissionPurposes": {}
+        },
         {
           "version": "0.1.1",
           "versionCode": 2,
@@ -891,7 +980,8 @@
           ],
           "releaseNotes": {
             "0.1.0": "Added tools to debug buttons, groups and layouts.",
-            "0.1.1": "Localized the debugging settings, extension controls and web example in four languages."
+            "0.1.1": "Localized the debugging settings, extension controls and web example in four languages.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -908,7 +998,8 @@
           ],
           "releaseNotes": {
             "0.1.0": "버튼, 그룹, 레이아웃을 디버깅하는 도구를 추가했습니다.",
-            "0.1.1": "디버깅 설정, 확장 버튼 및 웹 예제를 네 가지 언어로 지원합니다."
+            "0.1.1": "디버깅 설정, 확장 버튼 및 웹 예제를 네 가지 언어로 지원합니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -920,7 +1011,19 @@
           ],
           "releaseNotes": {
             "0.1.0": "ボタン、グループ、レイアウトのデバッグ機能を追加しました。",
-            "0.1.1": "デバッグ設定、拡張操作、ウェブの例を4言語に対応しました。"
+            "0.1.1": "デバッグ設定、拡張操作、ウェブの例を4言語に対応しました。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "介面除錯外掛",
+          "summary": "檢查按鈕、群組和頁面配置，讓外掛介面更好用。",
+          "description": "## 介面除錯外掛\n\n用可調整的介面範例，查看按鈕、群組和配置在不同頁面中的呈現方式。",
+          "tags": [
+            "開發工具"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面。"
           }
         }
       },
@@ -942,6 +1045,31 @@
         "显示样式"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "79118006c96da5e04a291c3d43d45dd758731171b334a1a5ebc77756c798d989",
+          "bytes": 26733,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/display.led-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-led-caption/releases/download/v1.0.0/display.led-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [],
+          "notes": "补齐繁体中文界面及多语权限说明。",
+          "dependencies": {},
+          "permissions": [],
+          "permissionPurposes": {}
+        },
         {
           "version": "0.1.11",
           "versionCode": 12,
@@ -1144,7 +1272,8 @@
             "0.1.2": "Captions fill the card. Added dot style, scrolling, color and brightness settings.",
             "0.1.1": "Fixed Quick Text syncing and added style and full-screen controls. Captions and the toolbar stay visible when switching.",
             "0.1.0": "No release notes are available.",
-            "0.1.11": "LED style, options, units and errors are available in all four interface languages."
+            "0.1.11": "LED style, options, units and errors are available in all four interface languages.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -1169,7 +1298,8 @@
             "0.1.2": "자막이 카드를 채우며, 픽셀 스타일, 스크롤, 색상, 밝기 설정을 추가했습니다.",
             "0.1.1": "빠른 문구 동기화를 수정하고 스타일과 전체 화면 버튼을 추가했습니다. 전환 시 자막과 도구 모음이 유지됩니다.",
             "0.1.0": "업데이트 안내가 없습니다.",
-            "0.1.11": "LED 스타일, 옵션, 단위 및 오류 안내를 네 가지 인터페이스 언어로 표시합니다."
+            "0.1.11": "LED 스타일, 옵션, 단위 및 오류 안내를 네 가지 인터페이스 언어로 표시합니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -1188,7 +1318,20 @@
             "0.1.2": "字幕がカード全体に広がり、ドット、スクロール、色、明るさの設定を追加しました。",
             "0.1.1": "定型文の同期を修正し、スタイル設定と全画面ボタンを追加しました。切り替え後も字幕とツールバーが維持されます。",
             "0.1.0": "更新情報はありません。",
-            "0.1.11": "LED のスタイル、選択肢、単位、エラー表示が 4 つの表示言語に対応しました。"
+            "0.1.11": "LED のスタイル、選択肢、単位、エラー表示が 4 つの表示言語に対応しました。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "LED 燈珠字幕",
+          "summary": "把字幕變成發光的 LED 燈板，隨手調整色彩和燈珠質感。",
+          "description": "## LED 燈珠字幕\n\n點亮燈泡圖示，把輸入的文字、快速文字和聆聽字幕顯示成 LED 燈板。長句可以平順捲動，也能一鍵切換全螢幕。\n\n開啟後，可以在縮放按鈕左側調整燈光顏色、燈珠、光暈和捲動速度。",
+          "tags": [
+            "字幕",
+            "顯示樣式"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面。"
           }
         }
       },
@@ -1198,17 +1341,68 @@
       "id": "engine.cloud-asr",
       "name": "云端语音识别",
       "summary": "连接熟悉的云端服务，把语音转换成文字。",
-      "category": "音频",
+      "category": "语音识别",
       "license": "MIT",
       "homepage": "https://github.com/KIGTTS/plugin-cloud-asr",
       "icon": {
         "symbol": "cloud"
       },
-      "description": "## 云端语音识别\n\n添加腾讯云、阿里云、Azure、百度云或讯飞的识别接口，在聆听字幕中选择使用。可以为不同服务分别保存配置。",
+      "description": "## 云端语音识别\n\n支持小米 MiMo、DeepSeek、腾讯云、阿里云、Azure、百度云和讯飞。在语音识别服务中选用后，可以按句显示聆听字幕。各家 API 接入指南可在插件内查看。",
       "tags": [
         "语音识别"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "c2a667f55b16812e33ddfff967de3fd64ae5976bbe5a7dc3144f9d437b05b635",
+          "bytes": 589553,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.cloud-asr-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-cloud-asr/releases/download/v1.0.0/engine.cloud-asr-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [],
+          "notes": "补齐繁体中文及 API 指南，支持小米 MiMo 与 DeepSeek 语音识别。",
+          "dependencies": {
+            "service.speech-recognition": "^1.0.0"
+          },
+          "permissions": [
+            "asr-batch",
+            "network"
+          ],
+          "permissionPurposes": {
+            "asr-batch": "将你提交的整段录音转为文字。",
+            "network": "将待识别的录音及账户凭据发送给你配置的云服务，获取文字结果。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "asr-batch": "Convert the full recording you submit to text.",
+              "network": "Send the recording and account credentials to your configured cloud service and retrieve its transcription."
+            },
+            "ja": {
+              "asr-batch": "送信した録音全体を文字に変換します。",
+              "network": "文字起こしのため、録音とアカウントの認証情報を設定済みのクラウドサービスに送信します。"
+            },
+            "ko": {
+              "asr-batch": "제출한 녹음 전체를 텍스트로 변환합니다.",
+              "network": "녹음과 계정 인증 정보를 사용자가 설정한 클라우드 서비스에 보내 텍스트 결과를 받습니다."
+            },
+            "zh-TW": {
+              "asr-batch": "將你提交的完整錄音轉成文字。",
+              "network": "將待辨識的錄音與帳戶驗證資料傳送至你設定的雲端服務，取得文字結果。"
+            }
+          }
+        },
         {
           "version": "0.2.2",
           "versionCode": 6,
@@ -1376,7 +1570,8 @@
             "0.2.1": "Added Simplified Chinese, English and Korean text that follows the app language.",
             "0.1.2": "Added detailed permission explanations.",
             "0.1.1": "Reworked account settings, fixed configuration actions and integrated five cloud speech providers.",
-            "0.1.0": "Configure and manage recognition for five cloud providers separately."
+            "0.1.0": "Configure and manage recognition for five cloud providers separately.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -1396,7 +1591,8 @@
             "0.2.1": "앱 언어를 따르는 중국어 간체, 영어, 한국어 문구를 추가했습니다.",
             "0.1.2": "권한 사용 목적 안내를 보완했습니다.",
             "0.1.1": "계정 설정을 정리하고 설정 동작을 수정했으며, 클라우드 음성 서비스 다섯 곳을 연결했습니다.",
-            "0.1.0": "클라우드 서비스 다섯 곳의 음성 인식을 각각 추가하고 관리할 수 있습니다."
+            "0.1.0": "클라우드 서비스 다섯 곳의 음성 인식을 각각 추가하고 관리할 수 있습니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -1411,27 +1607,96 @@
             "0.2.1": "アプリの表示言語に合わせた簡体字中国語、英語、韓国語の文言を追加しました。",
             "0.1.2": "権限の利用目的を補足しました。",
             "0.1.1": "アカウント設定を整理し、設定操作を修正しました。5つのクラウド音声サービスに対応しました。",
-            "0.1.0": "5つのクラウドサービスの音声認識を個別に設定、管理できます。"
+            "0.1.0": "5つのクラウドサービスの音声認識を個別に設定、管理できます。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "雲端語音辨識",
+          "summary": "連上熟悉的雲端服務，把語音轉成文字。",
+          "description": "## 雲端語音辨識\n\n設定騰訊雲、阿里雲、Azure、百度雲或訊飛的辨識介面，供聆聽字幕使用。你可以分別儲存各項服務的設定。",
+          "tags": [
+            "語音辨識"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面與多語系權限說明。"
           }
         }
       },
-      "categoryId": "plugin.audio"
+      "categoryId": "plugin.speech-recognition"
     },
     {
       "id": "engine.cloud-tts",
       "name": "云端语音合成",
       "summary": "选用云端声音，让文字读出喜欢的音色。",
-      "category": "音频",
+      "category": "语音合成",
       "license": "GPL-3.0-only",
       "homepage": "https://github.com/KIGTTS/plugin-cloud-tts",
       "icon": {
         "symbol": "record_voice_over"
       },
-      "description": "## 云端语音合成\n\n连接腾讯云、阿里云、Azure、百度云或讯飞，按需添加喜欢的预设声音。也可使用腾讯云已有的克隆声音与 Azure 自定义声音。添加后的声音会出现在语音包列表，方便选择和管理。",
+      "description": "## 云端语音合成\n\n连接 DeepSeek、小米 MiMo、腾讯云、阿里云、Azure、百度云或讯飞。小米 MiMo 可使用预设音色、文字音色设计和参考音频克隆。也可使用腾讯云已有的克隆声音与 Azure 自定义声音。各家 API 接入指南可在插件内查看。",
       "tags": [
         "语音合成"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "cbe9a6c967dec61c127e63df7a2447cd98c577cfa7a05b9eee98dafa582eec77",
+          "bytes": 638617,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.cloud-tts-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-cloud-tts/releases/download/v1.0.0/engine.cloud-tts-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [],
+          "notes": "补齐繁体中文及 API 指南，支持小米 MiMo 与 DeepSeek 语音合成。",
+          "dependencies": {
+            "service.speech-synthesis": "^1.0.0"
+          },
+          "permissions": [
+            "tts",
+            "network",
+            "voice-packs"
+          ],
+          "permissionPurposes": {
+            "tts": "使用你选择的云端声音，将文字合成为朗读音频。",
+            "network": "将待朗读的文字、声音选项及账户凭据发送给你配置的云服务，获取合成音频。",
+            "voice-packs": "将你选中的预设声音或克隆声音添加到语音包列表，并管理这些声音。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "tts": "Turn text into read-aloud audio using your selected cloud voice.",
+              "network": "Send the text to read aloud, voice settings, and account credentials to your configured cloud service and retrieve the synthesized audio.",
+              "voice-packs": "Add your selected preset or cloned voices to the voice pack list and manage them."
+            },
+            "ja": {
+              "tts": "選んだクラウド音声を使って、テキストの読み上げ音声を合成します。",
+              "network": "読み上げるテキスト、音声設定、アカウントの認証情報を設定済みのクラウドサービスに送信し、合成音声を取得します。",
+              "voice-packs": "選んだプリセット音声やクローン音声を音声パックの一覧に追加して管理します。"
+            },
+            "ko": {
+              "tts": "선택한 클라우드 음성으로 텍스트를 읽어 주는 오디오를 합성합니다.",
+              "network": "읽어 줄 텍스트, 음성 설정, 계정 인증 정보를 사용자가 설정한 클라우드 서비스에 보내 합성 오디오를 받습니다.",
+              "voice-packs": "선택한 기본 음성이나 복제 음성을 음성 팩 목록에 추가하고 관리합니다."
+            },
+            "zh-TW": {
+              "tts": "使用你選擇的雲端聲音，將文字合成為朗讀音訊。",
+              "network": "將要朗讀的文字、聲音選項與帳戶驗證資料傳送至你設定的雲端服務，取得合成音訊。",
+              "voice-packs": "將選取的預設聲音或複製聲音新增至語音套件清單，並管理這些聲音。"
+            }
+          }
+        },
         {
           "version": "0.1.4",
           "versionCode": 5,
@@ -1603,7 +1868,8 @@
             "0.1.3": "Added Simplified Chinese, English and Korean text that follows the app language.",
             "0.1.2": "Added detailed permission explanations.",
             "0.1.1": "Manage voice packs by account and add preset and cloned voices separately. Fixed voice setup and playback.",
-            "0.1.0": "Supports five cloud providers and separate management of preset and cloned voice packs."
+            "0.1.0": "Supports five cloud providers and separate management of preset and cloned voice packs.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -1623,7 +1889,8 @@
             "0.1.3": "앱 언어를 따르는 중국어 간체, 영어, 한국어 문구를 추가했습니다.",
             "0.1.2": "권한 사용 목적 안내를 보완했습니다.",
             "0.1.1": "계정별로 음성 팩을 관리하고 기본 음성과 복제 음성을 따로 추가할 수 있습니다. 음성 설정과 읽어 주기를 수정했습니다.",
-            "0.1.0": "클라우드 서비스 다섯 곳을 지원하며 기본 음성 팩과 복제 음성 팩을 따로 관리할 수 있습니다."
+            "0.1.0": "클라우드 서비스 다섯 곳을 지원하며 기본 음성 팩과 복제 음성 팩을 따로 관리할 수 있습니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -1638,17 +1905,29 @@
             "0.1.3": "アプリの表示言語に合わせた簡体字中国語、英語、韓国語の文言を追加しました。",
             "0.1.2": "権限の利用目的を補足しました。",
             "0.1.1": "アカウントごとに音声パックを管理し、プリセット音声とクローン音声を個別に追加できます。音声設定と読み上げを修正しました。",
-            "0.1.0": "5つのクラウドサービスに対応し、プリセット音声とクローン音声のパックを個別に管理できます。"
+            "0.1.0": "5つのクラウドサービスに対応し、プリセット音声とクローン音声のパックを個別に管理できます。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "雲端語音合成",
+          "summary": "選個喜歡的雲端聲音，讓它替你朗讀。",
+          "description": "## 雲端語音合成\n\n連線至騰訊雲、阿里雲、Azure、百度雲或訊飛，就能新增喜歡的預設聲音。也支援騰訊雲已有的複製聲音，以及 Azure 的自訂聲音。新增的聲音會出現在語音套件清單，方便選用和管理。",
+          "tags": [
+            "語音合成"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面與多語系權限說明。"
           }
         }
       },
-      "categoryId": "plugin.audio"
+      "categoryId": "plugin.speech-synthesis"
     },
     {
       "id": "engine.piper",
       "name": "Piper 语音引擎",
       "summary": "为日常朗读添加更多声音。",
-      "category": "音频",
+      "category": "语音合成",
       "license": "GPL-3.0-only",
       "homepage": "https://github.com/KIGTTS/plugin-piper-tts",
       "icon": {
@@ -1659,6 +1938,59 @@
         "语音合成"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "dce0917c17f3f40d1f219292e405693a6117416d3fe050417813d7219a2bac1b",
+          "bytes": 24402518,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.piper-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-piper-tts/releases/download/v1.0.0/engine.piper-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [
+            "arm64-v8a"
+          ],
+          "notes": "补齐繁体中文界面及多语权限说明。",
+          "dependencies": {
+            "service.speech-synthesis": "^1.0.0"
+          },
+          "permissions": [
+            "tts",
+            "voice-packs"
+          ],
+          "permissionPurposes": {
+            "tts": "使用已导入的语音模型，在设备上将文字合成为朗读音频。",
+            "voice-packs": "导入、选择和移除 Piper 语音包，提供可用于朗读的声音。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "tts": "Turn text into read-aloud audio on your device with an imported voice model.",
+              "voice-packs": "Import, select, and remove Piper voice packs to make their voices available for reading aloud."
+            },
+            "ja": {
+              "tts": "インポートした音声モデルで、テキストの読み上げ音声を端末上で合成します。",
+              "voice-packs": "読み上げに使う Piper 音声パックをインポート、選択、削除します。"
+            },
+            "ko": {
+              "tts": "가져온 음성 모델로 기기에서 텍스트를 읽어 주는 오디오를 합성합니다.",
+              "voice-packs": "읽어 주기에 사용할 Piper 음성 팩을 가져오거나 선택하거나 제거합니다."
+            },
+            "zh-TW": {
+              "tts": "使用已匯入的語音模型，在裝置上將文字合成為朗讀音訊。",
+              "voice-packs": "匯入、選擇或移除 Piper 語音套件，提供可供朗讀的聲音。"
+            }
+          }
+        },
         {
           "version": "0.8.6",
           "versionCode": 14,
@@ -1901,7 +2233,8 @@
             "0.8.1": "Automatically detects voice pack languages and keeps volume, pitch and pace settings per voice.",
             "0.8.0": "No release notes are available.",
             "0.8.5": "Localized Piper voice settings, default names, import and synthesis feedback in all four interface languages.",
-            "0.8.6": "Localized Piper settings now use grouped cards and open the Reading voice pack library."
+            "0.8.6": "Localized Piper settings now use grouped cards and open the Reading voice pack library.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -1923,7 +2256,8 @@
             "0.8.1": "음성 팩 언어를 자동으로 감지하고 음량, 음높이, 속도 설정을 개별적으로 저장합니다.",
             "0.8.0": "업데이트 안내가 없습니다.",
             "0.8.5": "Piper 음성 설정, 기본 이름, 가져오기 및 합성 안내를 네 가지 언어로 표시합니다.",
-            "0.8.6": "Piper 설정을 현지화된 그룹 카드로 표시하며 읽어 주기 음성 팩 관리로 이동할 수 있습니다."
+            "0.8.6": "Piper 설정을 현지화된 그룹 카드로 표시하며 읽어 주기 음성 팩 관리로 이동할 수 있습니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -1940,17 +2274,29 @@
             "0.8.1": "音声パックの言語を自動で検出し、音量、音の高さ、速度を個別に保存します。",
             "0.8.0": "更新情報はありません。",
             "0.8.5": "Piper の音声設定、既定の名前、インポートと合成のメッセージが 4 つの表示言語に対応しました。",
-            "0.8.6": "Piperの設定を翻訳済みのグループカードで表示し、読み上げの音声パック管理を開けます。"
+            "0.8.6": "Piperの設定を翻訳済みのグループカードで表示し、読み上げの音声パック管理を開けます。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "Piper 語音引擎",
+          "summary": "為日常朗讀加上更多聲音。",
+          "description": "## Piper 語音引擎\n\n匯入喜歡的 Piper 語音套件，在語音合成設定中選擇聲音，再依喜好調整音量、音色和朗讀節奏。需搭配語音合成服務使用。",
+          "tags": [
+            "語音合成"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面與多語系權限說明。"
           }
         }
       },
-      "categoryId": "plugin.audio"
+      "categoryId": "plugin.speech-synthesis"
     },
     {
       "id": "engine.sensevoice",
       "name": "SenseVoice 语音识别",
       "summary": "识别语音并转换成文字，适合日常交流与听读。",
-      "category": "音频",
+      "category": "语音识别",
       "license": "GPL-3.0-only",
       "homepage": "https://github.com/KIGTTS/plugin-sensevoice-asr",
       "icon": {
@@ -1961,6 +2307,74 @@
         "语音识别"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "dbec0fba85b17f15aa6e38b6cd302038d9d146dbd649de820bd0d14cee8ea245",
+          "bytes": 56583854,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.sensevoice-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-sensevoice-asr/releases/download/v1.0.0/engine.sensevoice-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "notes": "补齐繁体中文界面及多语权限说明。",
+          "dependencies": {
+            "service.speech-recognition": "^1.0.0"
+          },
+          "permissions": [
+            "asr-batch",
+            "asr-segmented",
+            "network",
+            "resources"
+          ],
+          "permissionPurposes": {
+            "asr-batch": "使用已导入的 SenseVoice 模型，在设备上将整段录音转为文字。",
+            "asr-segmented": "在连续聆听时分段识别录音，逐句显示字幕。",
+            "network": "从你填写的下载地址获取 SenseVoice 识别包。",
+            "resources": "导入和管理 SenseVoice 模型及词表。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "asr-batch": "Transcribe complete recordings on your device with an imported SenseVoice model.",
+              "asr-segmented": "During continuous listening, recognize the recording in segments and show captions sentence by sentence.",
+              "network": "Download SenseVoice recognition packs from the URL you enter.",
+              "resources": "Import and manage SenseVoice models and vocabulary lists."
+            },
+            "ja": {
+              "asr-batch": "インポートした SenseVoice モデルで、録音全体を端末上で文字に変換します。",
+              "asr-segmented": "連続聞き取り中に録音を区切って認識し、字幕を一文ずつ表示します。",
+              "network": "入力したダウンロード先から SenseVoice の認識パックを取得します。",
+              "resources": "SenseVoice のモデルと語彙リストをインポート、管理します。"
+            },
+            "ko": {
+              "asr-batch": "가져온 SenseVoice 모델로 녹음 전체를 기기에서 텍스트로 변환합니다.",
+              "asr-segmented": "연속 듣기 중에 녹음을 구간별로 인식하고 자막을 문장 단위로 표시합니다.",
+              "network": "입력한 다운로드 주소에서 SenseVoice 인식 팩을 받습니다.",
+              "resources": "SenseVoice 모델과 어휘 목록을 가져오고 관리합니다."
+            },
+            "zh-TW": {
+              "asr-batch": "使用已匯入的 SenseVoice 模型，在裝置上將完整錄音轉成文字。",
+              "asr-segmented": "持續聆聽時分段辨識錄音，逐句顯示字幕。",
+              "network": "從你填寫的下載網址取得 SenseVoice 辨識套件。",
+              "resources": "匯入和管理 SenseVoice 模型與詞彙表。"
+            }
+          }
+        },
         {
           "version": "0.8.5",
           "versionCode": 13,
@@ -2196,7 +2610,8 @@
             "0.8.2": "Keep the model loaded to reduce waiting between uses.",
             "0.8.1": "Simplified recognition and resource settings and clarified how recording and continuous listening work.",
             "0.8.0": "No release notes are available.",
-            "0.8.5": "Localized recognition language, model management, diagnostics and errors in four languages."
+            "0.8.5": "Localized recognition language, model management, diagnostics and errors in four languages.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -2217,7 +2632,8 @@
             "0.8.2": "모델을 계속 불러온 상태로 유지해 다시 사용할 때 대기 시간을 줄일 수 있습니다.",
             "0.8.1": "인식 및 리소스 설정을 단순화하고 녹음과 연속 듣기 안내를 개선했습니다.",
             "0.8.0": "업데이트 안내가 없습니다.",
-            "0.8.5": "인식 언어, 모델 관리, 진단 및 오류 안내를 네 가지 언어로 지원합니다."
+            "0.8.5": "인식 언어, 모델 관리, 진단 및 오류 안내를 네 가지 언어로 지원합니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -2233,17 +2649,29 @@
             "0.8.2": "モデルを読み込んだままにして、続けて使うときの待ち時間を短縮できます。",
             "0.8.1": "認識設定とリソースの案内を簡潔にし、録音と連続認識の使い方を明確にしました。",
             "0.8.0": "更新情報はありません。",
-            "0.8.5": "認識言語、モデル管理、診断、エラー案内を4言語に対応しました。"
+            "0.8.5": "認識言語、モデル管理、診断、エラー案内を4言語に対応しました。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "SenseVoice 語音辨識",
+          "summary": "把聲音轉成文字，方便日常交流和閱讀。",
+          "description": "## SenseVoice 語音辨識\n\n為語音辨識服務提供另一種辨識方式，把錄音轉成文字。",
+          "tags": [
+            "語音辨識"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面與多語系權限說明。"
           }
         }
       },
-      "categoryId": "plugin.audio"
+      "categoryId": "plugin.speech-recognition"
     },
     {
       "id": "engine.streaming-asr",
       "name": "流式语音识别",
       "summary": "内置中文轻量模型，安装后即可离线流式识别",
-      "category": "音频",
+      "category": "语音识别",
       "license": "MIT",
       "homepage": "https://github.com/KIGTTS/plugin-streaming-asr",
       "icon": {
@@ -2254,6 +2682,74 @@
         "语音识别"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "3d7e1cd0c2affdce1cb3ac654fb24c7e80ee397999ad2e1b99bc5650e5773c20",
+          "bytes": 78620965,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.streaming-asr-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-streaming-asr/releases/download/v1.0.0/engine.streaming-asr-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "notes": "补齐繁体中文界面及多语权限说明。",
+          "dependencies": {
+            "service.speech-recognition": "^1.0.0"
+          },
+          "permissions": [
+            "asr-batch",
+            "asr-incremental",
+            "network",
+            "resources"
+          ],
+          "permissionPurposes": {
+            "asr-batch": "使用内置或自行导入的模型，在设备上将录音转为文字。",
+            "asr-incremental": "在你说话时持续识别录音，实时更新字幕。",
+            "network": "从你填写的下载地址获取流式识别包。",
+            "resources": "导入和管理流式识别模型及词表。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "asr-batch": "Transcribe recordings on your device with a built-in or imported model.",
+              "asr-incremental": "Recognize speech continuously as you speak and update captions in real time.",
+              "network": "Download streaming recognition packs from the URL you enter.",
+              "resources": "Import and manage streaming recognition models and vocabulary lists."
+            },
+            "ja": {
+              "asr-batch": "内蔵モデルまたは自分でインポートしたモデルで、録音を端末上で文字に変換します。",
+              "asr-incremental": "話している間、音声を継続して認識し、字幕をリアルタイムで更新します。",
+              "network": "入力したダウンロード先からストリーミング認識パックを取得します。",
+              "resources": "ストリーミング認識のモデルと語彙リストをインポート、管理します。"
+            },
+            "ko": {
+              "asr-batch": "내장 모델이나 직접 가져온 모델로 녹음을 기기에서 텍스트로 변환합니다.",
+              "asr-incremental": "말하는 동안 음성을 계속 인식해 자막을 실시간으로 업데이트합니다.",
+              "network": "입력한 다운로드 주소에서 스트리밍 인식 팩을 받습니다.",
+              "resources": "스트리밍 인식 모델과 어휘 목록을 가져오고 관리합니다."
+            },
+            "zh-TW": {
+              "asr-batch": "使用內建或自行匯入的模型，在裝置上將錄音轉成文字。",
+              "asr-incremental": "在你說話時持續辨識錄音，即時更新字幕。",
+              "network": "從你填寫的下載網址取得串流辨識套件。",
+              "resources": "匯入和管理串流辨識模型與詞彙表。"
+            }
+          }
+        },
         {
           "version": "0.8.9",
           "versionCode": 17,
@@ -2611,7 +3107,8 @@
             "0.8.1": "Clarified the recognition pack and language settings.",
             "0.8.0": "No release notes are available.",
             "0.8.8": "Localized the built-in model name, recognition pack management and errors. The built-in model and vocabulary are still included.",
-            "0.8.9": "The built-in model name follows the selected language throughout its details page."
+            "0.8.9": "The built-in model name follows the selected language throughout its details page.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -2635,7 +3132,8 @@
             "0.8.1": "인식 팩과 언어 설정 안내를 개선했습니다.",
             "0.8.0": "업데이트 안내가 없습니다.",
             "0.8.8": "내장 모델 이름과 인식 팩 관리, 오류 안내를 현지화했습니다. 내장 모델과 어휘 파일도 함께 설치됩니다.",
-            "0.8.9": "내장 모델 상세 페이지 전체에 선택한 언어로 모델 이름을 표시합니다."
+            "0.8.9": "내장 모델 상세 페이지 전체에 선택한 언어로 모델 이름을 표시합니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -2654,17 +3152,29 @@
             "0.8.1": "認識パックと言語設定の説明を改善しました。",
             "0.8.0": "更新情報はありません。",
             "0.8.8": "内蔵モデル名、認識パックの管理とエラーを翻訳しました。内蔵モデルと語彙ファイルも引き続き同梱されています。",
-            "0.8.9": "内蔵モデルの詳細ページ全体で、選択した言語のモデル名を表示します。"
+            "0.8.9": "内蔵モデルの詳細ページ全体で、選択した言語のモデル名を表示します。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "串流語音辨識",
+          "summary": "內建輕量中文模型，裝好就能離線辨識語音。",
+          "description": "## 串流語音辨識\n\n邊說邊顯示字幕。內建輕量中文模型，無須另外下載，可離線使用。更新時會保留原本選用的模型。英文和中英雙語模型也能視需要新增。",
+          "tags": [
+            "語音辨識"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面與多語系權限說明。"
           }
         }
       },
-      "categoryId": "plugin.audio"
+      "categoryId": "plugin.speech-recognition"
     },
     {
       "id": "engine.zipvoice-clone",
       "name": "语音克隆引擎",
       "summary": "用参考录音制作语音包，在设备上离线合成朗读音频",
-      "category": "音频",
+      "category": "语音合成",
       "license": "MIT",
       "homepage": "https://github.com/KIGTTS/plugin-zipvoice-clone",
       "icon": {
@@ -2676,6 +3186,59 @@
         "语音克隆"
       ],
       "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "NATIVE",
+          "sha256": "816f0eedb621f281db373a658a8f096f02223067653f9d5222183aa1e7c82ec7",
+          "bytes": 162917374,
+          "expectedPublisher": "d52d1d3706a8858d33a9d4521e348e160f74bd4bf92209775bb0dda2c8c53e05",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.zipvoice-clone-1.0.0.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-zipvoice-clone/releases/download/v1.0.0/engine.zipvoice-clone-1.0.0.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [
+            "arm64-v8a"
+          ],
+          "notes": "补齐繁体中文界面及多语权限说明。",
+          "dependencies": {
+            "service.speech-synthesis": "^1.0.0"
+          },
+          "permissions": [
+            "tts",
+            "voice-packs"
+          ],
+          "permissionPurposes": {
+            "tts": "使用内置模型和参考声音，在手机上离线合成朗读音频。",
+            "voice-packs": "导入、选择、管理、导出和分享用户的语音包。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "tts": "Synthesize read-aloud audio offline on your phone using the built-in model and a reference voice.",
+              "voice-packs": "Import, select, manage, export, and share your voice packs."
+            },
+            "ja": {
+              "tts": "内蔵モデルと参照音声を使い、スマートフォンで読み上げ音声をオフライン合成します。",
+              "voice-packs": "自分の音声パックをインポート、選択、管理、エクスポート、共有します。"
+            },
+            "ko": {
+              "tts": "내장 모델과 참조 음성을 사용해 휴대전화에서 오프라인으로 읽어 주기 오디오를 합성합니다.",
+              "voice-packs": "내 음성 팩을 가져오거나 선택하고 관리하며, 내보내거나 공유합니다."
+            },
+            "zh-TW": {
+              "tts": "使用內建模型與參考聲音，在手機上離線合成朗讀音訊。",
+              "voice-packs": "匯入、選擇、管理、匯出和分享你的語音套件。"
+            }
+          }
+        },
         {
           "version": "0.3.7",
           "versionCode": 18,
@@ -2758,7 +3321,8 @@
           ],
           "releaseNotes": {
             "0.3.7": "Localized voice pack management, import validation and synthesis feedback in four languages. The bundled model and native libraries are unchanged. The model is for noncommercial use only.",
-            "0.3.6": "Includes the ZipVoice CPU model, separate live and background synthesis settings, and silence trimming. The model is for noncommercial use only."
+            "0.3.6": "Includes the ZipVoice CPU model, separate live and background synthesis settings, and silence trimming. The model is for noncommercial use only.",
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
           }
         },
         "ko": {
@@ -2774,7 +3338,8 @@
           ],
           "releaseNotes": {
             "0.3.7": "음성 팩 관리, 가져오기 검사 및 합성 안내를 네 가지 언어로 지원합니다. 내장 모델과 네이티브 라이브러리는 이전 버전과 동일합니다. 모델은 비상업적 용도로만 사용할 수 있습니다.",
-            "0.3.6": "ZipVoice CPU 모델을 내장하고, 실시간과 백그라운드 합성 설정 분리 및 음성 앞뒤 무음 제거를 지원합니다. 모델은 비상업적 용도로만 사용할 수 있습니다."
+            "0.3.6": "ZipVoice CPU 모델을 내장하고, 실시간과 백그라운드 합성 설정 분리 및 음성 앞뒤 무음 제거를 지원합니다. 모델은 비상업적 용도로만 사용할 수 있습니다.",
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
           }
         },
         "ja": {
@@ -2787,11 +3352,24 @@
           ],
           "releaseNotes": {
             "0.3.7": "音声パック管理、インポート検証、合成案内を4言語に対応しました。同梱モデルとネイティブライブラリは前の版と同じです。モデルは非商用利用に限ります。",
-            "0.3.6": "ZipVoice CPU モデルを同梱し、リアルタイムとバックグラウンドの合成設定を個別に調整できます。音声前後の無音を除去できます。モデルは非商用利用に限ります。"
+            "0.3.6": "ZipVoice CPU モデルを同梱し、リアルタイムとバックグラウンドの合成設定を個別に調整できます。音声前後の無音を除去できます。モデルは非商用利用に限ります。",
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+          }
+        },
+        "zh-TW": {
+          "name": "語音複製引擎",
+          "summary": "用參考錄音製作語音套件，直接在裝置上離線合成朗讀音訊。",
+          "description": "## 語音複製引擎\n\n內建 ZipVoice Distill INT8 和 Vocos，支援匯入本機語音套件。即時和背景合成的品質可以分別設定。\n\n**模型僅限非商業用途**。ZipVoice 模型使用 CC BY-NC 4.0 授權，程式碼採 MIT 授權。請只使用你有權使用的參考聲音。",
+          "tags": [
+            "朗讀",
+            "語音複製"
+          ],
+          "releaseNotes": {
+            "1.0.0": "新增繁體中文介面與多語系權限說明。"
           }
         }
       },
-      "categoryId": "plugin.audio"
+      "categoryId": "plugin.speech-synthesis"
     },
     {
       "id": "input.quick-gestures",
@@ -5309,6 +5887,11 @@
       "name": "KIGTTS 公式プラグインソース",
       "description": "KIGTTS に読み上げ、字幕、制作ツールを追加できます。",
       "readme": "## KPM 公式ソース\n\nKIGTTS 向けの音声、AI、制作ツールを探せます。プラグインは KIGTTS のプラグインストアからインストールできます。"
+    },
+    "zh-TW": {
+      "name": "KIGTTS 官方外掛來源",
+      "description": "為 KIGTTS 加入朗讀、字幕和創作工具。",
+      "readme": "## KPM 官方外掛來源\n\n在這裡尋找朗讀、聆聽字幕和創作工具，再從 KIGTTS 的擴充市集安裝。"
     }
   },
   "categories": [
@@ -5320,7 +5903,8 @@
         "en": "Content",
         "ja": "コンテンツ",
         "ko": "콘텐츠",
-        "zh-CN": "内容"
+        "zh-CN": "内容",
+        "zh-TW": "內容"
       },
       "symbol": "library_books"
     },
@@ -5332,7 +5916,8 @@
         "en": "Development",
         "ja": "開発",
         "ko": "개발",
-        "zh-CN": "开发"
+        "zh-CN": "开发",
+        "zh-TW": "開發"
       },
       "symbol": "code"
     },
@@ -5344,7 +5929,8 @@
         "en": "Appearance",
         "ja": "外観",
         "ko": "외관",
-        "zh-CN": "外观"
+        "zh-CN": "外观",
+        "zh-TW": "外觀"
       },
       "symbol": "palette"
     },
@@ -5356,7 +5942,8 @@
         "en": "Audio",
         "ja": "オーディオ",
         "ko": "오디오",
-        "zh-CN": "音频"
+        "zh-CN": "音频",
+        "zh-TW": "音訊"
       },
       "symbol": "graphic_eq"
     },
@@ -5368,7 +5955,8 @@
         "en": "Input",
         "ja": "入力",
         "ko": "입력",
-        "zh-CN": "输入"
+        "zh-CN": "输入",
+        "zh-TW": "輸入"
       },
       "symbol": "keyboard"
     },
@@ -5380,9 +5968,38 @@
         "en": "Extensions",
         "ja": "拡張",
         "ko": "확장",
-        "zh-CN": "扩展"
+        "zh-CN": "扩展",
+        "zh-TW": "擴充"
       },
       "symbol": "extension"
+    },
+    {
+      "id": "plugin.speech-recognition",
+      "name": "语音识别",
+      "kind": "PLUGINS",
+      "localizations": {
+        "en": "Speech Recognition",
+        "ja": "音声認識",
+        "ko": "음성 인식",
+        "zh-CN-x-casual": "语音识别",
+        "zh-CN": "语音识别",
+        "zh-TW": "語音辨識"
+      },
+      "symbol": "mic"
+    },
+    {
+      "id": "plugin.speech-synthesis",
+      "name": "语音合成",
+      "kind": "PLUGINS",
+      "localizations": {
+        "en": "Speech Synthesis",
+        "ja": "音声合成",
+        "ko": "음성 합성",
+        "zh-CN-x-casual": "语音合成",
+        "zh-CN": "语音合成",
+        "zh-TW": "語音合成"
+      },
+      "symbol": "record_voice_over"
     }
   ]
 }
