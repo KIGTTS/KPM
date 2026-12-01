@@ -648,6 +648,134 @@
       "width": 128,
       "height": 128,
       "alt": "文泉驿微米黑 · 永"
+    },
+    "chenyu-luoyan": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/chenyu-luoyan.svg",
+      "sha256": "61c16f0d60b8d65612f524b77e4ea7237e6608343d139a67f673f5a2ec602386",
+      "bytes": 30102,
+      "width": 880,
+      "height": 160,
+      "alt": "辰宇落雁體字形预览"
+    },
+    "chenyu-luoyan-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/chenyu-luoyan.svg",
+      "sha256": "0995055445debfa1bab8cac21ed41f8cf3aa91df1bac07eb1d01e5e316360af6",
+      "bytes": 1998,
+      "width": 128,
+      "height": 128,
+      "alt": "辰宇落雁體 · 永"
+    },
+    "swei-spring": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/swei-spring.svg",
+      "sha256": "47e0cace02ddb61badacf87773ec9cd6a297dc1938798044c85b8492660b4076",
+      "bytes": 8670,
+      "width": 932,
+      "height": 160,
+      "alt": "狮尾四季春字形预览"
+    },
+    "swei-spring-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/swei-spring.svg",
+      "sha256": "1ba38d18cd5a351d45a968bb79588ba5f5ba29aff5e3987eb9d82481734480ac",
+      "bytes": 669,
+      "width": 128,
+      "height": 128,
+      "alt": "狮尾四季春 · 永"
+    },
+    "swei-b2-serif": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/swei-b2-serif.svg",
+      "sha256": "803a2580028aedd2850443083ec8e3a4eadfe4e7a4eed175feab570ea2142e21",
+      "bytes": 10202,
+      "width": 880,
+      "height": 160,
+      "alt": "狮尾 B2 宋朝字形预览"
+    },
+    "swei-b2-serif-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/swei-b2-serif.svg",
+      "sha256": "d97903d14af26af8810a44d0c72324b01a383edea7341bc97ee066c63b5917a6",
+      "bytes": 909,
+      "width": 128,
+      "height": 128,
+      "alt": "狮尾 B2 宋朝 · 永"
+    },
+    "naikai-lite": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/naikai-lite.svg",
+      "sha256": "81bbe11981d48988928570dc1c01470844ed078d9234f0543e71ecf1d1d9a667",
+      "bytes": 14123,
+      "width": 880,
+      "height": 160,
+      "alt": "內海字體 Lite字形预览"
+    },
+    "naikai-lite-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/naikai-lite.svg",
+      "sha256": "ffc74560931064561043bf1d6f04096e2cc83477b2e149d58f2fac0bad7dcd76",
+      "bytes": 1209,
+      "width": 128,
+      "height": 128,
+      "alt": "內海字體 Lite · 永"
+    },
+    "qiji": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/qiji.svg",
+      "sha256": "f0a00321793f97bad70263f04ba260902512a5296d77a6d1a296f2a9c9a3b375",
+      "bytes": 43884,
+      "width": 880,
+      "height": 160,
+      "alt": "黃令東齊伋體字形预览"
+    },
+    "qiji-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/qiji.svg",
+      "sha256": "4abcf4b7b2b2c8b4d958424bf9b646d1cf29fe1f51aa1d57f20b2d6c1ffe173e",
+      "bytes": 6487,
+      "width": 128,
+      "height": 128,
+      "alt": "黃令東齊伋體 · 永"
+    },
+    "mengshen-handwritten": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/mengshen-handwritten.svg",
+      "sha256": "9960346ed63943aa541727a43152bd0a74eab018e43eef6f84d453169f970924",
+      "bytes": 37605,
+      "width": 880,
+      "height": 160,
+      "alt": "萌神拼音手写体字形预览"
+    },
+    "mengshen-handwritten-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/mengshen-handwritten.svg",
+      "sha256": "ace01efcc4529913effa347765de8f141af3c4703a596845c03a336f690deb16",
+      "bytes": 9901,
+      "width": 128,
+      "height": 128,
+      "alt": "萌神拼音手写体 · 永"
+    },
+    "star-love-sweety": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/star-love-sweety.svg",
+      "sha256": "f74647501621a6e8b9fd1d9af22dc45da7d54381d8e5692e71a8b4df844a4558",
+      "bytes": 30700,
+      "width": 880,
+      "height": 160,
+      "alt": "宅在家粉條甜字形预览"
+    },
+    "star-love-sweety-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/star-love-sweety.svg",
+      "sha256": "394c8fb6548bba929fd5eb02414ce4a576f7c9b88b73d1705f53fc1425b17172",
+      "bytes": 1792,
+      "width": 128,
+      "height": 128,
+      "alt": "宅在家粉條甜 · 永"
+    },
+    "jason-handwriting4": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/jason-handwriting4.svg",
+      "sha256": "ed5981a14cb9bc90f52afe3ed8ba09d215571f705b69876040927b78f4f74f84",
+      "bytes": 26435,
+      "width": 880,
+      "height": 160,
+      "alt": "清松手寫體 4字形预览"
+    },
+    "jason-handwriting4-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/jason-handwriting4.svg",
+      "sha256": "ecda1b79b4e4d71780b943fc6d0d1e9036a4460eedb03d4ebccf17fc6601ef27",
+      "bytes": 1787,
+      "width": 128,
+      "height": 128,
+      "alt": "清松手寫體 4 · 永"
     }
   },
   "packages": [
@@ -2770,22 +2898,432 @@
           "description": "來源 · [WenQuanYi Project](https://wenq.org/wqy2/index.cgi?action=browse&id=Home&lang=en)\n\n授權 · Apache-2.0 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wenquanyi-micro-hei/LICENSE.txt)"
         }
       }
+    },
+    {
+      "id": "fonts.chenyu-luoyan",
+      "name": "辰宇落雁體",
+      "summary": "今天也想見你",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "chenyu-luoyan-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "chenyu-luoyan"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "702222c61215a8797b4e96d2db121972f75b6c838393643a1395bedcfa0b99b9",
+          "bytes": 5768803,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.chenyu-luoyan-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/Chenyu-otf/chenyuluoyan_thin",
+      "description": "细笔原子笔手写，为日常字幕和名片添一点书信感。\n\n来源 · [王立宇、劉韋辰](https://github.com/Chenyu-otf/chenyuluoyan_thin)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chenyu-luoyan/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "細筆原子筆手寫，為日常字幕和名片添一點書信感。\n\n來源 · [王立宇、劉韋辰](https://github.com/Chenyu-otf/chenyuluoyan_thin)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chenyu-luoyan/OFL.txt)"
+        },
+        "en": {
+          "description": "Fine ballpoint handwriting for everyday captions and personal cards.\n\nSource · [王立宇、劉韋辰](https://github.com/Chenyu-otf/chenyuluoyan_thin)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chenyu-luoyan/OFL.txt)"
+        },
+        "ja": {
+          "description": "細いボールペンの手書き文字。日常の字幕やプロフィールカードに。\n\n配布元 · [王立宇、劉韋辰](https://github.com/Chenyu-otf/chenyuluoyan_thin)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chenyu-luoyan/OFL.txt)"
+        },
+        "ko": {
+          "description": "가는 볼펜 손글씨로 일상 자막과 프로필 카드에 편지 같은 느낌을 더합니다.\n\n출처 · [王立宇、劉韋辰](https://github.com/Chenyu-otf/chenyuluoyan_thin)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chenyu-luoyan/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.swei-spring",
+      "name": "狮尾四季春",
+      "summary": "四季有春，随心写字",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "swei-spring-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "swei-spring"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "6ef5a820d3c463b636cee18d3303e86a988ff433f622d3ea990de5c0752efbca",
+          "bytes": 8847608,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.swei-spring-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/max32002/swei-spring",
+      "description": "宋体笔锋改成利落的三角造型，适合短标题。\n\n来源 · [狮尾数位](https://github.com/max32002/swei-spring)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-spring/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "宋體筆鋒改成俐落的三角造形，適合短標題。\n\n來源 · [狮尾数位](https://github.com/max32002/swei-spring)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-spring/OFL.txt)"
+        },
+        "en": {
+          "description": "Sharp triangular details give short titles a distinctive look.\n\nSource · [狮尾数位](https://github.com/max32002/swei-spring)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-spring/OFL.txt)"
+        },
+        "ja": {
+          "description": "三角形の筆先が際立つ明朝体。短い見出しに。\n\n配布元 · [狮尾数位](https://github.com/max32002/swei-spring)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-spring/OFL.txt)"
+        },
+        "ko": {
+          "description": "삼각형 획 끝이 돋보이는 명조체로 짧은 제목에 어울립니다.\n\n출처 · [狮尾数位](https://github.com/max32002/swei-spring)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-spring/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.swei-b2-serif",
+      "name": "狮尾 B2 宋朝",
+      "summary": "今天一起拍照吧",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "swei-b2-serif-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "swei-b2-serif"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "6c1baa93d1447891c4317cad4ca88607c80070bdd981dd855d857ac756a1c6ae",
+          "bytes": 11620319,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.swei-b2-serif-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/max32002/swei-b2-serif",
+      "description": "硬朗的复古宋朝字形，适合大字幕和海报标题。\n\n来源 · [狮尾数位](https://github.com/max32002/swei-b2-serif)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-b2-serif/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "硬朗的復古宋朝字形，適合大字幕和海報標題。\n\n來源 · [狮尾数位](https://github.com/max32002/swei-b2-serif)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-b2-serif/OFL.txt)"
+        },
+        "en": {
+          "description": "A strong vintage serif for large captions and poster titles.\n\nSource · [狮尾数位](https://github.com/max32002/swei-b2-serif)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-b2-serif/OFL.txt)"
+        },
+        "ja": {
+          "description": "力強いレトロな明朝体。大きな字幕やポスターの見出しに。\n\n配布元 · [狮尾数位](https://github.com/max32002/swei-b2-serif)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-b2-serif/OFL.txt)"
+        },
+        "ko": {
+          "description": "힘 있는 복고풍 명조체로 큰 자막이나 포스터 제목에 어울립니다.\n\n출처 · [狮尾数位](https://github.com/max32002/swei-b2-serif)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/swei-b2-serif/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.naikai-lite",
+      "name": "內海字體 Lite",
+      "summary": "來寫一封信",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "naikai-lite-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "naikai-lite"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "5a4b49dabbd5500d2a227d53d2a9c2fcae178da3f530972a514a439a282b92fc",
+          "bytes": 2882759,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.naikai-lite-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/max32002/naikaifont",
+      "description": "源自濑户字体的繁中补字版，圆润字形配常用字精简字库。\n\n来源 · [狮尾数位](https://github.com/max32002/naikaifont)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/naikai-lite/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "源自瀨戶字體的繁中補字版，圓潤字形配常用字精簡字庫。\n\n來源 · [狮尾数位](https://github.com/max32002/naikaifont)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/naikai-lite/OFL.txt)"
+        },
+        "en": {
+          "description": "A rounded Seto-derived face with a compact set of common Traditional Chinese characters.\n\nSource · [狮尾数位](https://github.com/max32002/naikaifont)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/naikai-lite/OFL.txt)"
+        },
+        "ja": {
+          "description": "瀬戸フォントをもとにした丸い字形。よく使う繁体字を収録した軽量版。\n\n配布元 · [狮尾数位](https://github.com/max32002/naikaifont)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/naikai-lite/OFL.txt)"
+        },
+        "ko": {
+          "description": "세토 글꼴을 바탕으로 한 둥근 서체의 경량판으로 자주 쓰는 번체자를 담았습니다.\n\n출처 · [狮尾数位](https://github.com/max32002/naikaifont)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/naikai-lite/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.qiji",
+      "name": "黃令東齊伋體",
+      "summary": "山月照古城",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "qiji-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "qiji"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "b7c2b0250dcc1934d45a36298489e2f3a8c0a15a0384ddac313182df374a25e2",
+          "bytes": 5979274,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.qiji-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/LingDong-/qiji-font",
+      "description": "从明代刻本复刻的繁体字库，保留木刻笔触。\n\n来源 · [Lingdong Huang](https://github.com/LingDong-/qiji-font)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/qiji/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "從明代刻本復刻的繁體字庫，保留木刻筆觸。\n\n來源 · [Lingdong Huang](https://github.com/LingDong-/qiji-font)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/qiji/OFL.txt)"
+        },
+        "en": {
+          "description": "Traditional Chinese glyphs reproduced from Ming-dynasty woodblock prints.\n\nSource · [Lingdong Huang](https://github.com/LingDong-/qiji-font)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/qiji/OFL.txt)"
+        },
+        "ja": {
+          "description": "明代の木版印刷を再現した繁体字書体。\n\n配布元 · [Lingdong Huang](https://github.com/LingDong-/qiji-font)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/qiji/OFL.txt)"
+        },
+        "ko": {
+          "description": "명나라 목판본의 획을 재현한 번체자 글꼴입니다.\n\n출처 · [Lingdong Huang](https://github.com/LingDong-/qiji-font)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/qiji/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.mengshen-handwritten",
+      "name": "萌神拼音手写体",
+      "summary": "你好，一起去玩",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "mengshen-handwritten-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "mengshen-handwritten"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "c0a8d2ce66ad1fbb0b432454432d5711410ec4d3a48bc7098f53ed53b30d1013",
+          "bytes": 12267804,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.mengshen-handwritten-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/MaruTama/Mengshen-pinyin-font",
+      "description": "汉字上方同时显示拼音，适合发音提示和中文学习。\n\n来源 · [Mengshen Project](https://github.com/MaruTama/Mengshen-pinyin-font)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/mengshen-handwritten/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "漢字上方同時顯示拼音，適合發音提示與中文學習。\n\n來源 · [Mengshen Project](https://github.com/MaruTama/Mengshen-pinyin-font)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/mengshen-handwritten/OFL.txt)"
+        },
+        "en": {
+          "description": "A handwritten face with pinyin above Chinese characters for pronunciation guides.\n\nSource · [Mengshen Project](https://github.com/MaruTama/Mengshen-pinyin-font)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/mengshen-handwritten/OFL.txt)"
+        },
+        "ja": {
+          "description": "漢字にピンインが付く手書き書体。中国語の発音ガイドに。\n\n配布元 · [Mengshen Project](https://github.com/MaruTama/Mengshen-pinyin-font)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/mengshen-handwritten/OFL.txt)"
+        },
+        "ko": {
+          "description": "한자 위에 병음이 표시되는 손글씨 서체로 중국어 발음 안내에 사용할 수 있습니다.\n\n출처 · [Mengshen Project](https://github.com/MaruTama/Mengshen-pinyin-font)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/mengshen-handwritten/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.star-love-sweety",
+      "name": "宅在家粉條甜",
+      "summary": "甜甜的小日子",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "star-love-sweety-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "star-love-sweety"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "31c1fe6915fea4a6cdb838b8ac68b525c5c9ab1f44e95b58ab77f6deaa23ca45",
+          "bytes": 9971672,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.star-love-sweety-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/FWHP-Enfun/Star-Love-Font",
+      "description": "柔软的圆笔手写，适合轻松的对白和小标题。\n\n来源 · [FWHP-Enfun](https://github.com/FWHP-Enfun/Star-Love-Font)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/star-love-sweety/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "柔軟的圓筆手寫，適合輕鬆的對白和小標題。\n\n來源 · [FWHP-Enfun](https://github.com/FWHP-Enfun/Star-Love-Font)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/star-love-sweety/OFL.txt)"
+        },
+        "en": {
+          "description": "Soft, rounded handwriting for friendly dialogue and short headings.\n\nSource · [FWHP-Enfun](https://github.com/FWHP-Enfun/Star-Love-Font)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/star-love-sweety/OFL.txt)"
+        },
+        "ja": {
+          "description": "丸みのあるやわらかな手書き文字。会話や短い見出しに。\n\n配布元 · [FWHP-Enfun](https://github.com/FWHP-Enfun/Star-Love-Font)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/star-love-sweety/OFL.txt)"
+        },
+        "ko": {
+          "description": "부드럽고 둥근 손글씨로 가벼운 대사와 작은 제목에 어울립니다.\n\n출처 · [FWHP-Enfun](https://github.com/FWHP-Enfun/Star-Love-Font)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/star-love-sweety/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.jason-handwriting4",
+      "name": "清松手寫體 4",
+      "summary": "拍張照片吧",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "jason-handwriting4-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "jason-handwriting4"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "f461245c9484863d9dd74691a6b152d816f3b1ecd09ffe09cc6870ed4fbfc4e1",
+          "bytes": 11006518,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.jason-handwriting4-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/max32002/JasonHandWritingFonts",
+      "description": "粗笔 POP 手写，带有手持字牌的风格。\n\n来源 · [游清松 / 狮尾数位](https://github.com/max32002/JasonHandWritingFonts)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jason-handwriting4/OFL.txt)",
+      "localizations": {
+        "zh-TW": {
+          "description": "粗筆 POP 手寫，帶有手持字牌的風格。\n\n來源 · [游清松 / 狮尾数位](https://github.com/max32002/JasonHandWritingFonts)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jason-handwriting4/OFL.txt)"
+        },
+        "en": {
+          "description": "Bold POP handwriting with the feel of a hand-lettered sign.\n\nSource · [游清松 / 狮尾数位](https://github.com/max32002/JasonHandWritingFonts)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jason-handwriting4/OFL.txt)"
+        },
+        "ja": {
+          "description": "手書きのボードを思わせる、力強い POP 書体。\n\n配布元 · [游清松 / 狮尾数位](https://github.com/max32002/JasonHandWritingFonts)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jason-handwriting4/OFL.txt)"
+        },
+        "ko": {
+          "description": "손으로 쓴 팻말처럼 굵고 힘 있는 POP 글꼴입니다.\n\n출처 · [游清松 / 狮尾数位](https://github.com/max32002/JasonHandWritingFonts)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jason-handwriting4/OFL.txt)"
+        }
+      }
     }
   ],
-  "updatedAt": "2026-12-01T18:40:00.790766+00:00",
-  "readme": "## 从官网获取后手动导入\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)",
-  "localizations": {
-    "ja": {
-      "readme": "## 配布元から入手して手動で読み込む\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
-    },
-    "ko": {
-      "readme": "## 공식 사이트에서 받은 뒤 직접 가져오기\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
-    },
-    "en": {
-      "readme": "## Get from the publisher and import manually\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
-    },
-    "zh-TW": {
-      "readme": "## 從官網取得後手動匯入\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
-    }
-  }
+  "updatedAt": "2026-12-01T19:18:40.339284+00:00",
+  "localizations": {}
 }
