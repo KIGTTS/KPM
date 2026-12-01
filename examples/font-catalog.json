@@ -536,6 +536,118 @@
       "width": 128,
       "height": 128,
       "alt": "俐方体 11 号 · 永"
+    },
+    "ibm-plex-sans": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/ibm-plex-sans.svg",
+      "sha256": "800e60f278cd82286062ec187ddddee1dfca5c30c9d71bc069080e1dee15f269",
+      "bytes": 9136,
+      "width": 880,
+      "height": 160,
+      "alt": "IBM Plex Sans字形预览"
+    },
+    "ibm-plex-sans-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/ibm-plex-sans.svg",
+      "sha256": "a3ada90fd1be41d9c54fc626003480e8d586625cda90d6115647eb6b9d1f3ec1",
+      "bytes": 900,
+      "width": 128,
+      "height": 128,
+      "alt": "IBM Plex Sans · Aa"
+    },
+    "source-han-sans-tw": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/source-han-sans-tw.svg",
+      "sha256": "4b63412eb8da11ba97da981a076f581cbdc777967ef11420661b51dbc239a1b2",
+      "bytes": 14767,
+      "width": 880,
+      "height": 160,
+      "alt": "思源黑體 TW字形预览"
+    },
+    "source-han-sans-tw-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/source-han-sans-tw.svg",
+      "sha256": "ce803321b5af13bf491ddb3ac85a750181fe1e8e92f0e12c941aa050f9a12a4f",
+      "bytes": 3893,
+      "width": 128,
+      "height": 128,
+      "alt": "思源黑體 TW · 永"
+    },
+    "source-han-sans-kr": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/source-han-sans-kr.svg",
+      "sha256": "73f52e9c8605fc19064e16f2bf657a47f65fd740e392ca1d7162173abaf366e8",
+      "bytes": 15642,
+      "width": 880,
+      "height": 160,
+      "alt": "思源黑体 KR字形预览"
+    },
+    "source-han-sans-kr-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/source-han-sans-kr.svg",
+      "sha256": "941794a4d1047355cd0dd689fee0804d0e90a04a19ca2077ed420be5829df4ec",
+      "bytes": 2294,
+      "width": 128,
+      "height": 128,
+      "alt": "思源黑体 KR · 한"
+    },
+    "tiktok-sans": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/tiktok-sans.svg",
+      "sha256": "1e5d628909f11ee7af1b1f151fff4545a0f0095e3506c90a40aed88e8ed7cb37",
+      "bytes": 13180,
+      "width": 880,
+      "height": 160,
+      "alt": "TikTok Sans字形预览"
+    },
+    "tiktok-sans-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/tiktok-sans.svg",
+      "sha256": "592cb5e26b5af49fcaf5b79f88a9445fadfcc852b11f5f9117080013e8e7c67c",
+      "bytes": 2188,
+      "width": 128,
+      "height": 128,
+      "alt": "TikTok Sans · Aa"
+    },
+    "chewy": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/chewy.svg",
+      "sha256": "2322eebe601ea373288b4621f24986b8236c50b32cbf371af731270dadc6f63c",
+      "bytes": 25752,
+      "width": 880,
+      "height": 160,
+      "alt": "Chewy字形预览"
+    },
+    "chewy-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/chewy.svg",
+      "sha256": "f6f9d933a64c33f295b528bceda66b58291df3d660f387ac288628b4560813b1",
+      "bytes": 1928,
+      "width": 128,
+      "height": 128,
+      "alt": "Chewy · Aa"
+    },
+    "zhuque-fangsong": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/zhuque-fangsong.svg",
+      "sha256": "9958abefc4918a62a050be11b01dd2e1a769e4cc04fe7660ccb51c23461af3e6",
+      "bytes": 12459,
+      "width": 880,
+      "height": 160,
+      "alt": "朱雀仿宋字形预览"
+    },
+    "zhuque-fangsong-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/zhuque-fangsong.svg",
+      "sha256": "a49e1584fb7ce326786788760ef6fc062a9f581ae10a7a56bd06caa91d2d0fb6",
+      "bytes": 1342,
+      "width": 128,
+      "height": 128,
+      "alt": "朱雀仿宋 · 永"
+    },
+    "wenquanyi-micro-hei": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/wenquanyi-micro-hei.svg",
+      "sha256": "2e149f9ee1c18c5a317b00bdb6c15fad8fab4dce20c4b1ea1f037dca284b1d19",
+      "bytes": 6764,
+      "width": 880,
+      "height": 160,
+      "alt": "文泉驿微米黑字形预览"
+    },
+    "wenquanyi-micro-hei-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/wenquanyi-micro-hei.svg",
+      "sha256": "4422d00f78c121394c22928684e20c3079cd7da7ab58f4433ec6665f7362523d",
+      "bytes": 545,
+      "width": 128,
+      "height": 128,
+      "alt": "文泉驿微米黑 · 永"
     }
   },
   "packages": [
@@ -574,7 +686,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/notofonts/noto-cjk",
+      "description": "来源 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-sc/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-sc/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-sc/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-sc/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-sc/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.ma-shan-zheng",
@@ -611,7 +739,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Ma+Shan+Zheng",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Ma+Shan+Zheng)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ma-shan-zheng/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Ma+Shan+Zheng)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ma-shan-zheng/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Ma+Shan+Zheng)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ma-shan-zheng/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Ma+Shan+Zheng)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ma-shan-zheng/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Ma+Shan+Zheng)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ma-shan-zheng/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.noto-serif-sc",
@@ -648,7 +792,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/notofonts/noto-cjk",
+      "description": "来源 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-serif-sc/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-serif-sc/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-serif-sc/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-serif-sc/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-serif-sc/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.zcool-xiaowei",
@@ -685,7 +845,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/ZCOOL+XiaoWei",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+XiaoWei)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-xiaowei/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+XiaoWei)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-xiaowei/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+XiaoWei)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-xiaowei/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+XiaoWei)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-xiaowei/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+XiaoWei)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-xiaowei/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.zcool-kuaile",
@@ -722,7 +898,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/ZCOOL+KuaiLe",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+KuaiLe)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-kuaile/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+KuaiLe)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-kuaile/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+KuaiLe)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-kuaile/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+KuaiLe)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-kuaile/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+KuaiLe)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-kuaile/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.zcool-qingke-huangyou",
@@ -759,7 +951,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-qingke-huangyou/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-qingke-huangyou/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-qingke-huangyou/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-qingke-huangyou/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/ZCOOL+QingKe+HuangYou)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zcool-qingke-huangyou/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.long-cang",
@@ -796,7 +1004,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Long+Cang",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Long+Cang)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/long-cang/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Long+Cang)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/long-cang/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Long+Cang)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/long-cang/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Long+Cang)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/long-cang/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Long+Cang)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/long-cang/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.nunito",
@@ -833,7 +1057,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Nunito",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Nunito)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/nunito/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Nunito)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/nunito/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Nunito)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/nunito/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Nunito)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/nunito/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Nunito)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/nunito/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.roboto",
@@ -870,7 +1110,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Roboto",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Roboto)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/roboto/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Roboto)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/roboto/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Roboto)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/roboto/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Roboto)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/roboto/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Roboto)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/roboto/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.jetbrains-mono",
@@ -907,7 +1163,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://www.jetbrains.com/lp/mono/",
+      "description": "来源 · [JetBrains](https://www.jetbrains.com/lp/mono/)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jetbrains-mono/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [JetBrains](https://www.jetbrains.com/lp/mono/)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jetbrains-mono/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [JetBrains](https://www.jetbrains.com/lp/mono/)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jetbrains-mono/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [JetBrains](https://www.jetbrains.com/lp/mono/)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jetbrains-mono/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [JetBrains](https://www.jetbrains.com/lp/mono/)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/jetbrains-mono/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.noto-sans-jp",
@@ -944,7 +1216,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/notofonts/noto-cjk",
+      "description": "来源 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-jp/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-jp/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-jp/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-jp/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Noto CJK](https://github.com/notofonts/noto-cjk)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/noto-sans-jp/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.source-han-sans-cn-regular",
@@ -981,7 +1269,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/adobe-fonts/source-han-sans",
+      "description": "来源 · [adobe-fonts](https://github.com/adobe-fonts/source-han-sans)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-cn-regular/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [adobe-fonts](https://github.com/adobe-fonts/source-han-sans)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-cn-regular/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [adobe-fonts](https://github.com/adobe-fonts/source-han-sans)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-cn-regular/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [adobe-fonts](https://github.com/adobe-fonts/source-han-sans)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-cn-regular/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [adobe-fonts](https://github.com/adobe-fonts/source-han-sans)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-cn-regular/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.source-han-serif-cn-regular",
@@ -1018,7 +1322,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/adobe-fonts/source-han-serif",
+      "description": "来源 · [adobe-fonts](https://github.com/adobe-fonts/source-han-serif)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-serif-cn-regular/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [adobe-fonts](https://github.com/adobe-fonts/source-han-serif)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-serif-cn-regular/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [adobe-fonts](https://github.com/adobe-fonts/source-han-serif)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-serif-cn-regular/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [adobe-fonts](https://github.com/adobe-fonts/source-han-serif)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-serif-cn-regular/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [adobe-fonts](https://github.com/adobe-fonts/source-han-serif)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-serif-cn-regular/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.smiley-sans-oblique",
@@ -1055,7 +1375,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/atelier-anchor/smiley-sans",
+      "description": "来源 · [atelier-anchor](https://github.com/atelier-anchor/smiley-sans)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/smiley-sans-oblique/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [atelier-anchor](https://github.com/atelier-anchor/smiley-sans)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/smiley-sans-oblique/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [atelier-anchor](https://github.com/atelier-anchor/smiley-sans)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/smiley-sans-oblique/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [atelier-anchor](https://github.com/atelier-anchor/smiley-sans)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/smiley-sans-oblique/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [atelier-anchor](https://github.com/atelier-anchor/smiley-sans)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/smiley-sans-oblique/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.lxgw-wenkai-gb-screen",
@@ -1092,7 +1428,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/lxgw/LxgwWenKai-Screen",
+      "description": "来源 · [lxgw](https://github.com/lxgw/LxgwWenKai-Screen)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-wenkai-gb-screen/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [lxgw](https://github.com/lxgw/LxgwWenKai-Screen)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-wenkai-gb-screen/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [lxgw](https://github.com/lxgw/LxgwWenKai-Screen)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-wenkai-gb-screen/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [lxgw](https://github.com/lxgw/LxgwWenKai-Screen)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-wenkai-gb-screen/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [lxgw](https://github.com/lxgw/LxgwWenKai-Screen)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-wenkai-gb-screen/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.fusion-pixel-12px-proportional-sc",
@@ -1129,7 +1481,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/TakWolf/fusion-pixel-font",
+      "description": "来源 · [TakWolf](https://github.com/TakWolf/fusion-pixel-font)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/fusion-pixel-12px-proportional-sc/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [TakWolf](https://github.com/TakWolf/fusion-pixel-font)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/fusion-pixel-12px-proportional-sc/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [TakWolf](https://github.com/TakWolf/fusion-pixel-font)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/fusion-pixel-12px-proportional-sc/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [TakWolf](https://github.com/TakWolf/fusion-pixel-font)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/fusion-pixel-12px-proportional-sc/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [TakWolf](https://github.com/TakWolf/fusion-pixel-font)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/fusion-pixel-12px-proportional-sc/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.xiaolai-regular",
@@ -1166,7 +1534,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/lxgw/kose-font",
+      "description": "来源 · [lxgw](https://github.com/lxgw/kose-font)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/xiaolai-regular/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [lxgw](https://github.com/lxgw/kose-font)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/xiaolai-regular/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [lxgw](https://github.com/lxgw/kose-font)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/xiaolai-regular/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [lxgw](https://github.com/lxgw/kose-font)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/xiaolai-regular/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [lxgw](https://github.com/lxgw/kose-font)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/xiaolai-regular/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.kn-yuanmo",
@@ -1203,7 +1587,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/maoken-fonts/KNYuanmo",
+      "description": "来源 · [maoken-fonts](https://github.com/maoken-fonts/KNYuanmo)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-yuanmo/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [maoken-fonts](https://github.com/maoken-fonts/KNYuanmo)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-yuanmo/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [maoken-fonts](https://github.com/maoken-fonts/KNYuanmo)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-yuanmo/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [maoken-fonts](https://github.com/maoken-fonts/KNYuanmo)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-yuanmo/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [maoken-fonts](https://github.com/maoken-fonts/KNYuanmo)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-yuanmo/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.kn-maiyuan",
@@ -1240,7 +1640,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/maoken-fonts/KNMaiyuan",
+      "description": "来源 · [maoken-fonts](https://github.com/maoken-fonts/KNMaiyuan)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-maiyuan/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [maoken-fonts](https://github.com/maoken-fonts/KNMaiyuan)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-maiyuan/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [maoken-fonts](https://github.com/maoken-fonts/KNMaiyuan)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-maiyuan/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [maoken-fonts](https://github.com/maoken-fonts/KNMaiyuan)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-maiyuan/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [maoken-fonts](https://github.com/maoken-fonts/KNMaiyuan)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/kn-maiyuan/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.lxgw-marker-gothic",
@@ -1277,7 +1693,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/lxgw/LxgwMarkerGothic",
+      "description": "来源 · [lxgw](https://github.com/lxgw/LxgwMarkerGothic)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-marker-gothic/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [lxgw](https://github.com/lxgw/LxgwMarkerGothic)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-marker-gothic/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [lxgw](https://github.com/lxgw/LxgwMarkerGothic)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-marker-gothic/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [lxgw](https://github.com/lxgw/LxgwMarkerGothic)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-marker-gothic/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [lxgw](https://github.com/lxgw/LxgwMarkerGothic)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-marker-gothic/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.lxgw-zhenkai-gb",
@@ -1314,7 +1746,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/lxgw/LxgwZhenKai",
+      "description": "来源 · [lxgw](https://github.com/lxgw/LxgwZhenKai)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-zhenkai-gb/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [lxgw](https://github.com/lxgw/LxgwZhenKai)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-zhenkai-gb/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [lxgw](https://github.com/lxgw/LxgwZhenKai)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-zhenkai-gb/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [lxgw](https://github.com/lxgw/LxgwZhenKai)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-zhenkai-gb/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [lxgw](https://github.com/lxgw/LxgwZhenKai)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgw-zhenkai-gb/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.yozai",
@@ -1351,7 +1799,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/lxgw/yozai-font",
+      "description": "来源 · [lxgw](https://github.com/lxgw/yozai-font)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/yozai/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [lxgw](https://github.com/lxgw/yozai-font)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/yozai/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [lxgw](https://github.com/lxgw/yozai-font)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/yozai/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [lxgw](https://github.com/lxgw/yozai-font)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/yozai/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [lxgw](https://github.com/lxgw/yozai-font)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/yozai/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.tiejili-sc",
@@ -1388,7 +1852,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/Buernia/Tiejili",
+      "description": "来源 · [Buernia](https://github.com/Buernia/Tiejili)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiejili-sc/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Buernia](https://github.com/Buernia/Tiejili)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiejili-sc/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Buernia](https://github.com/Buernia/Tiejili)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiejili-sc/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Buernia](https://github.com/Buernia/Tiejili)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiejili-sc/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Buernia](https://github.com/Buernia/Tiejili)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiejili-sc/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.liujianmaocao",
@@ -1425,7 +1905,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Liu+Jian+Mao+Cao",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/liujianmaocao/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/liujianmaocao/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/liujianmaocao/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/liujianmaocao/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Liu+Jian+Mao+Cao)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/liujianmaocao/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.zhimangxing",
@@ -1462,7 +1958,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Zhi+Mang+Xing",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Zhi+Mang+Xing)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhimangxing/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Zhi+Mang+Xing)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhimangxing/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Zhi+Mang+Xing)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhimangxing/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Zhi+Mang+Xing)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhimangxing/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Zhi+Mang+Xing)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhimangxing/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.iansui",
@@ -1499,7 +2011,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Iansui",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Iansui)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/iansui/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Iansui)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/iansui/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Iansui)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/iansui/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Iansui)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/iansui/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Iansui)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/iansui/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.huninn",
@@ -1536,7 +2064,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Huninn",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Huninn)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/huninn/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Huninn)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/huninn/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Huninn)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/huninn/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Huninn)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/huninn/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Huninn)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/huninn/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.chironheihk",
@@ -1573,7 +2117,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Chiron+Hei+HK",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Chiron+Hei+HK)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chironheihk/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Chiron+Hei+HK)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chironheihk/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Chiron+Hei+HK)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chironheihk/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Chiron+Hei+HK)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chironheihk/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Chiron+Hei+HK)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chironheihk/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.chocolateclassicalsans",
@@ -1610,7 +2170,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/Chocolate+Classical+Sans",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Chocolate+Classical+Sans)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chocolateclassicalsans/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Chocolate+Classical+Sans)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chocolateclassicalsans/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Chocolate+Classical+Sans)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chocolateclassicalsans/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Chocolate+Classical+Sans)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chocolateclassicalsans/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Chocolate+Classical+Sans)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chocolateclassicalsans/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.wdxllubrifontsc",
@@ -1647,7 +2223,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://fonts.google.com/specimen/WDXL+Lubrifont+SC",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/WDXL+Lubrifont+SC)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wdxllubrifontsc/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/WDXL+Lubrifont+SC)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wdxllubrifontsc/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/WDXL+Lubrifont+SC)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wdxllubrifontsc/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/WDXL+Lubrifont+SC)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wdxllubrifontsc/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/WDXL+Lubrifont+SC)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wdxllubrifontsc/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.lxgwwenkaitc",
@@ -1684,7 +2276,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/lxgw/LxgwWenkaiTC",
+      "description": "来源 · [LXGW](https://github.com/lxgw/LxgwWenkaiTC)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgwwenkaitc/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [LXGW](https://github.com/lxgw/LxgwWenkaiTC)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgwwenkaitc/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [LXGW](https://github.com/lxgw/LxgwWenkaiTC)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgwwenkaitc/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [LXGW](https://github.com/lxgw/LxgwWenkaiTC)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgwwenkaitc/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [LXGW](https://github.com/lxgw/LxgwWenkaiTC)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/lxgwwenkaitc/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.chill-round-gothic",
@@ -1721,7 +2329,23 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/Warren2060/ChillRoundGothic",
+      "description": "来源 · [Warren2060](https://github.com/Warren2060/ChillRoundGothic)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chill-round-gothic/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Warren2060](https://github.com/Warren2060/ChillRoundGothic)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chill-round-gothic/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Warren2060](https://github.com/Warren2060/ChillRoundGothic)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chill-round-gothic/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Warren2060](https://github.com/Warren2060/ChillRoundGothic)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chill-round-gothic/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Warren2060](https://github.com/Warren2060/ChillRoundGothic)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chill-round-gothic/OFL.txt)"
+        }
+      }
     },
     {
       "id": "fonts.cubic-11",
@@ -1758,7 +2382,410 @@
           "permissionPurposes": {},
           "notes": "添加后可在外观的字体列表中选择。"
         }
-      ]
+      ],
+      "homepage": "https://github.com/ACh-K/Cubic-11",
+      "description": "来源 · [ACh-K](https://github.com/ACh-K/Cubic-11)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/cubic-11/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [ACh-K](https://github.com/ACh-K/Cubic-11)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/cubic-11/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [ACh-K](https://github.com/ACh-K/Cubic-11)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/cubic-11/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [ACh-K](https://github.com/ACh-K/Cubic-11)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/cubic-11/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [ACh-K](https://github.com/ACh-K/Cubic-11)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/cubic-11/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.ibm-plex-sans",
+      "name": "IBM Plex Sans",
+      "summary": "KIGTTS · Aa 0123 · 可变字重 100–700",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "ibm-plex-sans-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "ibm-plex-sans"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "87ad6affd6c1ce116c9100d352d2417ae163906feb15dc5568eaf44f00359cc3",
+          "bytes": 295739,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.ibm-plex-sans-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/IBM/plex",
+      "description": "来源 · [IBM Plex](https://github.com/IBM/plex)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [IBM Plex](https://github.com/IBM/plex)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [IBM Plex](https://github.com/IBM/plex)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [IBM Plex](https://github.com/IBM/plex)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [IBM Plex](https://github.com/IBM/plex)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.source-han-sans-tw",
+      "name": "思源黑體 TW",
+      "summary": "你好，KIGTTS · 可变字重 250–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "source-han-sans-tw-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "source-han-sans-tw"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "48c708ed37b1d940c109c423b4c34a939d2e356ba9c91fbe1022ba03e95a4ade",
+          "bytes": 7592302,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.source-han-sans-tw-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/adobe-fonts/source-han-sans",
+      "description": "来源 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-tw/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-tw/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-tw/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-tw/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-tw/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.source-han-sans-kr",
+      "name": "思源黑体 KR",
+      "summary": "안녕하세요 KIGTTS · 可变字重 250–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "source-han-sans-kr-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "source-han-sans-kr"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "cabcc7bbd1606b86401bf7dfbe3831ccaf9749fdca85b7eb47b778727db2d29c",
+          "bytes": 5349055,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.source-han-sans-kr-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/adobe-fonts/source-han-sans",
+      "description": "来源 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-kr/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-kr/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-kr/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-kr/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Adobe Fonts](https://github.com/adobe-fonts/source-han-sans)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/source-han-sans-kr/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.tiktok-sans",
+      "name": "TikTok Sans",
+      "summary": "KIGTTS · Aa 0123 · 可变字重 300–900",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "tiktok-sans-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "tiktok-sans"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "40d7942bfa1979ea7cb05d5e39d9df535b896d004cde01e1b17cb8c7d72fffea",
+          "bytes": 449205,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.tiktok-sans-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/tiktok/TikTokSans",
+      "description": "来源 · [TikTok](https://github.com/tiktok/TikTokSans)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiktok-sans/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [TikTok](https://github.com/tiktok/TikTokSans)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiktok-sans/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [TikTok](https://github.com/tiktok/TikTokSans)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiktok-sans/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [TikTok](https://github.com/tiktok/TikTokSans)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiktok-sans/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [TikTok](https://github.com/tiktok/TikTokSans)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/tiktok-sans/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.chewy",
+      "name": "Chewy",
+      "summary": "KIGTTS · Aa 0123",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "Apache-2.0",
+      "icon": {
+        "image": "chewy-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "chewy"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "77366cea9a7af121ed751b85c2215dc634883134d23f3d06925610447c156d3d",
+          "bytes": 30972,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.chewy-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://fonts.google.com/specimen/Chewy",
+      "description": "来源 · [Google Fonts](https://fonts.google.com/specimen/Chewy)\n\n许可证 · Apache-2.0 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chewy/LICENSE.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [Google Fonts](https://fonts.google.com/specimen/Chewy)\n\nライセンス · Apache-2.0 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chewy/LICENSE.txt)"
+        },
+        "ko": {
+          "description": "출처 · [Google Fonts](https://fonts.google.com/specimen/Chewy)\n\n라이선스 · Apache-2.0 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chewy/LICENSE.txt)"
+        },
+        "en": {
+          "description": "Source · [Google Fonts](https://fonts.google.com/specimen/Chewy)\n\nLicense · Apache-2.0 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chewy/LICENSE.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [Google Fonts](https://fonts.google.com/specimen/Chewy)\n\n授權 · Apache-2.0 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/chewy/LICENSE.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.zhuque-fangsong",
+      "name": "朱雀仿宋",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "zhuque-fangsong-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "zhuque-fangsong"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "c9cd2c7cfcf407c6b8059ffa944181e72a1e9f7e6ab2775cd71d4a64757b06a0",
+          "bytes": 5987630,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.zhuque-fangsong-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/TrionesType/zhuque",
+      "description": "来源 · [TrionesType / 璇玑造字](https://github.com/TrionesType/zhuque)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhuque-fangsong/OFL.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [TrionesType / 璇玑造字](https://github.com/TrionesType/zhuque)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhuque-fangsong/OFL.txt)"
+        },
+        "ko": {
+          "description": "출처 · [TrionesType / 璇玑造字](https://github.com/TrionesType/zhuque)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhuque-fangsong/OFL.txt)"
+        },
+        "en": {
+          "description": "Source · [TrionesType / 璇玑造字](https://github.com/TrionesType/zhuque)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhuque-fangsong/OFL.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [TrionesType / 璇玑造字](https://github.com/TrionesType/zhuque)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/zhuque-fangsong/OFL.txt)"
+        }
+      }
+    },
+    {
+      "id": "fonts.wenquanyi-micro-hei",
+      "name": "文泉驿微米黑",
+      "summary": "你好，KIGTTS",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "Apache-2.0",
+      "icon": {
+        "image": "wenquanyi-micro-hei-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "wenquanyi-micro-hei"
+      ],
+      "releases": [
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "c4342c25ffd22bbfff7c9ba2f53ab8e51f5d0299945f02c88dd07952016c150d",
+          "bytes": 2129390,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.wenquanyi-micro-hei-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://wenq.org/wqy2/index.cgi?action=browse&id=Home&lang=en",
+      "description": "来源 · [WenQuanYi Project](https://wenq.org/wqy2/index.cgi?action=browse&id=Home&lang=en)\n\n许可证 · Apache-2.0 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wenquanyi-micro-hei/LICENSE.txt)",
+      "localizations": {
+        "ja": {
+          "description": "配布元 · [WenQuanYi Project](https://wenq.org/wqy2/index.cgi?action=browse&id=Home&lang=en)\n\nライセンス · Apache-2.0 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wenquanyi-micro-hei/LICENSE.txt)"
+        },
+        "ko": {
+          "description": "출처 · [WenQuanYi Project](https://wenq.org/wqy2/index.cgi?action=browse&id=Home&lang=en)\n\n라이선스 · Apache-2.0 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wenquanyi-micro-hei/LICENSE.txt)"
+        },
+        "en": {
+          "description": "Source · [WenQuanYi Project](https://wenq.org/wqy2/index.cgi?action=browse&id=Home&lang=en)\n\nLicense · Apache-2.0 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wenquanyi-micro-hei/LICENSE.txt)"
+        },
+        "zh-TW": {
+          "description": "來源 · [WenQuanYi Project](https://wenq.org/wqy2/index.cgi?action=browse&id=Home&lang=en)\n\n授權 · Apache-2.0 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/wenquanyi-micro-hei/LICENSE.txt)"
+        }
+      }
     }
-  ]
+  ],
+  "updatedAt": "2026-12-01T18:40:00.790766+00:00",
+  "readme": "## 从官网获取后手动导入\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)",
+  "localizations": {
+    "ja": {
+      "readme": "## 配布元から入手して手動で読み込む\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
+    },
+    "ko": {
+      "readme": "## 공식 사이트에서 받은 뒤 직접 가져오기\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
+    },
+    "en": {
+      "readme": "## Get from the publisher and import manually\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
+    },
+    "zh-TW": {
+      "readme": "## 從官網取得後手動匯入\n- [阿里巴巴普惠体 / Alibaba PuHuiTi](https://www.alibabafonts.com/)\n- [MiSans](https://hyperos.mi.com/font/download)\n- [鸿蒙黑体 / HarmonyOS Sans](https://developer.huawei.com/consumer/cn/doc/design-guides/font-0000001828772001/)\n- [贤二体 / Xian Er](https://www.hanyi.com.cn/productdetail.php?id=3102)"
+    }
+  }
 }

@@ -377,7 +377,10 @@
                       "const": "RESOURCE"
                     },
                     "apiVersion": {
-                      "minimum": 29
+                      "anyOf": [
+                        { "const": 1 },
+                        { "minimum": 29 }
+                      ]
                     },
                     "abis": {
                       "maxItems": 0

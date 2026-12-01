@@ -115,7 +115,12 @@ class CatalogTest(unittest.TestCase):
         release = item["releases"][-1]; release.update(format="RESOURCE", apiVersion=32, abis=[], permissions=[], permissionPurposes={})
         item["releases"] = [release]
         source = dict(schemaVersion=2, id="test.fonts", name="字体", kind="RESOURCES", packages=[item], assets=catalog.get("assets", {}))
-        validate(source)
+        for api_version in (1, 32):
+            release["apiVersion"] = api_version
+            validate(source)
+        release["apiVersion"] = 2
+        with self.assertRaises(Exception): validate(source)
+        release["apiVersion"] = 1
         release["format"] = "NATIVE"
         with self.assertRaises(Exception): validate(source)
 
