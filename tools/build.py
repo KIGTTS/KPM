@@ -90,6 +90,9 @@ def validate(catalog):
                 raise ValueError("Resource format and category must agree")
             if set(release.get("permissionPurposes", {})) - set(release.get("permissions", [])):
                 raise ValueError("Permission purposes must refer to declared permissions")
+            for purposes in release.get("permissionPurposeLocalizations", {}).values():
+                if set(purposes) - set(release.get("permissionPurposes", {})) or any(not purpose.strip() for purpose in purposes.values()):
+                    raise ValueError("Localized purposes must translate signed permission purposes")
             for mirror in release["mirrors"]:
                 https(mirror["url"])
             if release["format"] == "LUA" and "runtime.lua" not in release.get("dependencies", {}):
