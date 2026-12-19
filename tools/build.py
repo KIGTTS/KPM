@@ -148,6 +148,24 @@ def load_catalog(config, offline):
     return raw, catalog, saved
 
 
+def fetch_artwork(image):
+    # A broken CDN stream must never be appended to a retry or written to the cache.
+    url = image["url"]
+    for attempt in range(4):
+        try:
+            return fetch(url, image["bytes"])
+        except (requests.ConnectionError, requests.Timeout, requests.exceptions.ChunkedEncodingError,
+                requests.HTTPError) as error:
+            if isinstance(error, requests.HTTPError) and (
+                    error.response is None or error.response.status_code not in (429, 500, 502, 503, 504)):
+                raise
+            if attempt == 3:
+                raise
+            time.sleep(2 ** attempt)
+            if urlsplit(url).hostname in ("modelscope.cn", "www.modelscope.cn"):
+                url = fresh(image["url"])
+
+
 def build_artwork(catalog, output, cache, offline):
     art = {}; monochrome_art = []
     themed_icons = {value["icon"]["image"] for value in [catalog, *catalog["packages"]]
@@ -157,7 +175,7 @@ def build_artwork(catalog, output, cache, offline):
         data = target.read_bytes() if target.is_file() else b""
         if len(data) != image["bytes"] or hashlib.sha256(data).hexdigest() != image["sha256"]:
             if offline: raise FileNotFoundError("Artwork is not cached; run an online build first")
-            data = fetch(image["url"], image["bytes"])
+            data = fetch_artwork(image)
         if len(data) != image["bytes"] or hashlib.sha256(data).hexdigest() != image["sha256"]:
             raise ValueError("Artwork size/hash mismatch: " + asset_id)
         suffix = bitmap_suffix(data)
