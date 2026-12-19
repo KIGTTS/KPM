@@ -776,6 +776,38 @@
       "width": 128,
       "height": 128,
       "alt": "清松手寫體 4 · 永"
+    },
+    "ibm-plex-sans-sc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/ibm-plex-sans-sc.svg",
+      "sha256": "e37a22a4fc40be31978d5c8e77c7d7c1624fdd2cc226097cb6b7362693c80752",
+      "bytes": 5417,
+      "width": 880,
+      "height": 160,
+      "alt": "IBM Plex Sans SC字形预览"
+    },
+    "ibm-plex-sans-sc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/ibm-plex-sans-sc.svg",
+      "sha256": "3838493e28ecd36667e0f1af894a61e4c74c3912d9e6d4f6557b2777f12c0b61",
+      "bytes": 646,
+      "width": 128,
+      "height": 128,
+      "alt": "IBM Plex Sans SC · 简"
+    },
+    "ibm-plex-sans-tc": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/previews/ibm-plex-sans-tc.svg",
+      "sha256": "73639fd159d32e833cf487892e86594fecd849d23958d0a827d8e72af4b417d6",
+      "bytes": 5853,
+      "width": 880,
+      "height": 160,
+      "alt": "IBM Plex Sans TC字形预览"
+    },
+    "ibm-plex-sans-tc-icon": {
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/icons/ibm-plex-sans-tc.svg",
+      "sha256": "7a38ce5154af9543cef1c617fb93382ce45eaa6968a9ecd2623ee2487c487359",
+      "bytes": 1311,
+      "width": 128,
+      "height": 128,
+      "alt": "IBM Plex Sans TC · 繁"
     }
   },
   "packages": [
@@ -2529,9 +2561,171 @@
       }
     },
     {
+      "id": "fonts.ibm-plex-sans-sc",
+      "name": "IBM Plex Sans SC",
+      "summary": "简体中文 · 8 档字重 (100–700)",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "ibm-plex-sans-sc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "ibm-plex-sans-sc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.1",
+          "versionCode": 10001,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "84e544dd885ee92af36910eae6828eae33dc37c15bb6f62e3999ecaa5483c104",
+          "bytes": 42970259,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.ibm-plex-sans-sc-1.0.1.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "包含 8 档字重。"
+        },
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "697c3a8c4871cce007ee212a6f66c209abb577f1bb7005aa5ae7f2a3e3aea1f9",
+          "bytes": 5348501,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.ibm-plex-sans-sc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-sc",
+      "tags": [
+        "IBMPlexSansSC",
+        "简中"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "summary": "簡體中文 · 8 種字重 (100–700)",
+          "description": "支援簡體中文與英文混排。繁體中文請選 IBM Plex Sans TC。\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n舊版可下載 [全部字重](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansSC.zip?view=false)，解壓縮後在字型設定中一次匯入 8 個 TTF 檔案。\n\n來源 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-sc)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-sc/OFL.txt)"
+        },
+        "en": {
+          "summary": "Simplified Chinese · 8 weights (100–700)",
+          "description": "Use Simplified Chinese and English together. For Traditional Chinese, choose IBM Plex Sans TC.\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\nOn older versions, download [all weights](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansSC.zip?view=false), unzip and import all 8 TTF files together in Font settings.\n\nSource · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-sc)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-sc/OFL.txt)"
+        },
+        "ja": {
+          "summary": "簡体字中国語 · 8 ウェイト (100–700)",
+          "description": "簡体字と英字を混ぜて使えます。繁体字には IBM Plex Sans TC をお選びください。\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n旧版では[全ウェイト](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansSC.zip?view=false)を展開して、フォント設定から 8 個の TTF をまとめて読み込んでください。\n\n配布元 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-sc)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-sc/OFL.txt)"
+        },
+        "ko": {
+          "summary": "중국어 간체 · 굵기 8단계 (100–700)",
+          "description": "중국어 간체와 영어를 함께 쓸 수 있습니다. 번체는 IBM Plex Sans TC를 선택하세요.\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n이전 버전에서는 [전체 굵기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansSC.zip?view=false)를 내려받아 압축을 풀고 글꼴 설정에서 TTF 파일 8개를 한 번에 가져오세요.\n\n출처 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-sc)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-sc/OFL.txt)"
+        }
+      },
+      "description": "中英文可以混排。繁体中文可选 IBM Plex Sans TC。\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n旧版可下载 [全部字重](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansSC.zip?view=false)，解压后在字体设置中一次选中 8 个 TTF 文件导入。\n\n来源 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-sc)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-sc/OFL.txt)"
+    },
+    {
+      "id": "fonts.ibm-plex-sans-tc",
+      "name": "IBM Plex Sans TC",
+      "summary": "繁体中文 · 8 档字重 (100–700)",
+      "resourceType": "FONT",
+      "category": "外观",
+      "license": "SIL OFL 1.1",
+      "icon": {
+        "image": "ibm-plex-sans-tc-icon",
+        "monochrome": true
+      },
+      "thumbnails": [
+        "ibm-plex-sans-tc"
+      ],
+      "releases": [
+        {
+          "version": "1.0.1",
+          "versionCode": 10001,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "74b14f9f8998b56a58d5c2df347f9ca861ea3abd7464680d558fa72fdc01ce5a",
+          "bytes": 28667795,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.ibm-plex-sans-tc-1.0.1.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "包含 8 档字重。"
+        },
+        {
+          "version": "1.0.0",
+          "versionCode": 10000,
+          "format": "RESOURCE",
+          "apiVersion": 1,
+          "minSdk": 26,
+          "sha256": "3b58b004315b4e2d8ff82824e0ba8f94614a4ba5683c6ba3811987bb55f8e92a",
+          "bytes": 3566584,
+          "dependencies": {},
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "魔搭",
+              "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/kpm/fonts.ibm-plex-sans-tc-1.0.0.kigresource"
+            }
+          ],
+          "permissions": [],
+          "permissionPurposes": {},
+          "notes": "添加后可在外观的字体列表中选择。"
+        }
+      ],
+      "homepage": "https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-tc",
+      "tags": [
+        "IBMPlexSansTC",
+        "繁中"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "summary": "繁體中文 · 8 種字重 (100–700)",
+          "description": "支援繁體中文與英文混排。簡體中文請選 IBM Plex Sans SC。\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n舊版可下載 [全部字重](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansTC.zip?view=false)，解壓縮後在字型設定中一次匯入 8 個 TTF 檔案。\n\n來源 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-tc)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-tc/OFL.txt)"
+        },
+        "en": {
+          "summary": "Traditional Chinese · 8 weights (100–700)",
+          "description": "Use Traditional Chinese and English together. For Simplified Chinese, choose IBM Plex Sans SC.\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\nOn older versions, download [all weights](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansTC.zip?view=false), unzip and import all 8 TTF files together in Font settings.\n\nSource · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-tc)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-tc/OFL.txt)"
+        },
+        "ja": {
+          "summary": "繁体字中国語 · 8 ウェイト (100–700)",
+          "description": "繁体字と英字を混ぜて使えます。簡体字には IBM Plex Sans SC をお選びください。\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n旧版では[全ウェイト](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansTC.zip?view=false)を展開して、フォント設定から 8 個の TTF をまとめて読み込んでください。\n\n配布元 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-tc)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-tc/OFL.txt)"
+        },
+        "ko": {
+          "summary": "중국어 번체 · 굵기 8단계 (100–700)",
+          "description": "중국어 번체와 영어를 함께 쓸 수 있습니다. 간체는 IBM Plex Sans SC를 선택하세요.\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n이전 버전에서는 [전체 굵기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansTC.zip?view=false)를 내려받아 압축을 풀고 글꼴 설정에서 TTF 파일 8개를 한 번에 가져오세요.\n\n출처 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-tc)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-tc/OFL.txt)"
+        }
+      },
+      "description": "中英文可以混排。简体中文请选择 IBM Plex Sans SC。\n\n100 · 200 · 300 · 400 · 450 · 500 · 600 · 700\n\n旧版可下载 [全部字重](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/families/IBMPlexSansTC.zip?view=false)，解压后在字体设置中一次选中 8 个 TTF 文件导入。\n\n来源 · [IBM Plex](https://github.com/IBM/plex/tree/ba3013d72a8419a22c758cc51c44e04ac7ea565b/packages/plex-sans-tc)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans-tc/OFL.txt)"
+    },
+    {
       "id": "fonts.ibm-plex-sans",
       "name": "IBM Plex Sans",
-      "summary": "KIGTTS · Aa 0123 · 可变字重 100–700",
+      "summary": "西文 · 可变字重 100–700",
       "resourceType": "FONT",
       "category": "外观",
       "license": "SIL OFL 1.1",
@@ -2565,21 +2759,28 @@
         }
       ],
       "homepage": "https://github.com/IBM/plex",
-      "description": "来源 · [IBM Plex](https://github.com/IBM/plex)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)",
+      "description": "此版不含汉字。简体中文请选择 IBM Plex Sans SC，繁体中文请选择 IBM Plex Sans TC。\n\n来源 · [IBM Plex](https://github.com/IBM/plex)\n\n许可证 · SIL OFL 1.1 · [查看许可原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)",
       "localizations": {
         "ja": {
-          "description": "配布元 · [IBM Plex](https://github.com/IBM/plex)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+          "description": "このフォントには漢字が含まれていません。簡体字には IBM Plex Sans SC、繁体字には IBM Plex Sans TC をお選びください。\n\n配布元 · [IBM Plex](https://github.com/IBM/plex)\n\nライセンス · SIL OFL 1.1 · [ライセンスの原文を読む](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)",
+          "summary": "欧文 · 可変ウェイト 100–700"
         },
         "ko": {
-          "description": "출처 · [IBM Plex](https://github.com/IBM/plex)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+          "description": "이 글꼴에는 한자가 없습니다. 중국어 간체는 IBM Plex Sans SC, 번체는 IBM Plex Sans TC를 선택하세요.\n\n출처 · [IBM Plex](https://github.com/IBM/plex)\n\n라이선스 · SIL OFL 1.1 · [라이선스 원문 보기](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)",
+          "summary": "라틴 문자 · 가변 굵기 100–700"
         },
         "en": {
-          "description": "Source · [IBM Plex](https://github.com/IBM/plex)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+          "description": "This version has no Chinese characters. Choose IBM Plex Sans SC for Simplified Chinese or IBM Plex Sans TC for Traditional Chinese.\n\nSource · [IBM Plex](https://github.com/IBM/plex)\n\nLicense · SIL OFL 1.1 · [Read the license](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)",
+          "summary": "Latin · Variable weight 100–700"
         },
         "zh-TW": {
-          "description": "來源 · [IBM Plex](https://github.com/IBM/plex)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)"
+          "description": "此版本不含漢字。繁體中文請選 IBM Plex Sans TC，簡體中文請選 IBM Plex Sans SC。\n\n來源 · [IBM Plex](https://github.com/IBM/plex)\n\n授權 · SIL OFL 1.1 · [查看授權原文](https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Fonts/resolve/master/fonts/ibm-plex-sans/OFL.txt)",
+          "summary": "西文 · 可變字重 100–700"
         }
-      }
+      },
+      "tags": [
+        "IBMPlexSans"
+      ]
     },
     {
       "id": "fonts.source-han-sans-tw",
@@ -3324,6 +3525,6 @@
       }
     }
   ],
-  "updatedAt": "2026-12-01T19:18:40.339284+00:00",
+  "updatedAt": "2026-12-19T22:42:30.364567+00:00",
   "localizations": {}
 }

@@ -648,7 +648,7 @@
     }
   },
   "readme": "## KPM 官方插件源\n\n在这里浏览语音、AI与创作工具，按自己的需要丰富KIGTTS。\n\n- 找到适合日常交流的朗读和聆听工具。\n- 让AI协助整理内容与动手创作。\n- 使用插件编辑器制作并分享自己的小工具。",
-  "updatedAt": "2026-12-19T12:09:32.324413+00:00",
+  "updatedAt": "2026-12-19T22:29:38.270451+00:00",
   "packages": [
     {
       "id": "backup.kigusay",
@@ -2677,11 +2677,67 @@
       "icon": {
         "symbol": "graphic_eq"
       },
-      "description": "## 流式语音识别\n\n边说边显示字幕。打开「识别语言」，可选自动识别、普通话、粤语、英语、日语或韩语。模型随插件安装，离线也能用。升级会保留已选的自定义识别包。",
+      "description": "## 流式语音识别\n\n边说边显示字幕，停顿后确认整句。内置 SenseVoiceSmall，离线可用。在「流式识别设置 → 识别语言」选择自动识别、普通话、粤语、英语、日语或韩语。\n\n原来使用自定义识别包的会切换到自动识别，旧文件会保留。",
       "tags": [
         "语音识别"
       ],
       "releases": [
+        {
+          "version": "1.0.2",
+          "versionCode": 10002,
+          "format": "NATIVE",
+          "sha256": "9df3201285064ab5d6dfca3f92417fff8e75c5e26ec45202be8f4cd810740612",
+          "bytes": 214321819,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.streaming-asr-1.0.2.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-streaming-asr/releases/download/v1.0.2/engine.streaming-asr-1.0.2.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "notes": "普通话也改用内置多语言模型。移除轻量中文模型和识别包管理，保留语言选择和推理线程设置。",
+          "dependencies": {
+            "service.speech-recognition": "^1.0.0"
+          },
+          "permissions": [
+            "asr-batch",
+            "asr-incremental"
+          ],
+          "permissionPurposes": {
+            "asr-batch": "在设备上将录音转为文字。",
+            "asr-incremental": "在你说话时持续识别录音，实时更新字幕。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "asr-batch": "Transcribe recordings on your device.",
+              "asr-incremental": "Recognize speech continuously as you speak and update captions in real time."
+            },
+            "ja": {
+              "asr-batch": "端末上で録音を文字に起こします。",
+              "asr-incremental": "話している間、音声を継続して認識し、字幕をリアルタイムで更新します。"
+            },
+            "ko": {
+              "asr-batch": "기기에서 녹음을 텍스트로 변환합니다.",
+              "asr-incremental": "말하는 동안 음성을 계속 인식해 자막을 실시간으로 업데이트합니다."
+            },
+            "zh-TW": {
+              "asr-batch": "在裝置上將錄音轉成文字。",
+              "asr-incremental": "在你說話時持續辨識錄音，即時更新字幕。"
+            }
+          }
+        },
         {
           "version": "1.0.1",
           "versionCode": 10001,
@@ -3162,7 +3218,7 @@
             "preview-engine.streaming-asr-preview-light",
             "preview-engine.streaming-asr-preview-dark"
           ],
-          "description": "Choose Auto-detect, Mandarin, Cantonese, English, Japanese or Korean under Recognition language. Both models work offline and are included in the plugin. Updates keep your selected custom pack.",
+          "description": "Get live captions offline with the built-in SenseVoiceSmall model. Choose Auto-detect, Mandarin, Cantonese, English, Japanese or Korean in recognition settings. Previous custom packs are no longer used. Their files stay on your device and recognition switches to Auto-detect.",
           "tags": [
             "Speech recognition"
           ],
@@ -3177,7 +3233,8 @@
             "0.8.8": "Localized the built-in model name, recognition pack management and errors. The built-in model and vocabulary are still included.",
             "0.8.9": "The built-in model name follows the selected language throughout its details page.",
             "1.0.0": "Added Traditional Chinese screens and localized permission explanations.",
-            "1.0.1": "Added automatic language detection and a choice of Mandarin, Cantonese, English, Japanese or Korean. No extra downloads required."
+            "1.0.1": "Added automatic language detection and a choice of Mandarin, Cantonese, English, Japanese or Korean. No extra downloads required.",
+            "1.0.2": "Mandarin now uses the same multilingual model. Removed the lightweight Chinese model and pack manager. Language and thread settings remain available."
           }
         },
         "ko": {
@@ -3188,7 +3245,7 @@
             "preview-engine.streaming-asr-preview-light",
             "preview-engine.streaming-asr-preview-dark"
           ],
-          "description": "인식 언어에서 자동 감지, 표준 중국어, 광둥어, 영어, 일본어, 한국어 중 하나를 선택하세요. 모델이 내장되어 오프라인에서도 사용할 수 있습니다. 업데이트해도 직접 선택한 인식 팩은 유지됩니다.",
+          "description": "내장 SenseVoiceSmall로 오프라인에서 실시간 자막을 표시합니다. 인식 언어에서 자동 감지, 표준 중국어, 광둥어, 영어, 일본어, 한국어를 선택할 수 있습니다. 사용자 지정 팩을 사용했다면 자동 감지로 전환되며 기존 파일은 그대로 남습니다.",
           "tags": [
             "음성 인식"
           ],
@@ -3203,13 +3260,14 @@
             "0.8.8": "내장 모델 이름과 인식 팩 관리, 오류 안내를 현지화했습니다. 내장 모델과 어휘 파일도 함께 설치됩니다.",
             "0.8.9": "내장 모델 상세 페이지 전체에 선택한 언어로 모델 이름을 표시합니다.",
             "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다.",
-            "1.0.1": "언어 자동 감지와 표준 중국어, 광둥어, 영어, 일본어, 한국어 선택 기능을 추가했습니다. 모델을 따로 다운로드할 필요가 없습니다."
+            "1.0.1": "언어 자동 감지와 표준 중국어, 광둥어, 영어, 일본어, 한국어 선택 기능을 추가했습니다. 모델을 따로 다운로드할 필요가 없습니다.",
+            "1.0.2": "표준 중국어도 내장 다국어 모델을 사용합니다. 경량 중국어 모델과 팩 관리를 제거했으며 언어와 추론 스레드 수는 계속 설정할 수 있습니다."
           }
         },
         "ja": {
           "name": "ストリーミング音声認識",
           "summary": "5言語のオフライン字幕に対応",
-          "description": "「認識言語」で自動判別、中国語（標準語）、広東語、英語、日本語、韓国語から選べます。モデルは内蔵されているのでオフラインでも使えます。更新後も選択中のカスタム認識パックは維持されます。",
+          "description": "内蔵の SenseVoiceSmall でオフラインでも字幕を表示できます。認識言語は自動判別、中国語（標準語）、広東語、英語、日本語、韓国語から選べます。カスタムパックを使用していた場合は自動判別に切り替わり、ファイルは残ります。",
           "tags": [
             "音声認識"
           ],
@@ -3224,19 +3282,21 @@
             "0.8.8": "内蔵モデル名、認識パックの管理とエラーを翻訳しました。内蔵モデルと語彙ファイルも引き続き同梱されています。",
             "0.8.9": "内蔵モデルの詳細ページ全体で、選択した言語のモデル名を表示します。",
             "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。",
-            "1.0.1": "自動判別と5言語の切り替えに対応しました。モデルの追加ダウンロードは不要です。"
+            "1.0.1": "自動判別と5言語の切り替えに対応しました。モデルの追加ダウンロードは不要です。",
+            "1.0.2": "標準中国語も多言語モデルに統一しました。軽量中国語モデルとパック管理を削除し、言語と推論スレッド数の設定は残しました。"
           }
         },
         "zh-TW": {
           "name": "串流語音辨識",
           "summary": "離線辨識國語、粵語、英語、日語和韓語",
-          "description": "## 串流語音辨識\n\n一邊說話一邊顯示字幕。在「辨識語言」中可選自動辨識、國語、粵語、英語、日語或韓語。模型隨外掛安裝，離線也能使用。更新會保留已選的自訂辨識套件。",
+          "description": "內建 SenseVoiceSmall，離線也能用。邊說邊顯示字幕，停頓後確認整句。在「串流辨識設定 → 辨識語言」選擇自動辨識、國語、粵語、英語、日語或韓語。原先使用自訂辨識套件的會切換為自動辨識，舊檔案會保留。",
           "tags": [
             "語音辨識"
           ],
           "releaseNotes": {
             "1.0.0": "新增繁體中文介面與多語系權限說明。",
-            "1.0.1": "新增自動辨識與語言切換，支援國語、粵語、英語、日語及韓語。模型已內建，無須另外下載。"
+            "1.0.1": "新增自動辨識與語言切換，支援國語、粵語、英語、日語及韓語。模型已內建，無須另外下載。",
+            "1.0.2": "國語也改用內建多語言模型。移除輕量中文模型與辨識套件管理，保留語言選擇和推理執行緒設定。"
           }
         }
       },
