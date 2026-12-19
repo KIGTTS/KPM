@@ -105,9 +105,9 @@
       "height": 2556
     },
     "preview-engine.streaming-asr-cover": {
-      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/artwork/engine.streaming-asr-cover-a2f81d6ab6d0.svg?view=false",
-      "sha256": "a2f81d6ab6d03f2a175588174ae7bacf1c172585b3804f04893e48c13d6cfb01",
-      "bytes": 132389,
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/artwork/engine.streaming-asr-cover-bc01aea29675.svg?view=false",
+      "sha256": "bc01aea29675925d6812f0453049c0d7bd002e60f7e99bc52e807b597ed99bfe",
+      "bytes": 139734,
       "alt": "流式语音识别",
       "width": 900,
       "height": 1600
@@ -495,17 +495,17 @@
       "height": 1600
     },
     "preview-engine.streaming-asr-cover-en": {
-      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/artwork/engine.streaming-asr-cover-en-86716ea6ffb1.svg?view=false",
-      "sha256": "86716ea6ffb16835ecba1f80b48eb684c2e1062acbc85e3bea9c5f2c53f878d1",
-      "bytes": 128513,
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/artwork/engine.streaming-asr-cover-en-530e28562f15.svg?view=false",
+      "sha256": "530e28562f1511ba9bafe65371a40916e5450ac49bd12c4cff12ce71f1d9a16c",
+      "bytes": 118824,
       "alt": "Streaming speech recognition",
       "width": 900,
       "height": 1600
     },
     "preview-engine.streaming-asr-cover-ko": {
-      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/artwork/engine.streaming-asr-cover-ko-2ea964923418.svg?view=false",
-      "sha256": "2ea96492341866eb8e256bd55c0bd520ecf29158be410490f72280d7d25d276a",
-      "bytes": 102960,
+      "url": "https://modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/artwork/engine.streaming-asr-cover-ko-5a2657b6a662.svg?view=false",
+      "sha256": "5a2657b6a662e6173249efaf199601f4b0e4d7e0244b17b531cfefe8d4aefc0f",
+      "bytes": 104918,
       "alt": "스트리밍 음성 인식",
       "width": 900,
       "height": 1600
@@ -648,7 +648,7 @@
     }
   },
   "readme": "## KPM 官方插件源\n\n在这里浏览语音、AI与创作工具，按自己的需要丰富KIGTTS。\n\n- 找到适合日常交流的朗读和聆听工具。\n- 让AI协助整理内容与动手创作。\n- 使用插件编辑器制作并分享自己的小工具。",
-  "updatedAt": "2026-12-01T09:59:45.966819+00:00",
+  "updatedAt": "2026-12-19T12:09:32.324413+00:00",
   "packages": [
     {
       "id": "backup.kigusay",
@@ -2670,18 +2670,86 @@
     {
       "id": "engine.streaming-asr",
       "name": "流式语音识别",
-      "summary": "内置中文轻量模型，安装后即可离线流式识别",
+      "summary": "离线识别普通话、粤语、英语、日语和韩语",
       "category": "语音识别",
       "license": "MIT",
       "homepage": "https://github.com/KIGTTS/plugin-streaming-asr",
       "icon": {
         "symbol": "graphic_eq"
       },
-      "description": "## 流式语音识别\n\n边说边显示字幕。内置中文轻量模型，无需额外下载，可离线使用。更新时保留原先选中的模型；英文和中英双语可按需添加。",
+      "description": "## 流式语音识别\n\n边说边显示字幕。打开「识别语言」，可选自动识别、普通话、粤语、英语、日语或韩语。模型随插件安装，离线也能用。升级会保留已选的自定义识别包。",
       "tags": [
         "语音识别"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "versionCode": 10001,
+          "format": "NATIVE",
+          "sha256": "9ec63ec2e9aa1134c97fe9eafbee5f3be8fa2f73a077fa1062efefecd8af70cb",
+          "bytes": 236334819,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.streaming-asr-1.0.1.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-streaming-asr/releases/download/v1.0.1/engine.streaming-asr-1.0.1.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "notes": "新增自动识别和语言切换，支持普通话、粤语、英语、日语和韩语。模型已内置，无需另行下载。",
+          "dependencies": {
+            "service.speech-recognition": "^1.0.0"
+          },
+          "permissions": [
+            "asr-batch",
+            "asr-incremental",
+            "network",
+            "resources"
+          ],
+          "permissionPurposes": {
+            "asr-batch": "使用内置或自行导入的模型，在设备上将录音转为文字。",
+            "asr-incremental": "在你说话时持续识别录音，实时更新字幕。",
+            "network": "从你填写的下载地址获取流式识别包。",
+            "resources": "导入和管理流式识别模型及词表。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "asr-batch": "Transcribe recordings on your device with a built-in or imported model.",
+              "asr-incremental": "Recognize speech continuously as you speak and update captions in real time.",
+              "network": "Download streaming recognition packs from the URL you enter.",
+              "resources": "Import and manage streaming recognition models and vocabulary lists."
+            },
+            "ja": {
+              "asr-batch": "内蔵モデルまたは自分でインポートしたモデルで、録音を端末上で文字に変換します。",
+              "asr-incremental": "話している間、音声を継続して認識し、字幕をリアルタイムで更新します。",
+              "network": "入力したダウンロード先からストリーミング認識パックを取得します。",
+              "resources": "ストリーミング認識のモデルと語彙リストをインポート、管理します。"
+            },
+            "ko": {
+              "asr-batch": "내장 모델이나 직접 가져온 모델로 녹음을 기기에서 텍스트로 변환합니다.",
+              "asr-incremental": "말하는 동안 음성을 계속 인식해 자막을 실시간으로 업데이트합니다.",
+              "network": "입력한 다운로드 주소에서 스트리밍 인식 팩을 받습니다.",
+              "resources": "스트리밍 인식 모델과 어휘 목록을 가져오고 관리합니다."
+            },
+            "zh-TW": {
+              "asr-batch": "使用內建或自行匯入的模型，在裝置上將錄音轉成文字。",
+              "asr-incremental": "在你說話時持續辨識錄音，即時更新字幕。",
+              "network": "從你填寫的下載網址取得串流辨識套件。",
+              "resources": "匯入和管理串流辨識模型與詞彙表。"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "versionCode": 10000,
@@ -3088,13 +3156,13 @@
       "localizations": {
         "en": {
           "name": "Streaming speech recognition",
-          "summary": "Get offline streaming recognition with a bundled lightweight Chinese model",
+          "summary": "Offline captions in five languages",
           "thumbnails": [
             "preview-engine.streaming-asr-cover-en",
             "preview-engine.streaming-asr-preview-light",
             "preview-engine.streaming-asr-preview-dark"
           ],
-          "description": "See captions while you speak. The lightweight Chinese model is included and runs offline. Updates keep your selected model, and you can add English or bilingual Chinese–English models.",
+          "description": "Choose Auto-detect, Mandarin, Cantonese, English, Japanese or Korean under Recognition language. Both models work offline and are included in the plugin. Updates keep your selected custom pack.",
           "tags": [
             "Speech recognition"
           ],
@@ -3108,18 +3176,19 @@
             "0.8.0": "No release notes are available.",
             "0.8.8": "Localized the built-in model name, recognition pack management and errors. The built-in model and vocabulary are still included.",
             "0.8.9": "The built-in model name follows the selected language throughout its details page.",
-            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations.",
+            "1.0.1": "Added automatic language detection and a choice of Mandarin, Cantonese, English, Japanese or Korean. No extra downloads required."
           }
         },
         "ko": {
           "name": "실시간 음성 인식",
-          "summary": "내장 경량 중국어 모델로 오프라인에서 음성을 실시간 인식하세요",
+          "summary": "오프라인 자막, 다섯 가지 언어 지원",
           "thumbnails": [
             "preview-engine.streaming-asr-cover-ko",
             "preview-engine.streaming-asr-preview-light",
             "preview-engine.streaming-asr-preview-dark"
           ],
-          "description": "말하는 동안 자막을 볼 수 있습니다. 경량 중국어 모델이 기본으로 포함되어 오프라인에서 작동합니다. 업데이트 후에도 선택한 모델이 유지되며 영어 또는 중국어·영어 이중 언어 모델을 추가할 수 있습니다.",
+          "description": "인식 언어에서 자동 감지, 표준 중국어, 광둥어, 영어, 일본어, 한국어 중 하나를 선택하세요. 모델이 내장되어 오프라인에서도 사용할 수 있습니다. 업데이트해도 직접 선택한 인식 팩은 유지됩니다.",
           "tags": [
             "음성 인식"
           ],
@@ -3133,13 +3202,14 @@
             "0.8.0": "업데이트 안내가 없습니다.",
             "0.8.8": "내장 모델 이름과 인식 팩 관리, 오류 안내를 현지화했습니다. 내장 모델과 어휘 파일도 함께 설치됩니다.",
             "0.8.9": "내장 모델 상세 페이지 전체에 선택한 언어로 모델 이름을 표시합니다.",
-            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다.",
+            "1.0.1": "언어 자동 감지와 표준 중국어, 광둥어, 영어, 일본어, 한국어 선택 기능을 추가했습니다. 모델을 따로 다운로드할 필요가 없습니다."
           }
         },
         "ja": {
           "name": "ストリーミング音声認識",
-          "summary": "軽量中国語モデルを内蔵し、オフラインで逐次認識",
-          "description": "話している最中から字幕を表示できます。軽量の中国語モデルを同梱しているので、オフラインで使用できます。更新しても選択済みのモデルは維持され、英語や中英バイリンガルモデルも追加できます。",
+          "summary": "5言語のオフライン字幕に対応",
+          "description": "「認識言語」で自動判別、中国語（標準語）、広東語、英語、日本語、韓国語から選べます。モデルは内蔵されているのでオフラインでも使えます。更新後も選択中のカスタム認識パックは維持されます。",
           "tags": [
             "音声認識"
           ],
@@ -3153,18 +3223,20 @@
             "0.8.0": "更新情報はありません。",
             "0.8.8": "内蔵モデル名、認識パックの管理とエラーを翻訳しました。内蔵モデルと語彙ファイルも引き続き同梱されています。",
             "0.8.9": "内蔵モデルの詳細ページ全体で、選択した言語のモデル名を表示します。",
-            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。",
+            "1.0.1": "自動判別と5言語の切り替えに対応しました。モデルの追加ダウンロードは不要です。"
           }
         },
         "zh-TW": {
           "name": "串流語音辨識",
-          "summary": "內建輕量中文模型，裝好就能離線辨識語音。",
-          "description": "## 串流語音辨識\n\n邊說邊顯示字幕。內建輕量中文模型，無須另外下載，可離線使用。更新時會保留原本選用的模型。英文和中英雙語模型也能視需要新增。",
+          "summary": "離線辨識國語、粵語、英語、日語和韓語",
+          "description": "## 串流語音辨識\n\n一邊說話一邊顯示字幕。在「辨識語言」中可選自動辨識、國語、粵語、英語、日語或韓語。模型隨外掛安裝，離線也能使用。更新會保留已選的自訂辨識套件。",
           "tags": [
             "語音辨識"
           ],
           "releaseNotes": {
-            "1.0.0": "新增繁體中文介面與多語系權限說明。"
+            "1.0.0": "新增繁體中文介面與多語系權限說明。",
+            "1.0.1": "新增自動辨識與語言切換，支援國語、粵語、英語、日語及韓語。模型已內建，無須另外下載。"
           }
         }
       },

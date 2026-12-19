@@ -7,6 +7,7 @@ import unittest
 from unittest.mock import patch
 from tempfile import TemporaryDirectory
 import requests
+from jsonschema import ValidationError
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
 from build import validate, https, bitmap_suffix, build, ROOT
 from build_fixture import cached_source
@@ -80,6 +81,15 @@ class CatalogTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "incompatible category"):
             validate(value)
 
+    def test_plugins_require_a_publisher(self):
+        source = json.loads((ROOT / "examples/official-catalog.json").read_text(encoding="utf-8"))
+        release = source["packages"][0]["releases"][0]
+        del release["expectedPublisher"]
+        for kind in ("NATIVE", "LUA"):
+            release["format"] = kind
+            with self.assertRaisesRegex(ValidationError, "expectedPublisher"):
+                validate(source)
+
     def test_resource_source_requires_data_format_and_explicit_kind(self):
         catalog = json.loads((ROOT / "examples/official-catalog.json").read_text(encoding="utf-8"))
         item = copy.deepcopy(catalog["packages"][0]); item["resourceType"] = "FRAME"
@@ -90,6 +100,12 @@ class CatalogTest(unittest.TestCase):
         # Retain registered artwork used by the chosen fixture.
         source["assets"] = catalog.get("assets", {})
         validate(source)
+        release.pop("expectedPublisher", None)
+        validate(source)
+        release["expectedPublisher"] = "broken"
+        with self.assertRaises(ValidationError):
+            validate(source)
+        del release["expectedPublisher"]
         source["schemaVersion"] = 1
         with self.assertRaises(Exception): validate(source)
         source["schemaVersion"] = 2; release["format"] = "NATIVE"

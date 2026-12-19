@@ -430,9 +430,10 @@
         "format",
         "sha256",
         "bytes",
-        "expectedPublisher",
         "mirrors"
       ],
+      "if": { "properties": { "format": { "enum": ["LUA", "NATIVE"] } } },
+      "then": { "required": ["expectedPublisher"] },
       "properties": {
         "version": {
           "$ref": "#/$defs/semver"
@@ -462,7 +463,7 @@
         },
         "expectedPublisher": {
           "$ref": "#/$defs/hash",
-          "description": "SHA-256 of signature/public.der (DER SubjectPublicKeyInfo RSA key), not a publisher name or certificate text."
+          "description": "SHA-256 of signature/public.der (DER SubjectPublicKeyInfo RSA key). Required for plugins and omitted for unsigned resources."
         },
         "apiVersion": {
           "type": "integer",
