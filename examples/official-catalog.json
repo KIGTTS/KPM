@@ -648,7 +648,7 @@
     }
   },
   "readme": "## KPM 官方插件源\n\n在这里浏览语音、AI与创作工具，按自己的需要丰富KIGTTS。\n\n- 找到适合日常交流的朗读和聆听工具。\n- 让AI协助整理内容与动手创作。\n- 使用插件编辑器制作并分享自己的小工具。",
-  "updatedAt": "2026-12-19T22:29:38.270451+00:00",
+  "updatedAt": "2026-12-20T13:34:58.702294+00:00",
   "packages": [
     {
       "id": "backup.kigusay",
@@ -2302,11 +2302,79 @@
       "icon": {
         "symbol": "mic"
       },
-      "description": "## SenseVoice 语音识别\n\n为语音识别服务提供另一种识别方式，将语音转换为文字，方便交流与阅读。",
+      "description": "## SenseVoice 语音识别\n\n说完一句，显示一句字幕。首次使用请在引擎设置中点「下载识别模型」。下载完成后可离线识别普通话、粤语、英语、日语和韩语。",
       "tags": [
         "语音识别"
       ],
       "releases": [
+        {
+          "version": "1.0.1",
+          "versionCode": 10001,
+          "format": "NATIVE",
+          "sha256": "56138532d55d5e30af35d5ff4710d006d7866f3b0129862ab8c52fe93e326ee1",
+          "bytes": 58426153,
+          "expectedPublisher": "b5927c76c21539ef99352707c215b3ce48f3fed937a6f995d39a3c677a052ab5",
+          "mirrors": [
+            {
+              "name": "ModelScope",
+              "url": "https://www.modelscope.cn/datasets/LHTSTUDIO/KIGTTS-Official-Plugins/resolve/master/engine.sensevoice-1.0.1.kigplugin?view=false"
+            },
+            {
+              "name": "GitHub Releases",
+              "url": "https://github.com/KIGTTS/plugin-sensevoice-asr/releases/download/v1.0.1/engine.sensevoice-1.0.1.kigplugin"
+            }
+          ],
+          "apiVersion": 1,
+          "minSdk": 26,
+          "abis": [
+            "arm64-v8a",
+            "armeabi-v7a",
+            "x86",
+            "x86_64"
+          ],
+          "notes": "在设置里点「下载识别模型」，即可从魔搭下载并使用官方最新的 SenseVoiceSmall 模型。仍可导入本地模型。",
+          "dependencies": {
+            "service.speech-recognition": "^1.0.0"
+          },
+          "permissions": [
+            "asr-batch",
+            "asr-segmented",
+            "network",
+            "resources"
+          ],
+          "permissionPurposes": {
+            "asr-batch": "使用已导入的 SenseVoice 模型，在设备上将整段录音转为文字。",
+            "asr-segmented": "在连续聆听时分段识别录音，逐句显示字幕。",
+            "network": "从魔搭下载官方 SenseVoice 模型，或从你填写的网址下载模型 ZIP。",
+            "resources": "导入和管理 SenseVoice 模型及词表。"
+          },
+          "permissionPurposeLocalizations": {
+            "en": {
+              "asr-batch": "Transcribe complete recordings on your device with an imported SenseVoice model.",
+              "asr-segmented": "During continuous listening, recognize the recording in segments and show captions sentence by sentence.",
+              "network": "Download the official SenseVoice model from ModelScope or a model ZIP from a URL you enter.",
+              "resources": "Import and manage SenseVoice models and vocabulary lists."
+            },
+            "ja": {
+              "asr-batch": "インポートした SenseVoice モデルで、録音全体を端末上で文字に変換します。",
+              "asr-segmented": "連続聞き取り中に録音を区切って認識し、字幕を一文ずつ表示します。",
+              "network": "ModelScope から公式 SenseVoice モデルを取得するか、入力した URL からモデルの ZIP をダウンロードします。",
+              "resources": "SenseVoice のモデルと語彙リストをインポート、管理します。"
+            },
+            "ko": {
+              "asr-batch": "가져온 SenseVoice 모델로 녹음 전체를 기기에서 텍스트로 변환합니다.",
+              "asr-segmented": "연속 듣기 중에 녹음을 구간별로 인식하고 자막을 문장 단위로 표시합니다.",
+              "network": "ModelScope에서 공식 SenseVoice 모델을 다운로드하거나 입력한 URL에서 모델 ZIP을 다운로드합니다.",
+              "resources": "SenseVoice 모델과 어휘 목록을 가져오고 관리합니다."
+            },
+            "zh-TW": {
+              "asr-batch": "使用已匯入的 SenseVoice 模型，在裝置上將完整錄音轉成文字。",
+              "asr-segmented": "持續聆聽時分段辨識錄音，逐句顯示字幕。",
+              "network": "從魔搭下載官方 SenseVoice 模型，或從你輸入的網址下載模型 ZIP。",
+              "resources": "匯入和管理 SenseVoice 模型與詞彙表。"
+            }
+          }
+        },
         {
           "version": "1.0.0",
           "versionCode": 10000,
@@ -2600,7 +2668,7 @@
             "preview-engine.sensevoice-preview-light",
             "preview-engine.sensevoice-preview-dark"
           ],
-          "description": "Use the SenseVoice engine to transcribe speech for captions and text entry.",
+          "description": "Get captions after each sentence. Download the model in engine settings to recognize Mandarin, Cantonese, English, Japanese and Korean offline.",
           "tags": [
             "Speech recognition"
           ],
@@ -2611,7 +2679,8 @@
             "0.8.1": "Simplified recognition and resource settings and clarified how recording and continuous listening work.",
             "0.8.0": "No release notes are available.",
             "0.8.5": "Localized recognition language, model management, diagnostics and errors in four languages.",
-            "1.0.0": "Added Traditional Chinese screens and localized permission explanations."
+            "1.0.0": "Added Traditional Chinese screens and localized permission explanations.",
+            "1.0.1": "Download the latest official SenseVoiceSmall model directly from ModelScope in settings. You can still import your own model."
           }
         },
         "ko": {
@@ -2622,7 +2691,7 @@
             "preview-engine.sensevoice-preview-light",
             "preview-engine.sensevoice-preview-dark"
           ],
-          "description": "SenseVoice 엔진으로 음성을 인식하여 자막으로 표시하거나 텍스트를 입력할 수 있습니다.",
+          "description": "한 문장을 말할 때마다 자막을 표시합니다. 엔진 설정에서 모델을 다운로드하면 표준 중국어, 광둥어, 영어, 일본어, 한국어를 오프라인에서 인식할 수 있습니다.",
           "tags": [
             "음성 인식"
           ],
@@ -2633,13 +2702,14 @@
             "0.8.1": "인식 및 리소스 설정을 단순화하고 녹음과 연속 듣기 안내를 개선했습니다.",
             "0.8.0": "업데이트 안내가 없습니다.",
             "0.8.5": "인식 언어, 모델 관리, 진단 및 오류 안내를 네 가지 언어로 지원합니다.",
-            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다."
+            "1.0.0": "번체 중국어 화면과 다국어 권한 설명을 추가했습니다.",
+            "1.0.1": "설정에서 ModelScope의 최신 공식 SenseVoiceSmall 모델을 바로 다운로드할 수 있습니다. 기존처럼 로컬 모델도 가져올 수 있습니다."
           }
         },
         "ja": {
           "name": "SenseVoice 音声認識",
           "summary": "日常会話の音声をテキストに変換",
-          "description": "SenseVoice エンジンで音声を認識し、字幕表示やテキスト入力に使えます。",
+          "description": "一文話すごとに字幕を表示します。エンジン設定でモデルをダウンロードすると、中国語（標準語）、広東語、英語、日本語、韓国語をオフラインで認識できます。",
           "tags": [
             "音声認識"
           ],
@@ -2650,18 +2720,20 @@
             "0.8.1": "認識設定とリソースの案内を簡潔にし、録音と連続認識の使い方を明確にしました。",
             "0.8.0": "更新情報はありません。",
             "0.8.5": "認識言語、モデル管理、診断、エラー案内を4言語に対応しました。",
-            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。"
+            "1.0.0": "繁体字中国語の画面表示と、権限の用途の多言語表示に対応しました。",
+            "1.0.1": "設定から ModelScope の最新の公式 SenseVoiceSmall モデルをダウンロードできるようになりました。手元のモデルも引き続き使えます。"
           }
         },
         "zh-TW": {
           "name": "SenseVoice 語音辨識",
           "summary": "把聲音轉成文字，方便日常交流和閱讀。",
-          "description": "## SenseVoice 語音辨識\n\n為語音辨識服務提供另一種辨識方式，把錄音轉成文字。",
+          "description": "每說完一句就顯示字幕。首次使用請到引擎設定下載模型，即可離線辨識國語、粵語、英語、日語和韓語。",
           "tags": [
             "語音辨識"
           ],
           "releaseNotes": {
-            "1.0.0": "新增繁體中文介面與多語系權限說明。"
+            "1.0.0": "新增繁體中文介面與多語系權限說明。",
+            "1.0.1": "可在設定中從魔搭下載最新的官方 SenseVoiceSmall 模型，也可繼續匯入本機模型。"
           }
         }
       },
